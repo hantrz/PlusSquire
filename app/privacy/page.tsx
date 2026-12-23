@@ -75,7 +75,7 @@ export default function PrivacyPage() {
               <p>plussquire.com may use cookies and similar technologies (for example, analytics tools) to understand how visitors use the site. You can disable cookies in your browser settings; some site features may not work as intended if you do.</p>
 
               <h2>5. Third-Party Services</h2>
-              <p>We may share information with trusted third-party tools we use to run our business, such as Calendly (call scheduling), WhatsApp (direct messaging), Klaviyo (email/SMS delivery, for clients who use our email marketing services), and standard web hosting and analytics providers. We do not sell your personal information to third parties.</p>
+              <p>We may share information with trusted third-party tools we use to run our business, such as Calendly (call scheduling), Web3Forms (contact form delivery), WhatsApp (direct messaging), Klaviyo (email/SMS delivery, for clients who use our email marketing services), and standard web hosting and analytics providers. We do not sell your personal information to third parties.</p>
 
               <h2>6. Data Security</h2>
               <p>We take reasonable technical and organizational measures to protect the information you share with us. No method of transmission over the internet is 100% secure, and we cannot guarantee absolute security.</p>

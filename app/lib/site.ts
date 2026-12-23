@@ -9,6 +9,9 @@ export const UPWORK_URL = 'https://www.upwork.com/freelancers/zahidulislam'
 export const LINKEDIN_URL = 'https://www.linkedin.com/in/zahidul-islam-7876533b2'
 export const WHATSAPP_URL = 'https://wa.me/8801919130859'
 
+// Contact form delivery. The key is public by design: Web3Forms sends to the inbox linked to it.
+export const WEB3FORMS_ACCESS_KEY = '39b89a57-6b6e-4a07-9635-e57c17b09458'
+
 // Search engine indexing is enabled by default now that site content and SEO metadata are live.
 // Set ALLOW_INDEXING=false in environment variables only if you want to block indexing on a staging preview.
 export const ALLOW_INDEXING = process.env.ALLOW_INDEXING !== 'false'

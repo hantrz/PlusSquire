@@ -1,11 +1,11 @@
 'use client'
 
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
 import Image from 'next/image'
 import { CheckCircle2, ChevronDown, SearchCheck, Layers, Code2, Rocket, Handshake } from 'lucide-react'
 import ContactServiceFields from './ContactServiceFields'
-import { BOOKING_URL, UPWORK_URL, LINKEDIN_URL, WHATSAPP_URL } from '../lib/site'
+import { BOOKING_URL, UPWORK_URL, LINKEDIN_URL, WHATSAPP_URL, WEB3FORMS_ACCESS_KEY } from '../lib/site'
 import { INSIGHTS, INSIGHT_CATEGORIES } from '../lib/insights'
 
 /* ══════════════ INSIGHTS ══════════════ */
@@ -1476,6 +1476,9 @@ export function CtaBand() {
 }
 
 /* ══════════════ CONTACT ══════════════ */
+// Nobody opens the page and sends a real inquiry faster than this.
+const MIN_FILL_MS = 3000
+
 export function Contact() {
   const [submitted, setSubmitted] = useState(false)
   const [sendFailed, setSendFailed] = useState(false)
@@ -1485,6 +1488,15 @@ export function Contact() {
   const [email, setEmail] = useState('')
   const [website, setWebsite] = useState('')
   const [fallbackMailto, setFallbackMailto] = useState('')
+  // Spam checks a visitor never sees: when the form appeared, and whether anyone really clicked, tapped or typed in it.
+  const shownAt = useRef(0)
+  const usedByHand = useRef(false)
+  useEffect(() => {
+    shownAt.current = Date.now()
+  }, [])
+  const noteHandUse = (e: React.SyntheticEvent) => {
+    if (e.nativeEvent.isTrusted) usedByHand.current = true
+  }
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault()
@@ -1500,24 +1512,36 @@ export function Contact() {
     const mailtoUrl = `mailto:hello@plussquire.com?subject=${subject}&body=${body}`
     setFallbackMailto(mailtoUrl)
     setSendFailed(false)
+
+    const trapFilled = Boolean(formData.get('confirm_details'))
+    const tooFast = Date.now() - shownAt.current < MIN_FILL_MS
+    if (trapFilled || tooFast || !usedByHand.current) {
+      // A person caught by mistake can still reach us by email or WhatsApp.
+      setSendFailed(true)
+      return
+    }
     setIsSending(true)
 
     try {
-      const res = await fetch('/api/contact', {
+      // Web3Forms' free plan accepts submissions only straight from the browser.
+      const res = await fetch('https://api.web3forms.com/submit', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify({
-          firstName,
-          lastName,
+          access_key: WEB3FORMS_ACCESS_KEY,
+          subject: `New Project Inquiry from ${`${firstName} ${lastName}`.trim()} (${website || 'PlusSquire Website'})`,
+          from_name: 'PlusSquire Website',
+          name: `${firstName} ${lastName}`.trim(),
           email,
-          website,
-          service,
-          interest,
-          message,
+          'Company / Store URL': website || 'Not provided',
+          'Service Needed': service,
+          ...(interest ? { 'Came From': interest } : {}),
+          message: message || 'No additional details provided.',
         }),
       })
+      const result = await res.json().catch(() => null)
       // Only confirm when the message was really delivered. Otherwise keep the form and offer other ways to reach us.
-      if (res.ok) setSubmitted(true)
+      if (res.ok && String(result?.success) === 'true') setSubmitted(true)
       else setSendFailed(true)
     } catch {
       setSendFailed(true)
@@ -1609,7 +1633,7 @@ export function Contact() {
                 </div>
               </div>
             </div>
-            <form className="contact-form" data-reveal="right" onSubmit={handleSubmit}>
+            <form className="contact-form" data-reveal="right" onSubmit={handleSubmit} onPointerDown={noteHandUse} onKeyDown={noteHandUse}>
               {submitted ? (
                 <div className="form-success">
                   <CheckCircle2 size={44} color="var(--g)" style={{ margin: '0 auto' }} />
@@ -1671,6 +1695,8 @@ export function Contact() {
                     <input type="text" placeholder="mystore.com" value={website} onChange={(e) => setWebsite(e.target.value)} />
                   </div>
                   <ContactServiceFields />
+                  {/* Hidden from people. Bots that fill every field give themselves away. */}
+                  <input type="text" name="confirm_details" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ display: 'none' }} />
                   <button type="submit" className="form-submit" disabled={isSending} style={{ opacity: isSending ? 0.75 : 1 }}>
                     {isSending ? 'Sending Project Inquiry...' : 'Send Project Inquiry →'}
                   </button>
