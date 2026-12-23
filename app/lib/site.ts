@@ -3,8 +3,8 @@
 export const SITE_URL = 'https://www.plussquire.com'
 export const SITE_NAME = 'PlusSquire'
 
-// TODO(owner): replace with your own Calendly (or Cal.com) scheduling link.
-export const BOOKING_URL = 'https://calendly.com'
+// Calendly booking page used by every "book a call" button on the site.
+export const BOOKING_URL = 'https://calendly.com/hello-plussquire/30min'
 export const UPWORK_URL = 'https://www.upwork.com/freelancers/zahidulislam'
 export const LINKEDIN_URL = 'https://www.linkedin.com/in/zahidul-islam-7876533b2'
 export const WHATSAPP_URL = 'https://wa.me/8801919130859'

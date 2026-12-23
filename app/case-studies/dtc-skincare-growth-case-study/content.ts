@@ -1,3 +1,5 @@
+import { BOOKING_URL } from '../../lib/site'
+
 // Case study markup (hero + article). The site Navbar and Footer wrap it in page.tsx.
 export const caseStudyHtml = String.raw`
 <!-- HERO SECTION -->
@@ -674,7 +676,7 @@ export const caseStudyHtml = String.raw`
           Stop juggling multiple disjointed vendors. Let PlusSquire build and operate your custom Shopify flows and retention engine with complete ownership.
         </p>
         <div class="cta-btns">
-          <a class="btn-cta-main" href="https://calendly.com" target="_blank" rel="noopener noreferrer">Book a Free 30-Min Growth Audit →</a>
+          <a class="btn-cta-main" href="${BOOKING_URL}" target="_blank" rel="noopener noreferrer">Book a Free 30-Min Growth Audit →</a>
           <a class="btn-cta-alt" href="https://wa.me/8801919130859" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
         </div>
       </section>
