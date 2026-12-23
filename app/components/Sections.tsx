@@ -1478,6 +1478,7 @@ export function CtaBand() {
 /* ══════════════ CONTACT ══════════════ */
 export function Contact() {
   const [submitted, setSubmitted] = useState(false)
+  const [sendFailed, setSendFailed] = useState(false)
   const [isSending, setIsSending] = useState(false)
   const [firstName, setFirstName] = useState('')
   const [lastName, setLastName] = useState('')
@@ -1489,18 +1490,20 @@ export function Contact() {
     e.preventDefault()
     const formData = new FormData(e.currentTarget)
     const service = (formData.get('service') as string) || 'Shopify & Klaviyo Inquiry'
+    const interest = (formData.get('interest') as string) || ''
     const message = (formData.get('message') as string) || ''
 
     const subject = encodeURIComponent(`New Project Inquiry from ${firstName} ${lastName} (${website || 'PlusSquire'})`)
     const body = encodeURIComponent(
-      `Name: ${firstName} ${lastName}\nEmail: ${email}\nWebsite: ${website}\nService Needed: ${service}\n\nProject Details:\n${message}`
+      `Name: ${firstName} ${lastName}\nEmail: ${email}\nWebsite: ${website}\nService Needed: ${service}${interest ? `\nCame from: ${interest}` : ''}\n\nProject Details:\n${message}`
     )
     const mailtoUrl = `mailto:hello@plussquire.com?subject=${subject}&body=${body}`
     setFallbackMailto(mailtoUrl)
+    setSendFailed(false)
     setIsSending(true)
 
     try {
-      await fetch('/api/contact', {
+      const res = await fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -1509,14 +1512,17 @@ export function Contact() {
           email,
           website,
           service,
+          interest,
           message,
         }),
       })
+      // Only confirm when the message was really delivered. Otherwise keep the form and offer other ways to reach us.
+      if (res.ok) setSubmitted(true)
+      else setSendFailed(true)
     } catch {
-      // Even if offline, show the confirmation screen with direct WhatsApp & email options
+      setSendFailed(true)
     } finally {
       setIsSending(false)
-      setSubmitted(true)
     }
   }
 
@@ -1558,6 +1564,11 @@ export function Contact() {
           color: var(--ink);
         }
         .form-success h4 { font-size: 20px; margin: 10px 0 8px; color: var(--gd); }
+        .btn-copy-email { display: inline-flex; align-items: center; justify-content: center; background: #fff; color: var(--gd); border: 1.5px solid var(--g); padding: 12px 22px; border-radius: 10px; font-size: 14.5px; font-weight: 700; text-decoration: none; transition: background .18s, color .18s; }
+        .btn-copy-email:hover { background: var(--g); color: #fff; }
+        .form-error { background: #fef2f2; border: 1.5px solid #f3b4b4; border-radius: 12px; padding: 18px; margin-top: 16px; }
+        .form-error p { font-size: 14px; line-height: 1.6; color: #8a1f1f; margin-bottom: 14px; }
+        .form-error-btns { display: flex; flex-wrap: wrap; gap: 10px; }
         .form-success p { font-size: 14.5px; color: var(--ink2); margin-bottom: 18px; }
         @media(max-width:768px){ .contact-grid { grid-template-columns: 1fr; } .form-row { grid-template-columns: 1fr; } }
       `}</style>
@@ -1616,7 +1627,7 @@ export function Contact() {
                       Fast-Track on WhatsApp ↗
                     </a>
                     {fallbackMailto && (
-                      <a href={fallbackMailto} className="btn-dark-outline">
+                      <a href={fallbackMailto} className="btn-copy-email">
                         Send Copy via Email App
                       </a>
                     )}
@@ -1663,6 +1674,17 @@ export function Contact() {
                   <button type="submit" className="form-submit" disabled={isSending} style={{ opacity: isSending ? 0.75 : 1 }}>
                     {isSending ? 'Sending Project Inquiry...' : 'Send Project Inquiry →'}
                   </button>
+                  {sendFailed && (
+                    <div className="form-error" role="alert">
+                      <p>
+                        <strong>Your message didn&apos;t go through.</strong> Please send it by email instead, your details are already filled in. Or message us on WhatsApp.
+                      </p>
+                      <div className="form-error-btns">
+                        <a href={fallbackMailto} className="btn-copy-email">Send by Email</a>
+                        <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="btn-copy-email">Message on WhatsApp</a>
+                      </div>
+                    </div>
+                  )}
                 </>
               )}
             </form>

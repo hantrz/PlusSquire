@@ -18,7 +18,6 @@ export const SAMPLE_AUDIT_URL = ''
 
 export type ServiceInfo = { slug: string; label: string; blurb: string }
 
-// `label` must match the options in the homepage contact form.
 export const SERVICES: ServiceInfo[] = [
   { slug: 'shopify-theme-development', label: 'Shopify Theme Development', blurb: 'Custom, fast Shopify themes built around your brand.' },
   { slug: 'shopify-migration', label: 'Shopify Migration', blurb: 'Move to Shopify with your data, SEO and sales intact.' },
@@ -37,7 +36,19 @@ export const SERVICES: ServiceInfo[] = [
   { slug: 'email-deliverability', label: 'Email Deliverability', blurb: 'Keep your emails in the primary inbox and out of the spam folder.' },
 ]
 
+// The three choices in the homepage contact form. Every service above belongs to one of them.
+export const CONTACT_CATEGORIES = [
+  { key: 'shopify', label: 'Shopify Development & Migration' },
+  { key: 'klaviyo', label: 'Klaviyo Growth & Strategy' },
+  { key: 'email', label: 'Email Marketing' },
+] as const
+
+export const contactCategoryFor = (slug: string) => {
+  const key = slug.startsWith('shopify-') ? 'shopify' : slug.startsWith('email-') ? 'email' : 'klaviyo'
+  return CONTACT_CATEGORIES.find((c) => c.key === key)!
+}
+
 export const serviceBySlug = (slug: string) => SERVICES.find((s) => s.slug === slug)
 
-// Links to the homepage contact form with the service already selected.
+// Links to the homepage contact form with the matching category already selected.
 export const contactHref = (slug: string) => `/?service=${slug}#contact`

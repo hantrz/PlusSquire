@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
-import { SERVICES } from '../lib/site'
+import { CONTACT_CATEGORIES, contactCategoryFor, serviceBySlug } from '../lib/site'
 
 const HINTS: Record<string, string> = {
   'account-audit': 'Your store URL, your rough monthly Klaviyo revenue, and anything you want us to look at first...',
@@ -14,41 +14,45 @@ const HINTS: Record<string, string> = {
 }
 const DEFAULT_HINT = 'Tell us about your project, current setup, and goals...'
 
+const WHITE_LABEL = 'White-Label / Agency Overflow Partnership'
+
 export default function ContactServiceFields() {
-  const [service, setService] = useState('')
+  const [category, setCategory] = useState('')
   const [slug, setSlug] = useState('')
+  // The exact service whose page or plan the visitor clicked from, sent along with the category.
+  const [interest, setInterest] = useState('')
 
   useEffect(() => {
     const fromUrl = new URLSearchParams(window.location.search).get('service') || ''
-    if (fromUrl === 'whitelabel' || fromUrl === 'White-Label / Agency Overflow Partnership') {
-      setService('White-Label / Agency Overflow Partnership')
-      setSlug('whitelabel')
+    if (fromUrl === 'whitelabel' || fromUrl === WHITE_LABEL) {
+      setInterest(WHITE_LABEL)
       return
     }
-    const match = SERVICES.find((s) => s.slug === fromUrl)
+    const match = serviceBySlug(fromUrl)
     if (match) {
-      setService(match.label)
+      setCategory(contactCategoryFor(match.slug).label)
       setSlug(match.slug)
+      setInterest(match.label)
     }
   }, [])
 
   return (
     <>
+      <input type="hidden" name="interest" value={interest} />
       <div className="fg">
         <label>Service Needed</label>
         <select
           name="service"
-          value={service}
+          value={category}
           onChange={(e) => {
-            setService(e.target.value)
-            setSlug(SERVICES.find((s) => s.label === e.target.value)?.slug || '')
+            setCategory(e.target.value)
+            setSlug('')
           }}
         >
           <option value="">Select a service...</option>
-          {SERVICES.map((s) => (
-            <option key={s.slug} value={s.label}>{s.label}</option>
+          {CONTACT_CATEGORIES.map((c) => (
+            <option key={c.key} value={c.label}>{c.label}</option>
           ))}
-          <option value="White-Label / Agency Overflow Partnership">White-Label / Agency Overflow Partnership</option>
         </select>
       </div>
       <div className="fg">
