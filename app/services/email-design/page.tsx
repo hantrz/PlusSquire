@@ -298,7 +298,7 @@ export default function EmailDesignPage() {
           </div>
         </section>
 
-        <EmailGallery title="Email designs, start to finish" sub="Samples we made for demo brands, one for each moment in the customer journey. Scroll inside any email to read all of it." />
+        <EmailGallery title="Email designs, start to finish" sub="Concept designs by our team, one for each moment in the customer journey. Scroll inside any email to read all of it." />
 
         <section className="edg-included">
           <div className="wrap">

@@ -299,9 +299,9 @@ export default function EmailDevelopmentPage() {
         </section>
 
         <ServiceGallery
-          tag="Sample test"
+          tag="Example test"
           title="The same email, in every inbox"
-          sub="A sample test for a demo email. You get one like this for every template."
+          sub="An example of our test log. You get one like this for every template."
           items={[
             { label: "Rendering test grid of one template across email clients", alt: "Test log for an email launch, with each inbox marked pass or fixed", src: "/images/real/services/email-development/qa-testing-results.jpg" },
             { label: "Light vs dark mode of the same email", alt: "One email checked in eight inboxes, including Outlook and dark mode", src: "/images/real/services/email-development/cross-client-compatibility.jpg" },

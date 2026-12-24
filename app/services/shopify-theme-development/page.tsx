@@ -303,14 +303,14 @@ export default function ShopifyThemeDevelopmentPage() {
         </section>
 
         <ServiceGallery
-          tag="Sample stores"
+          tag="Store concepts"
           title="What your store could look like"
-          sub="Demo stores we designed to show layouts."
+          sub="Concept stores designed by our team."
           items={[
             { label: "Four storefronts, four brands", alt: "Four demo storefronts, each with its own type, color and photography", src: "/images/real/services/shopify-theme-development/conversion-ux.jpg" },
             { label: "From product page to checkout", alt: "Product page, cart and checkout on three phones", src: "/images/real/services/shopify-theme-development/conversion-flow.jpg" },
             { label: "Collection, product and cart on a phone", alt: "Collection, product and cart screens on a phone, with buttons in easy reach", src: "/images/real/services/shopify-theme-development/mobile-thumb-zone.jpg" },
-            { label: "PageSpeed score of a delivered store", alt: "Lighthouse mobile report for our demo store page, next to responsive image code", src: "/images/real/services/shopify-theme-development/performance.jpg" },
+            { label: "PageSpeed score of our concept store", alt: "Lighthouse mobile report for our demo store page, next to responsive image code", src: "/images/real/services/shopify-theme-development/performance.jpg" },
           ]}
         />
 

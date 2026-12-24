@@ -300,8 +300,8 @@ export default function ShopifySpeedOptimizationPage() {
 
         <ServiceGallery
           tag="Same page, tested twice"
-          title="Before and after, on our demo store"
-          sub="Two Lighthouse mobile runs on the same demo page. Ask us to run one on your store."
+          title="Before and after, on our own test store"
+          sub="Two Lighthouse mobile runs on the same page. Ask us to run one on your store."
           items={[
             { label: "PageSpeed (mobile) before & after optimization", alt: "Two Lighthouse mobile reports for the same demo page, before and after the speed work", src: "/images/real/services/shopify-speed-optimization/vitals-before-after.jpg" },
             { label: "Image sizes, before and after", alt: "Image sizes before and after compression, with the same photo shown both ways", src: "/images/real/services/shopify-speed-optimization/staging-qa-optimization.jpg" },

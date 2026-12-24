@@ -297,11 +297,11 @@ export default function ReportingImprovementPage() {
         </section>
 
         <ServiceGallery
-          tag="Sample Report"
+          tag="Example report"
           title="What your monthly report looks like"
-          sub="A sample report for a demo store. Yours is written around your own numbers."
+          sub="An example of the report you get every month. Yours is written around your own numbers."
           items={[
-            { label: "Sample monthly report", alt: "Flow and campaign revenue for one month in a demo account, with a plain comment on each", src: "/images/real/services/reporting-improvement/monthly-performance-reporting.jpg" },
+            { label: "Monthly report", alt: "Flow and campaign revenue for one month in a demo account, with a plain comment on each", src: "/images/real/services/reporting-improvement/monthly-performance-reporting.jpg" },
             { label: "Reporting dashboard (Klaviyo or Looker Studio)", alt: "Sample monthly report in plain language, with next month's four jobs beside it", src: "/images/real/services/reporting-improvement/hero-reporting-dashboard.jpg" },
           ]}
         />

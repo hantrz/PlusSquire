@@ -21,7 +21,7 @@ export default function Home() {
         <Results />
         <EmailGallery
           title="Emails people actually want to open"
-          sub="Sample designs we made for demo brands. Scroll inside any email to read all of it."
+          sub="Concept designs by our team. Scroll inside any email to read all of it."
         />
         <ServiceList />
         <Guarantee />

@@ -29,7 +29,7 @@ export default function AuditOffer() {
       <div className="wrap ao-grid">
         <figure>
           <Image src="/images/real/services/account-audit/hero-account-audit.jpg" alt="Sample Klaviyo account audit report with findings listed by priority" width={1400} height={764} sizes="(max-width: 900px) 100vw, 640px" />
-          <figcaption>Sample report. Yours covers your own account.</figcaption>
+          <figcaption>This is what your report looks like. Yours is built from your own account.</figcaption>
         </figure>
         <div>
           <h2>What you get in the free audit</h2>

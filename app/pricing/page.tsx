@@ -15,6 +15,7 @@ type PlanItem = {
   tag: string
   name: string
   price: string
+  unit?: string
   periodTop: string
   periodBottom: string
   desc: string
@@ -29,13 +30,14 @@ const klaviyoPlans: PlanItem[] = [
     tag: 'WELCOME FLOW',
     name: 'STARTER',
     price: '$199',
-    periodTop: '3–5 email',
-    periodBottom: 'welcome flow',
-    desc: 'High-converting 3–5 email Welcome Series built and launched in Klaviyo.',
+    unit: '1 flow',
+    periodTop: 'Welcome flow only,',
+    periodBottom: 'one-time setup',
+    desc: 'Your welcome flow, 3 to 5 emails, written, designed and launched in Klaviyo. No other flows are included.',
     theme: 'teal',
     featured: false,
     features: [
-      { text: 'Welcome Flow strategy & setup (3–5 emails)', included: true },
+      { text: 'Welcome flow strategy and setup (one flow, 3 to 5 emails)', included: true },
       { text: 'Custom on-brand email design & copy', included: true },
       { text: '50+ inbox, Outlook & Dark Mode QA tested', included: true },
       { text: 'Dynamic discount code & trigger integration', included: true },
@@ -45,17 +47,17 @@ const klaviyoPlans: PlanItem[] = [
     ],
   },
   {
-    tag: 'MOST POPULAR',
+    tag: 'CORE FLOWS',
     name: 'GROWTH',
     price: '$699',
-    periodTop: 'one-time',
-    periodBottom: 'setup',
-    desc: 'Complete revenue-generating Klaviyo automation & core flow architecture.',
+    unit: '5 flows',
+    periodTop: 'All core flows,',
+    periodBottom: 'one-time setup',
+    desc: 'The five core flows, built and launched once. Your own team sends the campaigns.',
     theme: 'emerald',
-    featured: true,
+    featured: false,
     features: [
-      { text: 'Welcome Flow strategy & setup (3–5 emails)', included: true },
-      { text: 'Core flows (Abandoned Cart, Checkout, Browse, Win-back)', included: true },
+      { text: 'Five flows: Welcome, Abandoned Cart, Abandoned Checkout, Browse and Win-back', included: true },
       { text: 'Custom on-brand email design & HTML setup', included: true },
       { text: 'High-converting Sign-Up / Pop-Up form', included: true },
       { text: 'Deliverability DNS (SPF, DKIM, DMARC) setup', included: true },
@@ -63,26 +65,17 @@ const klaviyoPlans: PlanItem[] = [
       { text: 'Monthly campaign management & A/B testing', included: false },
     ],
   },
-  {
-    tag: 'FULL-SERVICE',
-    name: 'PREMIUM',
-    price: '$1,199',
-    periodTop: 'per',
-    periodBottom: 'month',
-    desc: 'Dedicated retention team managing your Klaviyo flows, campaigns & inbox placement.',
-    theme: 'amber',
-    featured: false,
-    features: [
-      { text: 'Complete Klaviyo flow buildout & expansion', included: true },
-      { text: 'Continuous flow A/B testing & optimization', included: true },
-      { text: 'Weekly revenue campaigns & SMS coordination', included: true },
-      { text: 'Ongoing Pop-Up form & list growth testing', included: true },
-      { text: 'Proactive deliverability & Postmaster monitoring', included: true },
-      { text: 'Custom HTML & modular template updates', included: true },
-      { text: 'Monthly executive reporting & strategy call', included: true },
-      { text: '90 day revenue guarantee', included: true },
-    ],
-  },
+]
+
+// Full management: the same work whichever way the client pays.
+const fullManagement = [
+  'Complete Klaviyo flow buildout and expansion',
+  'Weekly revenue campaigns and SMS coordination',
+  'Continuous flow A/B testing and optimization',
+  'Ongoing pop-up form and list growth testing',
+  'Deliverability and Postmaster monitoring',
+  'Custom HTML and modular template updates',
+  'Monthly report and strategy call',
 ]
 
 const emailDesignPlans: PlanItem[] = [
@@ -297,14 +290,6 @@ const groups = [
 ]
 
 // Every button opens the contact form with the matching service already picked.
-// The two ways to pay for full Klaviyo management. The work is the same, only the payment differs.
-const payWays = [
-  { row: 'What it costs', monthly: '$1,199 a month', commission: '10 to 15% of the sales your emails bring in' },
-  { row: 'When you pay', monthly: 'Upfront, at the start of each month', commission: 'Nothing upfront. You pay at the end of each month' },
-  { row: 'If results fall short', monthly: 'guarantee', commission: 'If the emails do not sell, there is nothing to pay' },
-  { row: 'Good fit when', monthly: 'You want one fixed cost and keep every extra sale', commission: 'Your store sells every day, but little of that comes from email' },
-]
-
 const HREFS: Record<string, string> = {
   klaviyo: '/?service=flow-setup#contact',
   'email-design': '/?service=email-design#contact',
@@ -348,27 +333,47 @@ export default function PricingPage() {
           .pr-note { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 16px 40px; align-items: center; border-top: 1px solid var(--border); padding: 28px 0; }
           .pr-note h2 { font-size: 22px; margin: 0 0 6px; }
           .pr-note p { color: var(--ink3); max-width: 74ch; }
-          .pr-ways { margin-bottom: 48px; }
-          .pr-ways h2 { font-size: clamp(26px, 2.6vw, 34px); margin: 0 0 10px; }
-          .pr-ways > p { color: var(--ink3); max-width: 70ch; }
-          .pr-ways table { width: 100%; border-collapse: collapse; margin: 24px 0 20px; font-size: 16.5px; line-height: 1.45; }
-          .pr-ways th, .pr-ways td { text-align: left; vertical-align: top; padding: 17px 28px 17px 0; border-bottom: 1px solid var(--border); }
-          .pr-ways thead th { font-size: 20px; font-weight: 700; color: var(--ink); border-bottom: 2px solid var(--ink); padding-bottom: 12px; }
-          .pr-ways tbody th { font-weight: 500; color: var(--ink3); width: 20%; }
-          .pr-ways td { color: var(--ink); width: 40%; }
-          .pr-ways a { color: var(--g); font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+          .pr-unit { font-size: 20px; font-weight: 600; letter-spacing: -.01em; color: var(--ink2); }
+          .pr-full { margin: 36px 0 64px; scroll-margin-top: 92px; }
+          .pr-full > h2, .pr-once > h2 { font-size: clamp(26px, 2.6vw, 34px); margin: 0 0 10px; }
+          .pr-full > p, .pr-once > p { color: var(--ink3); max-width: 70ch; margin-bottom: 24px; }
+          .pr-ways { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+          .pr-way { padding: 32px 34px; display: flex; flex-direction: column; }
+          .pr-way + .pr-way { border-left: 1px solid var(--border); }
+          .pr-way.main { background: var(--gl); }
+          .pr-way h3 { font-size: 21px; margin: 0; letter-spacing: -.01em; color: var(--ink); }
+          .pr-way dl { margin: 22px 0 26px; flex: 1; }
+          .pr-way dl > div { display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid var(--gm); font-size: 16px; line-height: 1.45; }
+          .pr-way + .pr-way dl > div { border-color: var(--border); }
+          .pr-way dt { color: var(--ink3); }
+          .pr-way dd { margin: 0; color: var(--ink); }
+          .pr-way dd a { color: var(--g); font-weight: 600; text-decoration: underline; text-underline-offset: 4px; white-space: nowrap; }
+          .pr-way .btn-primary, .pr-way .btn-ghost { align-self: flex-start; }
+          .pr-incl { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 12px 32px; padding: 26px 0 0; }
+          .pr-incl h3 { font-size: 17px; margin: 0; color: var(--ink); }
+          .pr-incl ul { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 32px; }
+          .pr-incl li { display: grid; grid-template-columns: 22px 1fr; font-size: 15.5px; line-height: 1.45; }
+          .pr-incl li svg { margin-top: 3px; }
+          .pr-grid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+          .pr-grid.two .pr-plan { padding: 32px 34px; }
+          .pr-move { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 16px 40px; align-items: center; padding: 26px 34px; background: var(--gl); border-top: 1px solid var(--border); }
+          .pr-move h3 { font-size: 20px; margin: 0 0 6px; letter-spacing: -.01em; color: var(--ink); }
+          .pr-move p { font-size: 16px; max-width: 72ch; }
+          .pr-name { min-height: 34px; }
           .pr-notes { margin-top: 64px; border-bottom: 1px solid var(--border); }
           @media (max-width: 900px) {
             .pr-grid { grid-template-columns: 1fr; }
             .pr-plan + .pr-plan { border-left: 0; border-top: 1px solid var(--border); }
             .pr-desc { min-height: 0; }
             .pr-note { grid-template-columns: 1fr; }
-            .pr-ways thead { display: none; }
-            .pr-ways table, .pr-ways tbody, .pr-ways tr, .pr-ways th, .pr-ways td { display: block; width: auto !important; }
-            .pr-ways tr { border-top: 1px solid var(--border); padding: 16px 0; }
-            .pr-ways th, .pr-ways td { border: 0; padding: 0 0 8px; }
-            .pr-ways tbody th { font-size: 15px; }
-            .pr-ways td::before { content: attr(data-way) ': '; font-weight: 600; }
+            .pr-ways { grid-template-columns: 1fr; }
+            .pr-way { padding: 28px 24px; }
+            .pr-way + .pr-way { border-left: 0; border-top: 1px solid var(--border); }
+            .pr-way dl > div { grid-template-columns: 1fr; gap: 2px; }
+            .pr-way .btn-primary, .pr-way .btn-ghost { align-self: stretch; }
+            .pr-incl, .pr-incl ul, .pr-grid.two, .pr-move { grid-template-columns: 1fr; }
+            .pr-grid.two .pr-plan, .pr-move { padding: 28px 24px; }
+            .pr-way .pr-unit { display: block; line-height: 1.4; }
             .pr-note > a { justify-self: start; }
           }
         `}</style>
@@ -387,16 +392,59 @@ export default function PricingPage() {
                 </button>
               ))}
             </div>
-            <p className="pr-sub">{activeGroup.sub}</p>
+            {active !== 'klaviyo' && <p className="pr-sub">{activeGroup.sub}</p>}
 
-            <div className="pr-grid">
+            {active === 'klaviyo' && (
+              <>
+                <div className="pr-full" id="ways-to-pay">
+                  <h2>Full Klaviyo management, two ways to pay</h2>
+                  <p>We build the flows, send the campaigns and texts, and report to you every month. The work is the same either way. Only the payment is different.</p>
+                  <div className="pr-ways">
+                    <div className="pr-way main">
+                      <div className="pr-name"><h3>Monthly</h3><span>Recommended</span></div>
+                      <div className="pr-price">$1,199 <span className="pr-unit">/ month</span></div>
+                      <dl>
+                        <div><dt>When you pay</dt><dd>Upfront, at the start of each month</dd></div>
+                        <div><dt>Our guarantee</dt><dd>Over 25% of store revenue from Klaviyo in 90 days, or we work free from month 4. <Link href="/#guarantee">How it works</Link></dd></div>
+                        <div><dt>Good fit when</dt><dd>You want one fixed cost and keep every extra sale</dd></div>
+                      </dl>
+                      <Link href={HREFS.klaviyo} className="btn-primary">Start monthly</Link>
+                    </div>
+                    <div className="pr-way">
+                      <div className="pr-name"><h3>Commission</h3></div>
+                      <div className="pr-price">10 to 15% <span className="pr-unit">of email sales</span></div>
+                      <dl>
+                        <div><dt>When you pay</dt><dd>Nothing upfront. You pay at the end of each month</dd></div>
+                        <div><dt>If sales are low</dt><dd>If the emails do not sell, there is nothing to pay</dd></div>
+                        <div><dt>Good fit when</dt><dd>Your store sells every day, but little of that comes from email. We check your account first and agree the exact rate in writing</dd></div>
+                      </dl>
+                      <Link href={HREFS.klaviyo} className="btn-ghost">Ask about commission</Link>
+                    </div>
+                  </div>
+                  <div className="pr-incl">
+                    <h3>Included either way</h3>
+                    <ul>
+                      {fullManagement.map((t) => (
+                        <li key={t}><Check size={15} strokeWidth={2.6} color="var(--g)" aria-hidden="true" /><span>{t}</span></li>
+                      ))}
+                    </ul>
+                  </div>
+                </div>
+                <div className="pr-once">
+                  <h2>One-time setup</h2>
+                  <p>For stores that want flows built once and will run Klaviyo themselves. No monthly work is included.</p>
+                </div>
+              </>
+            )}
+
+            <div className={`pr-grid${activeGroup.plans.length === 2 ? ' two' : ''}`}>
               {activeGroup.plans.map((plan) => (
                 <div key={`${active}-${plan.name}`} className={`pr-plan${plan.featured ? ' featured' : ''}`}>
                   <div className="pr-name">
                     <h2>{plan.name.toLowerCase()}</h2>
                     {plan.featured && <span>Most popular</span>}
                   </div>
-                  <div className={`pr-price${/\d/.test(plan.price) ? '' : ' is-text'}`}>{plan.price}</div>
+                  <div className={`pr-price${/\d/.test(plan.price) ? '' : ' is-text'}`}>{plan.price}{plan.unit && <span className="pr-unit"> / {plan.unit}</span>}</div>
                   <div className="pr-period">{plan.periodTop} {plan.periodBottom}</div>
                   <p className="pr-desc">{plan.desc}</p>
                   <ul>
@@ -412,34 +460,18 @@ export default function PricingPage() {
                   </Link>
                 </div>
               ))}
+              {active === 'klaviyo' && (
+                <div className="pr-move">
+                  <div>
+                    <h3>Want us to run it for you too?</h3>
+                    <p>Full management already includes all of these flows, plus weekly campaigns, texts and testing. Start with Growth, move to monthly within 30 days, and <strong>your $699 comes off the first month.</strong></p>
+                  </div>
+                  <Link href="#ways-to-pay" className="btn-ghost">See full management</Link>
+                </div>
+              )}
             </div>
 
             <div className="pr-notes">
-              {active === 'klaviyo' && (
-                <div className="pr-ways" id="ways-to-pay">
-                  <h2>Full Klaviyo management, two ways to pay</h2>
-                  <p>Both cover the same work: setup, flows, campaign strategy and design. Only the payment is different.</p>
-                  <table>
-                    <thead>
-                      <tr><th scope="col"><span className="sr-only">Topic</span></th><th scope="col">Monthly</th><th scope="col">Commission</th></tr>
-                    </thead>
-                    <tbody>
-                      {payWays.map((w) => (
-                        <tr key={w.row}>
-                          <th scope="row">{w.row}</th>
-                          <td data-way="Monthly">
-                            {w.monthly === 'guarantee'
-                              ? <>Not past 25% of store revenue in 90 days? From month 4 we work free until we pass it. <Link href="/#guarantee">How the guarantee works</Link></>
-                              : w.monthly}
-                          </td>
-                          <td data-way="Commission">{w.commission}</td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                  <p className="pr-ways-foot">We look at your account before we agree to commission, and we fix the exact rate in writing before any work starts. <Link href="/?service=flow-setup#contact">Ask which one fits your store</Link></p>
-                </div>
-              )}
               {active === 'whitelabel' && (
                 <div className="pr-note">
                   <div>

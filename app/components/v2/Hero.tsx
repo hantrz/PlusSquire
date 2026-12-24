@@ -2,6 +2,10 @@ import Link from 'next/link'
 import Image from 'next/image'
 import { BOOKING_URL, UPWORK_URL, contactHref } from '../../lib/site'
 
+// Zahidul's intro video. Set this to the finished file (for example '/videos/zahidul-intro.mp4') and the video
+// takes the place of the desk photo. The poster is a frame of the video, saved as /images/real/zahidul-video.jpg.
+const INTRO_VIDEO = ''
+
 const facts = [
   { num: '14 years', lbl: 'in email and eCommerce' },
   { num: '800+', lbl: 'Klaviyo and Shopify projects delivered' },
@@ -15,9 +19,10 @@ export default function Hero() {
       <style>{`
         .h2-hero { padding-top: 68px; background: var(--soft); }
         .h2-main {
-          display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr); gap: 56px; align-items: center;
+          display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: center;
           max-width: var(--max); margin: 0 auto; padding: 56px var(--px) 48px;
         }
+        .h2-main h1 { font-size: clamp(42px, 4.35vw, 56px); }
         .h2-main p.h2-sub { font-size: 19px; line-height: 1.55; color: var(--ink3); margin: 20px 0 28px; max-width: 46ch; }
         .h2-btns { display: flex; flex-wrap: wrap; gap: 12px; }
         .h2-trust { display: flex; align-items: center; gap: 12px; margin-top: 28px; text-decoration: none; color: var(--ink2); font-size: 15px; line-height: 1.4; width: fit-content; }
@@ -25,6 +30,7 @@ export default function Hero() {
         .h2-trust strong { font-weight: 600; color: var(--ink); display: block; }
         .h2-trust:hover span { text-decoration: underline; text-underline-offset: 3px; }
         .h2-photo img { width: 100%; height: auto; display: block; border-radius: 8px; }
+        .h2-video { width: 100%; aspect-ratio: 16 / 9; display: block; border-radius: 10px; background: #dfe8e2; object-fit: cover; }
         .h2-photo figcaption { font-size: 13px; color: var(--ink4); margin-top: 8px; }
         .h2-facts { max-width: var(--max); margin: 0 auto; padding: 0 var(--px) 48px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; }
         .h2-facts div { border-top: 1px solid #c9d3cd; padding-top: 14px; }
@@ -35,6 +41,7 @@ export default function Hero() {
           .h2-facts { grid-template-columns: 1fr 1fr; gap: 20px; }
         }
         @media (max-width: 560px) {
+          .h2-main h1 { font-size: clamp(32px, 9.2vw, 42px); }
           .h2-main p.h2-sub { font-size: 17.5px; }
           .h2-btns > * { width: 100%; }
         }
@@ -58,17 +65,21 @@ export default function Hero() {
             </span>
           </a>
         </div>
-        <figure className="h2-photo">
-          <Image
-            src="/images/real/home/hero-klaviyo.jpg"
-            alt="Desk with a welcome email flow on the monitor, the store on the laptop and the matching launch email on a phone"
-            width={1400}
-            height={1000}
-            sizes="(max-width: 980px) 100vw, 640px"
-            preload
-          />
-          <figcaption>Demo brand: welcome series, store and launch email, made as one set.</figcaption>
-        </figure>
+        {INTRO_VIDEO ? (
+          <video className="h2-video" src={INTRO_VIDEO} poster="/images/real/zahidul-video.jpg" controls playsInline preload="none" aria-label="Zahidul Islam introduces PlusSquire" />
+        ) : (
+          <figure className="h2-photo">
+            <Image
+              src="/images/real/home/hero-klaviyo.jpg"
+              alt="Desk with a welcome email flow on the monitor, the store on the laptop and the matching launch email on a phone"
+              width={1400}
+              height={1000}
+              sizes="(max-width: 980px) 100vw, 640px"
+              preload
+            />
+            <figcaption>Concept work by our team: welcome series, store and launch email, designed as one set.</figcaption>
+          </figure>
+        )}
       </div>
 
       <div className="h2-facts">
