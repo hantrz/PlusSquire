@@ -63,7 +63,7 @@ export default function NotJustEmail() {
           overflow: hidden;
           background: #fff;
           border: 1px solid var(--border);
-          border-radius: 16px;
+          border-radius: 10px;
           padding: 30px 26px 32px;
           transition: all 0.3s ease;
         }
@@ -74,8 +74,7 @@ export default function NotJustEmail() {
         }
         .nje-card:hover::before { width: 100%; }
         .nje-card:hover {
-          transform: translateY(-4px);
-          box-shadow: 0 12px 32px rgba(30, 166, 114, 0.16);
+          box-shadow: none;
           border-color: var(--gm);
         }
         .nje-icon-wrap {
@@ -84,11 +83,11 @@ export default function NotJustEmail() {
           justify-content: center;
           width: 48px;
           height: 48px;
-          border-radius: 12px;
+          border-radius: 10px;
           background: linear-gradient(135deg, var(--g), var(--gd));
           padding: 12px;
           margin-bottom: 20px;
-          box-shadow: 0 6px 16px rgba(30, 166, 114, 0.25);
+          box-shadow: none;
         }
         .nje-card-title {
           font-size: 1.0625rem;

@@ -15,7 +15,7 @@ export const metadata: Metadata = serviceMetadata({
   slug: 'shopify-speed-optimization',
   title: "Shopify Speed Optimization",
   description: "Shopify speed optimization that improves Core Web Vitals without breaking your store: work on a duplicate theme, apps kept and optimized, tracking protected, and a performance target agreed up front.",
-  image: '/images/services/shopify-speed-optimization/hero-results.jpg',
+  image: '/images/real/services/shopify-speed-optimization/hero-results.jpg',
 })
 
 const included = [
@@ -50,10 +50,7 @@ export default function ShopifySpeedOptimizationPage() {
         <style>{`
           .sso-hero {
             padding: 64px 0 76px;
-            background:
-              radial-gradient(ellipse at top left, rgba(30, 166, 114, 0.14) 0%, transparent 60%),
-              radial-gradient(ellipse at bottom right, rgba(30, 166, 114, 0.14) 0%, transparent 60%),
-              #ffffff;
+            background: var(--tint);
             overflow: hidden; position: relative;
           }
           .sso-hero-grid { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 48px; align-items: center; }
@@ -64,8 +61,8 @@ export default function ShopifySpeedOptimizationPage() {
           .sso-proof { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--ink3); }
 
           .sso-hero-visual {
-            position: relative; border-radius: 20px; overflow: hidden;
-            box-shadow: 0 28px 70px rgba(15,22,35,.09);
+            position: relative; border-radius: 10px; overflow: hidden;
+            box-shadow: none;
             max-width: 650px; width: 100%; margin: 0 auto; background: var(--soft);
           }
           .sso-hero-visual img { width: 100%; height: auto; display: block; }
@@ -81,10 +78,7 @@ export default function ShopifySpeedOptimizationPage() {
              rules, not stacked inside a container. */
           .sso-whatget {
             padding: 64px 0 72px; position: relative; overflow: hidden;
-            background:
-              radial-gradient(ellipse at top right, rgba(30,166,114,0.14) 0%, transparent 55%),
-              radial-gradient(ellipse at bottom left, rgba(30,166,114,0.10) 0%, transparent 55%),
-              var(--soft);
+            background: var(--tint);
             border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
           }
           .sso-whatget-head { text-align: center; max-width: 720px; margin: 0 auto 48px; }
@@ -111,9 +105,9 @@ export default function ShopifySpeedOptimizationPage() {
           }
           .sso-whatget-ico {
             width: 54px; height: 54px; border-radius: 50%;
-            background: linear-gradient(135deg, #1ea672, #17845b); color: #fff;
+            background: var(--g); color: #fff;
             display: flex; align-items: center; justify-content: center;
-            box-shadow: 0 10px 24px rgba(30,166,114,.32);
+            box-shadow: none;
           }
           .sso-whatget-item p { font-size: 14.5px; font-weight: 600; color: var(--ink2); line-height: 1.5; max-width: 200px; }
 
@@ -139,8 +133,8 @@ export default function ShopifySpeedOptimizationPage() {
           }
 
           .sso-diagram-img {
-            border-radius: 16px; overflow: hidden; background: var(--soft);
-            box-shadow: 0 20px 50px rgba(15,22,35,.08);
+            border-radius: 10px; overflow: hidden; background: var(--soft);
+            box-shadow: none;
           }
           .sso-diagram-img img { width: 100%; height: auto; display: block; }
 
@@ -173,24 +167,20 @@ export default function ShopifySpeedOptimizationPage() {
               <h1 style={{ fontSize: 'clamp(32px,3.8vw,46px)' }}>Faster pages,<br /><em style={{ color: 'var(--g)', fontStyle: 'normal' }}>fewer abandoned carts.</em></h1>
               <p className="section-sub">We diagnose what&apos;s actually slowing your store down and fix it, for better Core Web Vitals, faster checkout, and more completed sales.</p>
               <div className="sso-btns">
-                <Link href={contactHref('shopify-speed-optimization')} className="btn-primary">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
-                    <polygon points="5 3 19 12 5 21 5 3" />
-                  </svg>
-                  Book a Free Call
+                <Link href={contactHref('shopify-speed-optimization')} className="btn-primary">Book a Free Call
                 </Link>
                 <Link href="/#cases" className="btn-ghost">See Case Studies →</Link>
               </div>
               <div className="sso-proof">
-                <span style={{ color: '#f5a623', fontSize: '15px', letterSpacing: '1px' }}>⭐⭐⭐⭐⭐</span>
+                <span style={{ color: '#f5a623', fontSize: '15px', letterSpacing: '1px' }}>★★★★★</span>
                 <span>5.0 · 752 reviews on Upwork</span>
               </div>
             </div>
 
             <div className="sso-hero-visual" data-reveal="right" style={{ transitionDelay: '150ms' }}>
               <Image
-                src="/images/services/shopify-speed-optimization/hero-results.jpg"
-                alt="Ultra-fast Shopify store with 95+ mobile PageSpeed, zero broken layouts, zero downtime, and a risk-free backup theme"
+                src="/images/real/services/shopify-speed-optimization/hero-results.jpg"
+                alt="Lighthouse mobile report for our demo store page, next to the page on a phone"
                 width={1400}
                 height={764}
               />
@@ -200,10 +190,6 @@ export default function ShopifySpeedOptimizationPage() {
 
         <section className="sso-whatget">
           <div className="wrap">
-            <div className="sso-whatget-head" data-reveal="up">
-              <div className="sso-whatget-tag">What You Get</div>
-              <h2>Everything included, <em style={{ color: 'var(--g)', fontStyle: 'normal' }}>nothing left to guess.</em></h2>
-            </div>
             <div className="sso-whatget-row">
               {whatYouGet.map((item, i) => (
                 <div key={item.label} className="sso-whatget-item" data-reveal="up" style={{ transitionDelay: `${i * 90}ms` }}>
@@ -233,8 +219,8 @@ export default function ShopifySpeedOptimizationPage() {
             </div>
             <div className="sso-diagram-img" data-reveal="zoom" style={{ transitionDelay: '120ms' }}>
               <Image
-                src="/images/services/shopify-speed-optimization/vitals-before-after.jpg"
-                alt="Before and after mobile PageSpeed score improving from 47 to 92, with LCP, CLS, and INP all in the green"
+                src="/images/real/services/shopify-speed-optimization/vitals-before-after.jpg"
+                alt="Two Lighthouse mobile reports for the same demo page, before and after the speed work"
                 width={1400}
                 height={764}
               />
@@ -246,8 +232,8 @@ export default function ShopifySpeedOptimizationPage() {
           <div className="wrap sso-feature-grid">
             <div className="sso-diagram-img" data-reveal="zoom">
               <Image
-                src="/images/services/shopify-speed-optimization/staging-qa-optimization.jpg"
-                alt="Asset compression and code tuning applied on a duplicate staging theme, QA tested and approved before publishing"
+                src="/images/real/services/shopify-speed-optimization/staging-qa-optimization.jpg"
+                alt="Image sizes before and after compression, with the same photo shown both ways"
                 width={1400}
                 height={764}
               />
@@ -280,8 +266,8 @@ export default function ShopifySpeedOptimizationPage() {
             </div>
             <div className="sso-diagram-img" data-reveal="zoom" style={{ transitionDelay: '120ms' }}>
               <Image
-                src="/images/services/shopify-speed-optimization/app-bloat-cleanup.jpg"
-                alt="Orphan code and unused app scripts filtered out into a clean liquid architecture with deferred, lazy-loaded scripts and no app bloat"
+                src="/images/real/services/shopify-speed-optimization/app-bloat-cleanup.jpg"
+                alt="Theme code with leftover app scripts removed, next to a list of scripts to keep or remove"
                 width={1400}
                 height={764}
               />
@@ -293,8 +279,8 @@ export default function ShopifySpeedOptimizationPage() {
           <div className="wrap sso-feature-grid">
             <div className="sso-diagram-img" data-reveal="zoom">
               <Image
-                src="/images/services/shopify-speed-optimization/ongoing-monitoring.jpg"
-                alt="30-day speed monitoring and Core Web Vitals tracking with 24/7 CrUX real-user performance tracking and zero speed drop on new products"
+                src="/images/real/services/shopify-speed-optimization/ongoing-monitoring.jpg"
+                alt="Year of load times for product pages, with one alert and how it was fixed"
                 width={1400}
                 height={764}
               />
@@ -313,12 +299,12 @@ export default function ShopifySpeedOptimizationPage() {
         </section>
 
         <ServiceGallery
-          tag="Real Results"
-          title="Before and after, on a real store"
-          sub="Mobile PageSpeed results, shared with permission."
+          tag="Same page, tested twice"
+          title="Before and after, on our demo store"
+          sub="Two Lighthouse mobile runs on the same demo page. Ask us to run one on your store."
           items={[
-            { label: "PageSpeed (mobile) before & after optimization", alt: "Mobile PageSpeed score before and after optimization", src: "/images/services/shopify-speed-optimization/vitals-before-after.jpg" },
-            { label: "Staging QA & Core Web Vitals verification", alt: "Mobile PageSpeed score after optimization", src: "/images/services/shopify-speed-optimization/staging-qa-optimization.jpg" },
+            { label: "PageSpeed (mobile) before & after optimization", alt: "Two Lighthouse mobile reports for the same demo page, before and after the speed work", src: "/images/real/services/shopify-speed-optimization/vitals-before-after.jpg" },
+            { label: "Image sizes, before and after", alt: "Image sizes before and after compression, with the same photo shown both ways", src: "/images/real/services/shopify-speed-optimization/staging-qa-optimization.jpg" },
           ]}
         />
 

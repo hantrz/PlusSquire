@@ -1,23 +1,17 @@
 import type { Metadata } from 'next'
-import { Inter, Plus_Jakarta_Sans } from 'next/font/google'
+import { Schibsted_Grotesk } from 'next/font/google'
 import './globals.css'
-import ScrollReveal from './components/ScrollReveal'
+import './redesign.css'
+import StickyCta from './components/v2/StickyCta'
 import { ALLOW_INDEXING, SITE_NAME, SITE_URL } from './lib/site'
 
-const inter = Inter({
+const sans = Schibsted_Grotesk({
   subsets: ['latin'],
-  weight: ['400', '500', '600', '700', '800', '900'],
-  variable: '--font-inter',
+  variable: '--font-site',
 })
 
-const plusJakarta = Plus_Jakarta_Sans({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700', '800'],
-  variable: '--font-jakarta',
-})
-
-const defaultTitle = 'PlusSquire: Shopify Engineering, Email Flows & Growth Systems'
-const defaultDescription = 'Shopify development and email marketing under one roof: pixel-perfect builds, revenue-driving flows, and growth systems for eCommerce brands ready to scale.'
+const defaultTitle = 'PlusSquire: Klaviyo Email, SMS and Shopify for eCommerce Brands'
+const defaultDescription = 'Klaviyo email and SMS, email design, and Shopify development under one roof, for eCommerce brands that want customers to come back and buy again.'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -38,19 +32,19 @@ export const metadata: Metadata = {
     siteName: SITE_NAME,
     title: defaultTitle,
     description: defaultDescription,
-    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'PlusSquire: Shopify engineering, email flows & growth systems' }],
+    images: [{ url: '/og-image-klaviyo.png', width: 1200, height: 630, alt: 'PlusSquire: Klaviyo emails, SMS flows and Shopify stores' }],
   },
-  twitter: { card: 'summary_large_image', title: defaultTitle, description: defaultDescription, images: ['/og-image.png'] },
+  twitter: { card: 'summary_large_image', title: defaultTitle, description: defaultDescription, images: ['/og-image-klaviyo.png'] },
   // Kept out of search results until ALLOW_INDEXING is switched on (see lib/site.ts).
   robots: ALLOW_INDEXING ? { index: true, follow: true } : { index: false, follow: false },
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${inter.variable} ${plusJakarta.variable}`}>
+    <html lang="en" className={sans.variable}>
       <body>
         {children}
-        <ScrollReveal />
+        <StickyCta />
       </body>
     </html>
   )

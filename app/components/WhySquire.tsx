@@ -74,7 +74,7 @@ export default function WhySquire() {
            display:block'd <tr>) */
         .wm-table-wrap {
           overflow-x: auto;
-          border-radius: 20px;
+          border-radius: 10px;
           background: var(--dark2);
           padding-bottom: 32px;
           margin-bottom: 32px;
@@ -137,7 +137,7 @@ export default function WhySquire() {
           margin-top: 32px;
         }
         .wm-card {
-          border-radius: 16px;
+          border-radius: 10px;
           padding: 28px 28px 32px;
         }
         .wm-card-good {
@@ -195,7 +195,7 @@ export default function WhySquire() {
           .wm-thead { display: none; }
           .wm-row {
             display: block;
-            border-top: none; border-radius: 12px; overflow: hidden;
+            border-top: none; border-radius: 10px; overflow: hidden;
             margin: 0 16px 12px;
           }
           .wm-row:last-child { margin-bottom: 0; }

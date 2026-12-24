@@ -16,7 +16,7 @@ export const metadata: Metadata = serviceMetadata({
   slug: 'sign-up-forms',
   title: "Klaviyo Sign-Up Forms & Pop-Ups",
   description: "On-brand Klaviyo sign-up forms and pop-ups with smart triggers, zero-party data capture and ongoing A/B testing, built to grow your list without hurting the shopping experience.",
-  image: '/images/services/sign-up-forms/hero-popup-signups.jpg',
+  image: '/images/real/services/sign-up-forms/hero-popup-signups.jpg',
 })
 
 const included = [
@@ -51,10 +51,7 @@ export default function SignUpFormsPage() {
         <style>{`
           .suf-hero {
             padding: 64px 0 76px;
-            background:
-              radial-gradient(ellipse at top left, rgba(30, 166, 114, 0.14) 0%, transparent 60%),
-              radial-gradient(ellipse at bottom right, rgba(30, 166, 114, 0.14) 0%, transparent 60%),
-              #ffffff;
+            background: var(--tint);
             overflow: hidden; position: relative;
           }
           .suf-hero-grid { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 48px; align-items: center; }
@@ -65,8 +62,8 @@ export default function SignUpFormsPage() {
           .suf-proof { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--ink3); }
 
           .suf-hero-visual {
-            position: relative; border-radius: 20px; overflow: hidden;
-            box-shadow: 0 28px 70px rgba(15,22,35,.09);
+            position: relative; border-radius: 10px; overflow: hidden;
+            box-shadow: none;
             max-width: 650px; width: 100%; margin: 0 auto; background: var(--soft);
           }
           .suf-hero-visual img { width: 100%; height: auto; display: block; }
@@ -82,10 +79,7 @@ export default function SignUpFormsPage() {
              rules, not stacked inside a container. */
           .suf-whatget {
             padding: 64px 0 72px; position: relative; overflow: hidden;
-            background:
-              radial-gradient(ellipse at top right, rgba(30,166,114,0.14) 0%, transparent 55%),
-              radial-gradient(ellipse at bottom left, rgba(30,166,114,0.10) 0%, transparent 55%),
-              var(--soft);
+            background: var(--tint);
             border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
           }
           .suf-whatget-head { text-align: center; max-width: 720px; margin: 0 auto 48px; }
@@ -112,9 +106,9 @@ export default function SignUpFormsPage() {
           }
           .suf-whatget-ico {
             width: 54px; height: 54px; border-radius: 50%;
-            background: linear-gradient(135deg, #1ea672, #17845b); color: #fff;
+            background: var(--g); color: #fff;
             display: flex; align-items: center; justify-content: center;
-            box-shadow: 0 10px 24px rgba(30,166,114,.32);
+            box-shadow: none;
           }
           .suf-whatget-item p { font-size: 14.5px; font-weight: 600; color: var(--ink2); line-height: 1.5; max-width: 200px; }
 
@@ -140,8 +134,8 @@ export default function SignUpFormsPage() {
           }
 
           .suf-diagram-img {
-            border-radius: 16px; overflow: hidden; background: var(--soft);
-            box-shadow: 0 20px 50px rgba(15,22,35,.08);
+            border-radius: 10px; overflow: hidden; background: var(--soft);
+            box-shadow: none;
           }
           .suf-diagram-img img { width: 100%; height: auto; display: block; }
 
@@ -174,24 +168,20 @@ export default function SignUpFormsPage() {
               <h1 style={{ fontSize: 'clamp(32px,3.8vw,46px)' }}>Turn more visitors into subscribers,<br /><em style={{ color: 'var(--g)', fontStyle: 'normal' }}>without hurting the experience.</em></h1>
               <p className="section-sub">High-converting pop-ups and embedded forms, designed on-brand and integrated directly with your platform.</p>
               <div className="suf-btns">
-                <Link href={contactHref('sign-up-forms')} className="btn-primary">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
-                    <polygon points="5 3 19 12 5 21 5 3" />
-                  </svg>
-                  Book a Free Call
+                <Link href={contactHref('sign-up-forms')} className="btn-primary">Book a Free Call
                 </Link>
                 <Link href="/#cases" className="btn-ghost">See Case Studies →</Link>
               </div>
               <div className="suf-proof">
-                <span style={{ color: '#f5a623', fontSize: '15px', letterSpacing: '1px' }}>⭐⭐⭐⭐⭐</span>
+                <span style={{ color: '#f5a623', fontSize: '15px', letterSpacing: '1px' }}>★★★★★</span>
                 <span>5.0 · 752 reviews on Upwork</span>
               </div>
             </div>
 
             <div className="suf-hero-visual" data-reveal="right" style={{ transitionDelay: '150ms' }}>
               <Image
-                src="/images/services/sign-up-forms/hero-popup-signups.jpg"
-                alt="Sign-up pop-up on desktop and mobile offering 15% off, with smart exit-intent targeting and +28% list growth"
+                src="/images/real/services/sign-up-forms/hero-popup-signups.jpg"
+                alt="Sign-up pop-up on a stoneware store, on desktop and on a phone"
                 width={1400}
                 height={781}
                 priority
@@ -202,10 +192,6 @@ export default function SignUpFormsPage() {
 
         <section className="suf-whatget">
           <div className="wrap">
-            <div className="suf-whatget-head" data-reveal="up">
-              <div className="suf-whatget-tag">What You Get</div>
-              <h2>Everything included, <em style={{ color: 'var(--g)', fontStyle: 'normal' }}>nothing left to guess.</em></h2>
-            </div>
             <div className="suf-whatget-row">
               {whatYouGet.map((item, i) => (
                 <div key={item.label} className="suf-whatget-item" data-reveal="up" style={{ transitionDelay: `${i * 90}ms` }}>
@@ -233,8 +219,8 @@ export default function SignUpFormsPage() {
             </div>
             <div className="suf-diagram-img" data-reveal="zoom" style={{ transitionDelay: '120ms' }}>
               <Image
-                src="/images/services/sign-up-forms/on-brand-form-design.jpg"
-                alt="On-brand sign-up form designs including a center pop-up modal, slide-in corner drawer, embedded inline form, and sticky teaser capsule"
+                src="/images/real/services/sign-up-forms/on-brand-form-design.jpg"
+                alt="Four sign-up form styles: pop-up, corner form, inline banner and small tab"
                 width={1400}
                 height={764}
               />
@@ -246,8 +232,8 @@ export default function SignUpFormsPage() {
           <div className="wrap suf-feature-grid">
             <div className="suf-diagram-img" data-reveal="zoom" style={{ order: 1 }}>
               <Image
-                src="/images/services/sign-up-forms/trigger-strategy.jpg"
-                alt="Smart form triggers showing scroll depth, time on page, and exit-intent pop-up with a discount offer"
+                src="/images/real/services/sign-up-forms/trigger-strategy.jpg"
+                alt="Rules for when each form shows and when it stays hidden"
                 width={1400}
                 height={764}
               />
@@ -280,8 +266,8 @@ export default function SignUpFormsPage() {
             </div>
             <div className="suf-diagram-img" data-reveal="zoom" style={{ transitionDelay: '120ms' }}>
               <Image
-                src="/images/services/sign-up-forms/zero-party-data-capture.jpg"
-                alt="Two-step zero-party data capture: a preference question followed by email capture, routing subscribers into men's and women's style segments"
+                src="/images/real/services/sign-up-forms/zero-party-data-capture.jpg"
+                alt="Two step skin quiz on a phone and the profile it creates"
                 width={1400}
                 height={764}
               />
@@ -293,8 +279,8 @@ export default function SignUpFormsPage() {
           <div className="wrap suf-feature-grid">
             <div className="suf-diagram-img" data-reveal="zoom" style={{ order: 1 }}>
               <Image
-                src="/images/services/sign-up-forms/ab-testing-optimization.jpg"
-                alt="A/B split test comparing a static headline at 1.8% conversion with a personalized offer at 4.6%, lifting signup rate from 1.8% to 4.6%"
+                src="/images/real/services/sign-up-forms/ab-testing-optimization.jpg"
+                alt="Two pop-up versions and their sign-up rates in a sample test"
                 width={1400}
                 height={764}
               />

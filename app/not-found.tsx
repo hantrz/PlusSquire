@@ -5,15 +5,15 @@ import { ArrowLeft, Compass, BookOpen, Layers, Sparkles } from 'lucide-react'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: '404 — Page Not Found',
-  description: 'The page you are looking for could not be found. Explore PlusSquire’s Shopify, Klaviyo, and Email Marketing services.',
+  title: '404: Page Not Found',
+  description: 'The page you are looking for could not be found. Explore PlusSquire’s Klaviyo, email marketing and Shopify services.',
 }
 
 const quickLinks = [
   {
     icon: Layers,
     title: 'Explore All 15 Services',
-    desc: 'Custom Shopify themes, migrations, speed optimization, Klaviyo flows & deliverability.',
+    desc: 'Klaviyo flows, SMS, email design & deliverability, plus Shopify themes, migrations & speed.',
     href: '/services',
   },
   {
@@ -44,10 +44,7 @@ export default function NotFound() {
         <style>{`
           .nf-sec {
             padding: 88px 0 110px;
-            background:
-              radial-gradient(ellipse at top left, rgba(30, 166, 114, 0.14) 0%, transparent 58%),
-              radial-gradient(ellipse at bottom right, rgba(30, 166, 114, 0.12) 0%, transparent 58%),
-              #ffffff;
+            background: var(--tint);
             min-height: calc(100vh - 260px);
             display: flex;
             align-items: center;
@@ -62,7 +59,7 @@ export default function NotFound() {
             font-weight: 900;
             line-height: 1;
             letter-spacing: -0.04em;
-            background: linear-gradient(135deg, #1ea672 0%, #0f1623 85%);
+            background: var(--dark);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             margin-bottom: 14px;
@@ -99,7 +96,7 @@ export default function NotFound() {
             background: #ffffff;
             border: 1px solid var(--border);
             border-left: 3px solid var(--g);
-            border-radius: 16px;
+            border-radius: 10px;
             padding: 24px 22px;
             text-decoration: none;
             display: flex;
@@ -107,8 +104,7 @@ export default function NotFound() {
             transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
           }
           .nf-card:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 14px 34px rgba(15, 22, 35, 0.08);
+            box-shadow: none;
             border-color: var(--gm);
             border-left-color: var(--g);
           }

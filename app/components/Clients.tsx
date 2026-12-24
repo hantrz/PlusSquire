@@ -80,8 +80,7 @@ export default function Clients() {
         .client-logo-item:hover {
           opacity: 1;
           filter: grayscale(0%);
-          transform: scale(1.05);
-        }
+          }
         .client-logo-item img {
           height: 38px;
           width: auto;
@@ -107,10 +106,10 @@ export default function Clients() {
         .platform-item img { width: auto; object-fit: contain; transform-origin: center; transition: filter 0.3s ease, opacity 0.3s ease, transform 0.3s ease; }
 
         .platform-item.inverted img { filter: brightness(0) invert(1); opacity: 0.8; }
-        .platform-item.inverted img:hover { filter: brightness(0) invert(1) drop-shadow(0 0 8px rgba(28, 155, 112, 0.8)); opacity: 1; transform: scale(1.15); }
+        .platform-item.inverted img:hover { filter: brightness(0) invert(1) drop-shadow(0 0 8px rgba(28, 155, 112, 0.8)); opacity: 1; }
 
         .platform-item.natural img { opacity: 0.9; }
-        .platform-item.natural img:hover { filter: drop-shadow(0 0 8px rgba(28, 155, 112, 0.8)); opacity: 1; transform: scale(1.15); }
+        .platform-item.natural img:hover { filter: drop-shadow(0 0 8px rgba(28, 155, 112, 0.8)); opacity: 1; }
 
         @media(max-width:768px){
           .clients-track { gap: 40px; animation-duration: 24s; }
@@ -137,9 +136,9 @@ export default function Clients() {
 
       <section className="platforms">
         <div className="platforms-inner" data-reveal="up">
-          <h3>Works with the platforms you use</h3>
+          <h2>Works with the tools you already use</h2>
           <p className="platforms-sub">
-            Primary focus on Shopify and Klaviyo. Experience across HubSpot, Mailchimp, ActiveCampaign, Omnisend, WooCommerce, BigCommerce, and 15+ more platforms.
+            Primary focus on Klaviyo and Shopify. Experience across HubSpot, Mailchimp, ActiveCampaign, Omnisend, WooCommerce, BigCommerce, and 15+ more platforms.
           </p>
           <div className="platforms-row">
             {platforms.map((p) => (

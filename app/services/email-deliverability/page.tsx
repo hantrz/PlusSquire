@@ -24,7 +24,7 @@ export const metadata: Metadata = serviceMetadata({
   title: 'Email Deliverability Services for eCommerce & Klaviyo',
   description:
     'Land in the primary inbox, not the spam folder. Complete SPF, DKIM & DMARC authentication, branded sending domains, IP/domain warm-up, blacklist remediation, and ongoing inbox placement monitoring.',
-  image: '/images/services/email-deliverability/hero-email-deliverability.jpg',
+  image: '/images/real/services/email-deliverability/hero-email-deliverability.jpg',
 })
 
 const included = [
@@ -71,10 +71,7 @@ export default function EmailDeliverabilityPage() {
         <style>{`
           .edl-hero {
             padding: 64px 0 76px;
-            background:
-              radial-gradient(ellipse at top left, rgba(30, 166, 114, 0.14) 0%, transparent 60%),
-              radial-gradient(ellipse at bottom right, rgba(30, 166, 114, 0.14) 0%, transparent 60%),
-              #ffffff;
+            background: var(--tint);
             overflow: hidden; position: relative;
           }
           .edl-hero-grid { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 48px; align-items: center; }
@@ -85,8 +82,8 @@ export default function EmailDeliverabilityPage() {
           .edl-proof { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--ink3); }
 
           .edl-hero-visual {
-            position: relative; border-radius: 20px; overflow: hidden;
-            box-shadow: 0 28px 70px rgba(15,22,35,.09);
+            position: relative; border-radius: 10px; overflow: hidden;
+            box-shadow: none;
             max-width: 650px; width: 100%; margin: 0 auto; background: var(--soft);
           }
           .edl-hero-visual img { width: 100%; height: auto; display: block; }
@@ -98,10 +95,7 @@ export default function EmailDeliverabilityPage() {
 
           .edl-whatget {
             padding: 64px 0 72px; position: relative; overflow: hidden;
-            background:
-              radial-gradient(ellipse at top right, rgba(30,166,114,0.14) 0%, transparent 55%),
-              radial-gradient(ellipse at bottom left, rgba(30,166,114,0.10) 0%, transparent 55%),
-              var(--soft);
+            background: var(--tint);
             border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
           }
           .edl-whatget-head { text-align: center; max-width: 720px; margin: 0 auto 48px; }
@@ -128,9 +122,9 @@ export default function EmailDeliverabilityPage() {
           }
           .edl-whatget-ico {
             width: 54px; height: 54px; border-radius: 50%;
-            background: linear-gradient(135deg, #1ea672, #17845b); color: #fff;
+            background: var(--g); color: #fff;
             display: flex; align-items: center; justify-content: center;
-            box-shadow: 0 10px 24px rgba(30,166,114,.32);
+            box-shadow: none;
           }
           .edl-whatget-item p { font-size: 14.5px; font-weight: 600; color: var(--ink2); line-height: 1.5; max-width: 200px; }
 
@@ -156,8 +150,8 @@ export default function EmailDeliverabilityPage() {
           }
 
           .edl-diagram-img {
-            border-radius: 16px; overflow: hidden; background: var(--soft);
-            box-shadow: 0 20px 50px rgba(15,22,35,.08);
+            border-radius: 10px; overflow: hidden; background: var(--soft);
+            box-shadow: none;
           }
           .edl-diagram-img img { width: 100%; height: auto; display: block; }
 
@@ -195,24 +189,20 @@ export default function EmailDeliverabilityPage() {
                 Even the best email copy and design generate $0 if your subscribers never see them. We fix sender reputation, authenticate your domain, clean your list, and recover primary inbox placement across Gmail, Yahoo, Outlook, and Apple Mail.
               </p>
               <div className="edl-btns">
-                <Link href={contactHref('email-deliverability')} className="btn-primary">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
-                    <polygon points="5 3 19 12 5 21 5 3" />
-                  </svg>
-                  Get a Free Deliverability Audit
+                <Link href={contactHref('email-deliverability')} className="btn-primary">Get a Free Deliverability Audit
                 </Link>
                 <Link href="/#cases" className="btn-ghost">See Case Studies →</Link>
               </div>
               <div className="edl-proof">
-                <span style={{ color: '#f5a623', fontSize: '15px', letterSpacing: '1px' }}>⭐⭐⭐⭐⭐</span>
+                <span style={{ color: '#f5a623', fontSize: '15px', letterSpacing: '1px' }}>★★★★★</span>
                 <span>5.0 · 752 reviews on Upwork</span>
               </div>
             </div>
 
             <div className="edl-hero-visual" data-reveal="right" style={{ transitionDelay: '150ms' }}>
               <Image
-                src="/images/services/email-deliverability/hero-email-deliverability.jpg"
-                alt="Email deliverability dashboard showing 99.4% primary inbox placement, 98/100 sender score, and 0.02% compliant spam rate"
+                src="/images/real/services/email-deliverability/hero-email-deliverability.jpg"
+                alt="Brand emails in the primary inbox, with SPF, DKIM and DMARC all passing"
                 width={1400}
                 height={764}
                 priority
@@ -223,10 +213,6 @@ export default function EmailDeliverabilityPage() {
 
         <section className="edl-whatget">
           <div className="wrap">
-            <div className="edl-whatget-head" data-reveal="up">
-              <div className="edl-whatget-tag">What You Get</div>
-              <h2>Complete inbox protection, <em style={{ color: 'var(--g)', fontStyle: 'normal' }}>built for revenue.</em></h2>
-            </div>
             <div className="edl-whatget-row">
               {whatYouGet.map((item, i) => (
                 <div key={item.label} className="edl-whatget-item" data-reveal="up" style={{ transitionDelay: `${i * 90}ms` }}>
@@ -254,8 +240,8 @@ export default function EmailDeliverabilityPage() {
             </div>
             <div className="edl-diagram-img" data-reveal="zoom" style={{ transitionDelay: '120ms' }}>
               <Image
-                src="/images/services/email-deliverability/dns-authentication-compliance.jpg"
-                alt="Technical DNS authentication matrix showing SPF, DKIM 2048-bit, DMARC pass status, branded sending domain verification, and one-click unsubscribe compliance"
+                src="/images/real/services/email-deliverability/dns-authentication-compliance.jpg"
+                alt="DNS records for SPF, DKIM and DMARC on a demo domain, checked in a terminal"
                 width={1400}
                 height={764}
               />
@@ -267,8 +253,8 @@ export default function EmailDeliverabilityPage() {
           <div className="wrap edl-feature-grid">
             <div className="edl-diagram-img" data-reveal="zoom" style={{ order: 1 }}>
               <Image
-                src="/images/services/email-deliverability/domain-warmup-recovery.jpg"
-                alt="30-day guided domain and IP warm-up curve showing open rate recovery from 18% to 48.4% and clean blacklist status"
+                src="/images/real/services/email-deliverability/domain-warmup-recovery.jpg"
+                alt="Thirty day warm-up schedule in a spreadsheet, with stop rules for each stage"
                 width={1400}
                 height={764}
               />
@@ -304,8 +290,8 @@ export default function EmailDeliverabilityPage() {
             </div>
             <div className="edl-diagram-img" data-reveal="zoom" style={{ transitionDelay: '120ms' }}>
               <Image
-                src="/images/services/email-deliverability/list-hygiene-sunset.jpg"
-                alt="List hygiene filtration funnel separating 30, 60, and 90-day engaged segments from spam traps, hard bounces, and automated sunset flows"
+                src="/images/real/services/email-deliverability/list-hygiene-sunset.jpg"
+                alt="Sunset flow that asks quiet subscribers to stay, then stops emailing them"
                 width={1400}
                 height={764}
               />
@@ -317,8 +303,8 @@ export default function EmailDeliverabilityPage() {
           <div className="wrap edl-feature-grid">
             <div className="edl-diagram-img" data-reveal="zoom" style={{ order: 1 }}>
               <Image
-                src="/images/services/email-deliverability/postmaster-inbox-monitoring.jpg"
-                alt="Ongoing Postmaster and inbox monitoring radar console showing high Google Postmaster reputation, 100% healthy Microsoft SNDS, and BFCM readiness"
+                src="/images/real/services/email-deliverability/postmaster-inbox-monitoring.jpg"
+                alt="Spam rate chart for a demo domain with the 0.10% limit marked and a note on what was done"
                 width={1400}
                 height={764}
               />
@@ -443,7 +429,7 @@ export default function EmailDeliverabilityPage() {
             },
             {
               q: 'Will cleaning our list reduce our email revenue?',
-              a: 'No—it increases revenue. Unengaged subscribers rarely buy, but mailing them damages your sender reputation and pushes emails for your actual buyers into spam. Suppressing dead profiles lowers your monthly Klaviyo bill and lifts inbox placement for paying customers.',
+              a: 'No, it increases revenue. Unengaged subscribers rarely buy, but mailing them damages your sender reputation and pushes emails for your actual buyers into spam. Suppressing dead profiles lowers your monthly Klaviyo bill and lifts inbox placement for paying customers.',
             },
             {
               q: 'Do we have to stop sending emails during the warm-up?',

@@ -7,7 +7,7 @@ import '../7-day-flash-growth-case-study/case-study.css'
 const slug = '/case-studies/dtc-fashion-klaviyo-flows-case-study'
 const title = 'How We Drove a 42% Email Revenue Lift & 3.8x Flow ROI for a DTC Fashion Brand'
 const description =
-  'How PlusSquire rebuilt a DTC fashion brand’s entire Klaviyo automation stack—Welcome Series, Added-to-Cart, Abandoned Checkout, Browse Abandonment, and VIP Post-Purchase flows—achieving a 58% open rate and 42% lift in attributed revenue.'
+  'How PlusSquire rebuilt a DTC fashion brand’s entire Klaviyo automation stack (Welcome Series, Added-to-Cart, Abandoned Checkout, Browse Abandonment, and VIP Post-Purchase flows), achieving a 58% open rate and 42% lift in attributed revenue.'
 
 export const metadata: Metadata = {
   title,
@@ -19,13 +19,13 @@ export const metadata: Metadata = {
     siteName: SITE_NAME,
     title: `${title} | ${SITE_NAME}`,
     description,
-    images: [{ url: '/images/services/flow-setup/hero-flows-autopilot.jpg', width: 1400, height: 764 }],
+    images: [{ url: '/images/real/case-studies/dtc-fashion.jpg', width: 1400, height: 764 }],
   },
   twitter: {
     card: 'summary_large_image',
     title: `${title} | ${SITE_NAME}`,
     description,
-    images: ['/images/services/flow-setup/hero-flows-autopilot.jpg'],
+    images: ['/images/real/case-studies/dtc-fashion.jpg'],
   },
 }
 
@@ -71,6 +71,10 @@ const html = String.raw`
       </div>
     </div>
   </header>
+  <figure class="case-cover">
+    <img src="/images/real/case-studies/dtc-fashion.jpg" alt="Navy and cream striped knitted jumper" width="1400" height="764" />
+    <figcaption>Photo for illustration. The client's name is kept private.</figcaption>
+  </figure>
 
   <main class="container">
     <div class="content-container">
@@ -93,14 +97,14 @@ const html = String.raw`
           </div>
         </div>
         <div class="headline-notice">
-          <strong>Strategic Insight:</strong> Apparel shoppers abandon carts primarily over fit uncertainty and shipping questions—not just price. By adding dynamic size/fit guides, real customer measurements in UGC blocks, and splitting first-time visitors from repeat VIPs, we lifted checkout recovery without giving away unnecessary discounts.
+          <strong>Strategic Insight:</strong> Apparel shoppers abandon carts primarily over fit uncertainty and shipping questions, not just price. By adding dynamic size/fit guides, real customer measurements in UGC blocks, and splitting first-time visitors from repeat VIPs, we lifted checkout recovery without giving away unnecessary discounts.
         </div>
       </section>
 
       <section class="article-section">
         <h2 class="section-title">The Challenge: High Ad Spend, Leaky Post-Click Retention</h2>
         <p class="lead-p">
-          This DTC fashion brand was scaling paid social spend on Meta and TikTok, driving tens of thousands of monthly store visitors—but their Klaviyo account was still running the basic starter templates they set up three years earlier.
+          This DTC fashion brand was scaling paid social spend on Meta and TikTok, driving tens of thousands of monthly store visitors, but their Klaviyo account was still running the basic starter templates they set up three years earlier.
         </p>
         <p>
           They had no custom <code>Added to Cart</code> trigger (missing shoppers who added items to the slide-cart without starting checkout), their Welcome Series consisted of a single 10%-off email, and every post-purchase buyer received the exact same generic receipt regardless of whether they spent $48 or $420.
@@ -157,7 +161,7 @@ const html = String.raw`
             <span class="day-revenue-tag">61.4% Open Rate</span>
           </div>
           <h3>4-Email Editorial Welcome Journey</h3>
-          <p>Upgraded their pop-up to capture style preference in Step 1, then branched the Welcome Series dynamically so dress shoppers saw seasonal dresses while activewear shoppers saw performance sets—coded in crisp, dark-mode-safe HTML.</p>
+          <p>Upgraded their pop-up to capture style preference in Step 1, then branched the Welcome Series dynamically so dress shoppers saw seasonal dresses while activewear shoppers saw performance sets, coded in crisp, dark-mode-safe HTML.</p>
         </div>
 
         <div class="day-step-card">

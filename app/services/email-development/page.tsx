@@ -15,7 +15,7 @@ export const metadata: Metadata = serviceMetadata({
   slug: 'email-development',
   title: "HTML Email Development",
   description: "Hand-coded, Outlook-proof HTML email development from Figma: VML buttons, dark mode support, editable ESP templates for Klaviyo, Mailchimp, Marketo, HubSpot and SFMC, tested before every send.",
-  image: '/images/services/email-development/hero-code-renders.jpg',
+  image: '/images/real/services/email-development/hero-code-renders.jpg',
 })
 
 const edvIncluded = [
@@ -50,10 +50,7 @@ export default function EmailDevelopmentPage() {
         <style>{`
           .edv-hero {
             padding: 64px 0 76px;
-            background:
-              radial-gradient(ellipse at top left, rgba(30, 166, 114, 0.14) 0%, transparent 60%),
-              radial-gradient(ellipse at bottom right, rgba(30, 166, 114, 0.14) 0%, transparent 60%),
-              #ffffff;
+            background: var(--tint);
             overflow: hidden; position: relative;
           }
           .edv-hero-grid { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 48px; align-items: center; }
@@ -64,8 +61,8 @@ export default function EmailDevelopmentPage() {
           .edv-proof { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--ink3); }
 
           .edv-hero-visual {
-            position: relative; border-radius: 20px; overflow: hidden;
-            box-shadow: 0 28px 70px rgba(15,22,35,.09);
+            position: relative; border-radius: 10px; overflow: hidden;
+            box-shadow: none;
             max-width: 650px; width: 100%; margin: 0 auto; background: var(--soft);
           }
           .edv-hero-visual img { width: 100%; height: auto; display: block; }
@@ -81,10 +78,7 @@ export default function EmailDevelopmentPage() {
              rules, not stacked inside a container. */
           .edv-whatget {
             padding: 64px 0 72px; position: relative; overflow: hidden;
-            background:
-              radial-gradient(ellipse at top right, rgba(30,166,114,0.14) 0%, transparent 55%),
-              radial-gradient(ellipse at bottom left, rgba(30,166,114,0.10) 0%, transparent 55%),
-              var(--soft);
+            background: var(--tint);
             border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
           }
           .edv-whatget-head { text-align: center; max-width: 720px; margin: 0 auto 48px; }
@@ -111,9 +105,9 @@ export default function EmailDevelopmentPage() {
           }
           .edv-whatget-ico {
             width: 54px; height: 54px; border-radius: 50%;
-            background: linear-gradient(135deg, #1ea672, #17845b); color: #fff;
+            background: var(--g); color: #fff;
             display: flex; align-items: center; justify-content: center;
-            box-shadow: 0 10px 24px rgba(30,166,114,.32);
+            box-shadow: none;
           }
           .edv-whatget-item p { font-size: 14.5px; font-weight: 600; color: var(--ink2); line-height: 1.5; max-width: 200px; }
 
@@ -139,8 +133,8 @@ export default function EmailDevelopmentPage() {
           }
 
           .edv-diagram-img {
-            border-radius: 16px; overflow: hidden; background: var(--soft);
-            box-shadow: 0 20px 50px rgba(15,22,35,.08);
+            border-radius: 10px; overflow: hidden; background: var(--soft);
+            box-shadow: none;
           }
           .edv-diagram-img img { width: 100%; height: auto; display: block; }
 
@@ -173,24 +167,20 @@ export default function EmailDevelopmentPage() {
               <h1 style={{ fontSize: 'clamp(32px,3.8vw,46px)' }}>Code that renders<br /><em style={{ color: 'var(--g)', fontStyle: 'normal' }}>the same everywhere.</em></h1>
               <p className="section-sub">Clean, hand-coded HTML/CSS that displays correctly in Gmail, Outlook, Apple Mail, Yahoo and everywhere else your subscribers actually read.</p>
               <div className="edv-btns">
-                <Link href={contactHref('email-development')} className="btn-primary">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
-                    <polygon points="5 3 19 12 5 21 5 3" />
-                  </svg>
-                  Book a Free Call
+                <Link href={contactHref('email-development')} className="btn-primary">Book a Free Call
                 </Link>
                 <Link href="/#cases" className="btn-ghost">See Case Studies →</Link>
               </div>
               <div className="edv-proof">
-                <span style={{ color: '#f5a623', fontSize: '15px', letterSpacing: '1px' }}>⭐⭐⭐⭐⭐</span>
+                <span style={{ color: '#f5a623', fontSize: '15px', letterSpacing: '1px' }}>★★★★★</span>
                 <span>5.0 · 752 reviews on Upwork</span>
               </div>
             </div>
 
             <div className="edv-hero-visual" data-reveal="right" style={{ transitionDelay: '150ms' }}>
               <Image
-                src="/images/services/email-development/hero-code-renders.jpg"
-                alt="Hand-coded email rendering flawlessly across laptop, phone and tablet with 100% inbox placement and zero layout shifts"
+                src="/images/real/services/email-development/hero-code-renders.jpg"
+                alt="Email HTML in a code editor next to the finished email"
                 width={1400}
                 height={764}
               />
@@ -200,10 +190,6 @@ export default function EmailDevelopmentPage() {
 
         <section className="edv-whatget">
           <div className="wrap">
-            <div className="edv-whatget-head" data-reveal="up">
-              <div className="edv-whatget-tag">What You Get</div>
-              <h2>Everything included, <em style={{ color: 'var(--g)', fontStyle: 'normal' }}>nothing left to guess.</em></h2>
-            </div>
             <div className="edv-whatget-row">
               {whatYouGet.map((item, i) => (
                 <div key={item.label} className="edv-whatget-item" data-reveal="up" style={{ transitionDelay: `${i * 90}ms` }}>
@@ -232,8 +218,8 @@ export default function EmailDevelopmentPage() {
             </div>
             <div className="edv-diagram-img" data-reveal="zoom" style={{ transitionDelay: '120ms' }}>
               <Image
-                src="/images/services/email-development/cross-client-compatibility.jpg"
-                alt="Email template certified Gmail compatible, Outlook tested for 2016-365, Apple Mail flawless, and Yahoo verified with VML and ghost tables"
+                src="/images/real/services/email-development/cross-client-compatibility.jpg"
+                alt="One email checked in eight inboxes, including Outlook and dark mode"
                 width={1400}
                 height={764}
               />
@@ -245,8 +231,8 @@ export default function EmailDevelopmentPage() {
           <div className="wrap edv-feature-grid">
             <div className="edv-diagram-img" data-reveal="zoom">
               <Image
-                src="/images/services/email-development/accessible-fast-code.jpg"
-                alt="Bloated code over 102KB and clipped by Gmail compared against lean HTML under 75KB that is screen-reader accessible and blazing fast to load"
+                src="/images/real/services/email-development/accessible-fast-code.jpg"
+                alt="Email code with live text and alt text, next to a pre-send check showing 68 KB"
                 width={1400}
                 height={764}
               />
@@ -279,8 +265,8 @@ export default function EmailDevelopmentPage() {
             </div>
             <div className="edv-diagram-img" data-reveal="zoom" style={{ transitionDelay: '120ms' }}>
               <Image
-                src="/images/services/email-development/dynamic-content-hub.jpg"
-                alt="Dynamic Liquid logic powering first-name personalization, VIP tiered discounts, abandoned cart items, and location-based shipping notices"
+                src="/images/real/services/email-development/dynamic-content-hub.jpg"
+                alt="One email template showing different products and offers to two readers"
                 width={1400}
                 height={764}
               />
@@ -292,8 +278,8 @@ export default function EmailDevelopmentPage() {
           <div className="wrap edv-feature-grid">
             <div className="edv-diagram-img" data-reveal="zoom">
               <Image
-                src="/images/services/email-development/qa-testing-results.jpg"
-                alt="99.7% flawless client compatibility score tested across Gmail, Outlook, Apple Mail, Yahoo and AOL with zero broken tables and dark mode certified"
+                src="/images/real/services/email-development/qa-testing-results.jpg"
+                alt="Test log for an email launch, with each inbox marked pass or fixed"
                 width={1400}
                 height={764}
               />
@@ -313,12 +299,12 @@ export default function EmailDevelopmentPage() {
         </section>
 
         <ServiceGallery
-          tag="Rendering Proof"
+          tag="Sample test"
           title="The same email, in every inbox"
-          sub="Real test results from a client template, shared with permission."
+          sub="A sample test for a demo email. You get one like this for every template."
           items={[
-            { label: "Rendering test grid of one template across email clients", alt: "Email rendering test results across email clients", src: "/images/services/email-development/qa-testing-results.jpg" },
-            { label: "Light vs dark mode of the same email", alt: "The same email in light and dark mode", src: "/images/services/email-development/cross-client-compatibility.jpg" },
+            { label: "Rendering test grid of one template across email clients", alt: "Test log for an email launch, with each inbox marked pass or fixed", src: "/images/real/services/email-development/qa-testing-results.jpg" },
+            { label: "Light vs dark mode of the same email", alt: "One email checked in eight inboxes, including Outlook and dark mode", src: "/images/real/services/email-development/cross-client-compatibility.jpg" },
           ]}
         />
 

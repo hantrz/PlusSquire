@@ -15,7 +15,7 @@ export const metadata: Metadata = serviceMetadata({
   slug: 'email-automations',
   title: "Email Automations for Mailchimp, HubSpot & More",
   description: "Email automations built on Mailchimp, Campaign Monitor, HubSpot, ActiveCampaign and other platforms: welcome, cart recovery, post-purchase and win-back sequences that run on autopilot.",
-  image: '/images/services/email-automations/hero-autopilot-revenue.jpg',
+  image: '/images/real/services/email-automations/hero-autopilot-revenue.jpg',
 })
 
 const eauIncluded = [
@@ -50,10 +50,7 @@ export default function EmailAutomationsPage() {
         <style>{`
           .eau-hero {
             padding: 64px 0 76px;
-            background:
-              radial-gradient(ellipse at top left, rgba(30, 166, 114, 0.14) 0%, transparent 60%),
-              radial-gradient(ellipse at bottom right, rgba(30, 166, 114, 0.14) 0%, transparent 60%),
-              #ffffff;
+            background: var(--tint);
             overflow: hidden; position: relative;
           }
           .eau-hero-grid { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 48px; align-items: center; }
@@ -64,8 +61,8 @@ export default function EmailAutomationsPage() {
           .eau-proof { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--ink3); }
 
           .eau-hero-visual {
-            position: relative; border-radius: 20px; overflow: hidden;
-            box-shadow: 0 28px 70px rgba(15,22,35,.09);
+            position: relative; border-radius: 10px; overflow: hidden;
+            box-shadow: none;
             max-width: 650px; width: 100%; margin: 0 auto; background: var(--soft);
           }
           .eau-hero-visual img { width: 100%; height: auto; display: block; }
@@ -81,10 +78,7 @@ export default function EmailAutomationsPage() {
              rules, not stacked inside a container. */
           .eau-whatget {
             padding: 64px 0 72px; position: relative; overflow: hidden;
-            background:
-              radial-gradient(ellipse at top right, rgba(30,166,114,0.14) 0%, transparent 55%),
-              radial-gradient(ellipse at bottom left, rgba(30,166,114,0.10) 0%, transparent 55%),
-              var(--soft);
+            background: var(--tint);
             border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
           }
           .eau-whatget-head { text-align: center; max-width: 720px; margin: 0 auto 48px; }
@@ -111,9 +105,9 @@ export default function EmailAutomationsPage() {
           }
           .eau-whatget-ico {
             width: 54px; height: 54px; border-radius: 50%;
-            background: linear-gradient(135deg, #1ea672, #17845b); color: #fff;
+            background: var(--g); color: #fff;
             display: flex; align-items: center; justify-content: center;
-            box-shadow: 0 10px 24px rgba(30,166,114,.32);
+            box-shadow: none;
           }
           .eau-whatget-item p { font-size: 14.5px; font-weight: 600; color: var(--ink2); line-height: 1.5; max-width: 200px; }
 
@@ -139,8 +133,8 @@ export default function EmailAutomationsPage() {
           }
 
           .eau-diagram-img {
-            border-radius: 16px; overflow: hidden; background: var(--soft);
-            box-shadow: 0 20px 50px rgba(15,22,35,.08);
+            border-radius: 10px; overflow: hidden; background: var(--soft);
+            box-shadow: none;
           }
           .eau-diagram-img img { width: 100%; height: auto; display: block; }
 
@@ -174,24 +168,20 @@ export default function EmailAutomationsPage() {
               <p className="section-sub">Welcome, abandoned cart, post-purchase and win-back flows, built once and left to quietly earn revenue in the background, every single day.</p>
               <p style={{ fontSize: '14px', color: 'var(--ink3)', margin: '-18px 0 28px' }}>On Klaviyo? See <Link href="/services/flow-setup" style={{ color: 'var(--g)', fontWeight: 700 }}>Flow Setup →</Link></p>
               <div className="eau-btns">
-                <Link href={contactHref('email-automations')} className="btn-primary">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
-                    <polygon points="5 3 19 12 5 21 5 3" />
-                  </svg>
-                  Book a Free Call
+                <Link href={contactHref('email-automations')} className="btn-primary">Book a Free Call
                 </Link>
                 <Link href="/#cases" className="btn-ghost">See Case Studies →</Link>
               </div>
               <div className="eau-proof">
-                <span style={{ color: '#f5a623', fontSize: '15px', letterSpacing: '1px' }}>⭐⭐⭐⭐⭐</span>
+                <span style={{ color: '#f5a623', fontSize: '15px', letterSpacing: '1px' }}>★★★★★</span>
                 <span>5.0 · 752 reviews on Upwork</span>
               </div>
             </div>
 
             <div className="eau-hero-visual" data-reveal="right" style={{ transitionDelay: '150ms' }}>
               <Image
-                src="/images/services/email-automations/hero-autopilot-revenue.jpg"
-                alt="Klaviyo automation flows on a tablet driving 30% of store revenue and $42,850 in autopilot revenue with 24/7 smart triggers"
+                src="/images/real/services/email-automations/hero-autopilot-revenue.jpg"
+                alt="Welcome series open on a desktop screen: a trigger, three emails and the waits between them"
                 width={1400}
                 height={764}
               />
@@ -201,10 +191,6 @@ export default function EmailAutomationsPage() {
 
         <section className="eau-whatget">
           <div className="wrap">
-            <div className="eau-whatget-head" data-reveal="up">
-              <div className="eau-whatget-tag">What You Get</div>
-              <h2>Everything included, <em style={{ color: 'var(--g)', fontStyle: 'normal' }}>nothing left to guess.</em></h2>
-            </div>
             <div className="eau-whatget-row">
               {whatYouGet.map((item, i) => (
                 <div key={item.label} className="eau-whatget-item" data-reveal="up" style={{ transitionDelay: `${i * 90}ms` }}>
@@ -231,8 +217,8 @@ export default function EmailAutomationsPage() {
             </div>
             <div className="eau-diagram-img" data-reveal="zoom" style={{ transitionDelay: '120ms' }}>
               <Image
-                src="/images/services/email-automations/welcome-series.jpg"
-                alt="Three-email welcome series from signup: instant welcome with 10% code, brand story and founder values, then social proof and best sellers leading to a first purchase"
+                src="/images/real/services/email-automations/welcome-series.jpg"
+                alt="Three welcome emails for a demo stoneware brand, side by side"
                 width={1400}
                 height={781}
               />
@@ -244,8 +230,8 @@ export default function EmailAutomationsPage() {
           <div className="wrap eau-feature-grid">
             <div className="eau-diagram-img" data-reveal="zoom">
               <Image
-                src="/images/services/email-automations/abandoned-cart-browse.jpg"
-                alt="Abandoned cart with lost intent recovered through smart-delay reminders and one-click checkout, a 24.8% flow recovery rate"
+                src="/images/real/services/email-automations/abandoned-cart-browse.jpg"
+                alt="Abandoned cart email with the saved items, next to the flow that sends it"
                 width={1400}
                 height={781}
               />
@@ -279,8 +265,8 @@ export default function EmailAutomationsPage() {
             </div>
             <div className="eau-diagram-img" data-reveal="zoom" style={{ transitionDelay: '120ms' }}>
               <Image
-                src="/images/services/email-automations/post-purchase.jpg"
-                alt="Post-purchase and customer retention flows around a loyalty hub: order and shipping updates, cross-sell upsell, UGC review request and replenishment reminder"
+                src="/images/real/services/email-automations/post-purchase.jpg"
+                alt="Post-purchase emails: care guide and review request for demo brands"
                 width={1400}
                 height={764}
               />
@@ -292,8 +278,8 @@ export default function EmailAutomationsPage() {
           <div className="wrap eau-feature-grid">
             <div className="eau-diagram-img" data-reveal="zoom">
               <Image
-                src="/images/services/email-automations/win-back-sunset.jpg"
-                alt="Win-back re-engagement rising from 12% to 38% with a sunset flow that cleans unengaged contacts to protect sender reputation and domain health"
+                src="/images/real/services/email-automations/win-back-sunset.jpg"
+                alt="Win-back email and the steps that stop mailing people who never reply"
                 width={1400}
                 height={764}
               />

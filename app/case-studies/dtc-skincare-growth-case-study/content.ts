@@ -17,7 +17,7 @@ export const caseStudyHtml = String.raw`
 
         <div class="tag-badge">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-          Shopify Engineering · Klaviyo Automation · Growth Architecture
+          Klaviyo Automation · Shopify Engineering · Growth Architecture
         </div>
 
         <h1 class="hero-title">
@@ -50,6 +50,10 @@ export const caseStudyHtml = String.raw`
       </div>
     </div>
   </header>
+  <figure class="case-cover">
+    <img src="/images/real/case-studies/skincare.jpg" alt="Glass bottles of botanical oil on a table" width="1400" height="764" />
+    <figcaption>Photo for illustration. The client's name is kept private.</figcaption>
+  </figure>
 
   <!-- MAIN ARTICLE -->
   <main class="container">
@@ -614,7 +618,7 @@ export const caseStudyHtml = String.raw`
       <section class="testimonial-box">
         <div class="testimonial-top-row">
           <div class="stars">★★★★★</div>
-          <div class="testimonial-cat">Shopify + Klaviyo</div>
+          <div class="testimonial-cat">Klaviyo + Shopify</div>
         </div>
         <blockquote class="testimonial-quote">
           “PlusSquire rebuilt our entire Shopify customer journey and Klaviyo automation stack from the ground up. Their team handled design, Liquid engineering, and flow logic with zero friction. Our flows went from generating 12% of revenue to over 32% within 90 days. Zahidul and his team are in a league of their own.”

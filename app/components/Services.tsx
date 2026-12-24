@@ -82,11 +82,11 @@ export default function Services() {
         }
         .services::before {
           width: 440px; height: 440px; top: -140px; right: -100px;
-          background: radial-gradient(circle, rgba(30,166,114,.16), transparent 70%);
+          background: transparent;
         }
         .services::after {
           width: 380px; height: 380px; bottom: -120px; left: -80px;
-          background: radial-gradient(circle, rgba(30,166,114,.10), transparent 70%);
+          background: transparent;
         }
         .services .wrap { position: relative; z-index: 1; }
 
@@ -121,7 +121,7 @@ export default function Services() {
         .svc-card {
           position: relative; overflow: hidden;
           background: #fff; padding: 40px 32px;
-          border: 1px solid var(--border); border-radius: 16px;
+          border: 1px solid var(--border); border-radius: 10px;
           cursor: pointer; transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
           text-decoration: none; display: block;
         }
@@ -133,18 +133,17 @@ export default function Services() {
         }
         .svc-card:hover::before { width: 100%; }
         .svc-card:hover {
-          transform: translateY(-6px) scale(1.015);
-          box-shadow: 0 12px 36px rgba(30, 166, 114, 0.22);
+          box-shadow: none;
           background: #f8fefb;
         }
 
         .svc-ico {
           width: 56px; height: 56px; background: var(--gl);
-          border-radius: 14px; display: flex; align-items: center;
+          border-radius: 10px; display: flex; align-items: center;
           justify-content: center; margin-bottom: 22px; color: var(--g);
           transition: transform 0.35s ease, background 0.35s ease, color 0.35s ease;
         }
-        .svc-card:hover .svc-ico { background: var(--g); color: #fff; transform: scale(1.08) rotate(-4deg); }
+        .svc-card:hover .svc-ico { background: var(--g); color: #fff; }
         .svc-count {
           font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em;
           color: var(--g); margin-bottom: 8px;

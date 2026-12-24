@@ -35,20 +35,19 @@ export function Insights({ hideHeader = false }: { hideHeader?: boolean }) {
           align-items: center;
           background: #ffffff;
           border: 1px solid var(--border);
-          border-radius: 22px;
+          border-radius: 10px;
           padding: 24px;
           margin-bottom: 44px;
           text-decoration: none;
-          box-shadow: 0 18px 44px rgba(15, 22, 35, 0.06);
+          box-shadow: none;
           transition: transform 0.24s ease, box-shadow 0.24s ease, border-color 0.24s ease;
         }
         .ins-featured:hover {
-          transform: translateY(-3px);
-          box-shadow: 0 24px 56px rgba(30, 166, 114, 0.12);
+          box-shadow: none;
           border-color: var(--gm);
         }
         .ins-feat-img {
-          border-radius: 14px;
+          border-radius: 10px;
           overflow: hidden;
           background: var(--soft);
           border: 1px solid var(--border);
@@ -62,8 +61,7 @@ export function Insights({ hideHeader = false }: { hideHeader?: boolean }) {
           transition: transform 0.35s ease;
         }
         .ins-featured:hover .ins-feat-img img {
-          transform: scale(1.03);
-        }
+          }
         .ins-feat-body {
           padding: 12px 16px 12px 4px;
         }
@@ -146,7 +144,7 @@ export function Insights({ hideHeader = false }: { hideHeader?: boolean }) {
         .ins-card {
           background: #ffffff;
           border: 1px solid var(--border);
-          border-radius: 18px;
+          border-radius: 10px;
           overflow: hidden;
           cursor: pointer;
           transition: box-shadow 0.22s ease, transform 0.22s ease, border-color 0.22s ease;
@@ -157,8 +155,7 @@ export function Insights({ hideHeader = false }: { hideHeader?: boolean }) {
           z-index: 1;
         }
         .ins-card:hover {
-          box-shadow: 0 16px 36px rgba(15, 22, 35, 0.08);
-          transform: translateY(-4px);
+          box-shadow: none;
           border-color: var(--gm);
         }
         .ins-thumb-img {
@@ -177,8 +174,7 @@ export function Insights({ hideHeader = false }: { hideHeader?: boolean }) {
           transition: transform 0.35s ease;
         }
         .ins-card:hover .ins-thumb-img img {
-          transform: scale(1.04);
-        }
+          }
         .ins-body {
           padding: 24px 22px;
           display: flex;
@@ -376,7 +372,7 @@ const processSteps = [
     num: '01',
     icon: SearchCheck,
     title: 'Deep Audit & Revenue Roadmap',
-    body: 'We audit your Shopify store speed, conversion bottlenecks, Klaviyo flows, deliverability, and segmentation—giving you a ranked action plan of quick wins.',
+    body: 'We audit your Shopify store speed, conversion bottlenecks, Klaviyo flows, deliverability, and segmentation, giving you a ranked action plan of quick wins.',
   },
   {
     num: '02',
@@ -388,7 +384,7 @@ const processSteps = [
     num: '03',
     icon: Code2,
     title: 'Bulletproof Build & 50+ Device QA',
-    body: 'We hand-code clean Shopify Liquid and responsive HTML emails tested across 50+ email clients—including Outlook, Apple Mail, and Gmail Dark Mode.',
+    body: 'We hand-code clean Shopify Liquid and responsive HTML emails tested across 50+ email clients, including Outlook, Apple Mail, and Gmail Dark Mode.',
   },
   {
     num: '04',
@@ -411,16 +407,15 @@ export function ProcessSection() {
         .proc-card {
           background: var(--soft);
           border: 1px solid var(--border);
-          border-radius: 18px;
+          border-radius: 10px;
           padding: 32px 26px;
           position: relative;
           transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease, background .25s ease;
         }
         .proc-card:hover {
-          transform: translateY(-5px);
           background: #fff;
           border-color: var(--gm);
-          box-shadow: 0 14px 36px rgba(30, 166, 114, 0.14);
+          box-shadow: none;
         }
         .proc-top {
           display: flex;
@@ -429,7 +424,7 @@ export function ProcessSection() {
           margin-bottom: 22px;
         }
         .proc-ico {
-          width: 48px; height: 48px; border-radius: 12px;
+          width: 48px; height: 48px; border-radius: 10px;
           background: var(--gl); color: var(--g);
           display: flex; align-items: center; justify-content: center;
           transition: background .25s ease, color .25s ease;
@@ -438,7 +433,7 @@ export function ProcessSection() {
           background: var(--g); color: #fff;
         }
         .proc-step-num {
-          font-family: 'Inter', sans-serif;
+          font-family: inherit;
           font-size: 28px;
           font-weight: 800;
           color: var(--gm);
@@ -462,7 +457,7 @@ export function ProcessSection() {
         <div className="wrap">
           <div className="sh-row" data-reveal="up">
             <h2>From audit to revenue in <em>4 clear steps.</em></h2>
-            <p className="section-sub">A battle-tested system refined across 800+ Shopify and Klaviyo projects.</p>
+            <p className="section-sub">A battle-tested system refined across 800+ Klaviyo and Shopify projects.</p>
           </div>
           <div className="proc-grid">
             {processSteps.map((s, i) => (
@@ -484,7 +479,7 @@ export function ProcessSection() {
 
 /* ══════════════ ABOUT & FOUNDER AUTHORITY ══════════════ */
 const checks = [
-  '13+ Years Klaviyo, Email Design & Bulletproof HTML Email Development',
+  '14 Years Klaviyo, Email Design & Bulletproof HTML Email Development',
   '2+ Years Custom Shopify OS 2.0 Liquid Theme Development & Speed Tuning',
   'Top Rated Plus on Upwork (Top 3% Talent · 100% Job Success · 800+ Projects)',
   'Pixel-perfect Figma/PSD to Klaviyo HTML tested on 50+ email clients & Dark Mode',
@@ -498,11 +493,11 @@ export function About() {
         .about { background: var(--dark); padding: 96px 0; position: relative; overflow: hidden; }
         .about-grid { display: grid; grid-template-columns: 0.92fr 1.08fr; gap: 72px; align-items: center; }
         .about-vis {
-          border-radius: 22px;
+          border-radius: 10px;
           overflow: hidden;
           background: var(--dark2);
           border: 1px solid rgba(255,255,255,.12);
-          box-shadow: 0 24px 64px rgba(0,0,0,.35);
+          box-shadow: none;
         }
         .av-photo-wrap {
           position: relative;
@@ -519,7 +514,7 @@ export function About() {
           background: rgba(9, 13, 22, 0.9);
           backdrop-filter: blur(12px);
           border: 1px solid rgba(255,255,255,0.14);
-          border-radius: 14px;
+          border-radius: 10px;
           padding: 14px 18px;
           display: flex;
           align-items: center;
@@ -544,7 +539,7 @@ export function About() {
         .av-row { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid rgba(255,255,255,.08); background: #0d1320; }
         .av-stat { padding: 20px 16px; text-align: center; border-right: 1px solid rgba(255,255,255,.07); }
         .av-stat:last-child { border-right: none; }
-        .av-num { font-family: 'Inter', sans-serif; font-size: 25px; font-weight: 800; color: var(--g); }
+        .av-num { font-family: inherit; font-size: 25px; font-weight: 800; color: var(--g); }
         .av-lbl { font-size: 11.5px; color: rgba(255,255,255,.5); margin-top: 3px; font-weight: 600; }
         .about h2 { color: #fff; text-align: left; margin-top: 0; }
         .about p { color: rgba(255,255,255,.68); font-size: 15.5px; line-height: 1.8; margin-bottom: 16px; }
@@ -564,9 +559,9 @@ export function About() {
         /* White-Label Partner Callout Bar */
         .partner-bar {
           margin-top: 64px;
-          background: linear-gradient(135deg, rgba(30,166,114,0.14), rgba(21,128,88,0.06));
+          background: var(--tint);
           border: 1px solid rgba(30,166,114,0.32);
-          border-radius: 18px;
+          border-radius: 10px;
           padding: 28px 34px;
           display: flex;
           align-items: center;
@@ -576,7 +571,7 @@ export function About() {
         }
         .pb-left { display: flex; align-items: center; gap: 18px; max-width: 760px; }
         .pb-ico {
-          width: 52px; height: 52px; border-radius: 14px;
+          width: 52px; height: 52px; border-radius: 10px;
           background: rgba(30,166,114,0.2); color: #34d399;
           display: flex; align-items: center; justify-content: center; flex-shrink: 0;
         }
@@ -594,8 +589,8 @@ export function About() {
             <div className="about-vis" data-reveal="left">
               <div className="av-photo-wrap">
                 <Image
-                  src="/images/zahidul.png"
-                  alt="Zahidul Islam — Founder of PlusSquire"
+                  src="/images/real/zahidul.jpg"
+                  alt="Zahidul Islam, founder of PlusSquire"
                   width={600}
                   height={720}
                   style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center top', display: 'block' }}
@@ -613,16 +608,16 @@ export function About() {
               <div className="av-row">
                 <div className="av-stat"><div className="av-num">800+</div><div className="av-lbl">Projects Delivered</div></div>
                 <div className="av-stat"><div className="av-num">7,000+</div><div className="av-lbl">Emails Coded</div></div>
-                <div className="av-stat"><div className="av-num">13+ yrs</div><div className="av-lbl">Experience</div></div>
+                <div className="av-stat"><div className="av-num">14 yrs</div><div className="av-lbl">Experience</div></div>
               </div>
             </div>
             <div data-reveal="right">
-              <h2>Built by a Shopify &amp; <em>email obsessive.</em></h2>
+              <h2>You work with the person who does the work</h2>
               <p>
-                PlusSquire is led by <strong>Zahidul Islam</strong>—a senior Klaviyo strategist, bulletproof HTML email developer (13+ years), and Shopify theme engineer (2+ years) who has personally shipped <strong>800+ projects</strong> and <strong>7,000+ custom email templates</strong> for global eCommerce brands.
+                PlusSquire is led by <strong>Zahidul Islam</strong>, a senior Klaviyo strategist, bulletproof HTML email developer (14 years), and Shopify theme engineer (2+ years) who has personally shipped <strong>800+ projects</strong> and <strong>7,000+ custom email templates</strong> for global eCommerce brands.
               </p>
               <p>
-                Unlike traditional agencies that pass your account to junior coordinators, you work directly with a battle-tested technical team that bridges custom Shopify Liquid engineering and high-converting Klaviyo retention systems.
+                Your account is not passed to a junior coordinator. You talk to the people who write the code and build the flows.
               </p>
               <ul className="about-checks">
                 {checks.map((c) => (
@@ -643,7 +638,7 @@ export function About() {
             <div className="pb-left">
               <div className="pb-ico"><Handshake size={26} /></div>
               <div>
-                <h4>Running a Shopify, Creative, or Retention Agency?</h4>
+                <h4>Running a Klaviyo, Creative or Shopify Agency?</h4>
                 <p>
                   We partner with leading US, UK, Canadian &amp; Australian agencies as a reliable white-label or overflow partner for Figma-to-Klaviyo HTML coding, flow setup, and Shopify Liquid sprints.
                 </p>
@@ -674,9 +669,9 @@ type PortfolioItem = {
 const PORTFOLIO_CATEGORIES = [
   'All',
   'Klaviyo Flows',
+  'Forms & SMS',
   'Email Design & HTML',
   'Shopify Builds',
-  'Forms & SMS',
 ] as const
 
 const portfolio: PortfolioItem[] = [
@@ -696,36 +691,6 @@ const portfolio: PortfolioItem[] = [
     ],
   },
   {
-    img: '/images/services/shopify-theme-development/conversion-ux.jpg',
-    title: 'Custom Shopify OS 2.0 Rebuild',
-    sub: 'Shopify Theme · Apparel & Lifestyle',
-    category: 'Shopify Builds',
-    metric: '+24% Conversion · 1.4s Load',
-    href: '/services/shopify-theme-development',
-    summary: 'Bespoke Online Store 2.0 theme architecture with native slide-out cart upsells, thumb-zone mobile product pages, and zero-bloat Liquid sections.',
-    deliverables: [
-      'Custom OS 2.0 modular theme sections & metafields',
-      'Slide-out AJAX cart drawer with free-shipping progress bar',
-      'Mobile thumb-zone sticky ATC & size guide modal',
-      '96/100 Desktop & 89/100 Mobile PageSpeed score',
-    ],
-  },
-  {
-    img: '/images/services/email-design/hero-pixel-perfect.jpg',
-    title: 'Figma-to-HTML Campaign System',
-    sub: 'Email Design & Code · Luxury Retail',
-    category: 'Email Design & HTML',
-    metric: '50+ Clients & Dark Mode QA',
-    href: '/services/email-design',
-    summary: 'Modular Figma design system and hand-coded responsive HTML master templates built for rapid weekly campaign deployment across global markets.',
-    deliverables: [
-      '20+ reusable Figma & Klaviyo universal content blocks',
-      'Hand-coded HTML/CSS with Outlook VML fallbacks',
-      'True dark-mode color & logo inversion styling',
-      'Sub-85KB HTML payload to prevent Gmail clipping',
-    ],
-  },
-  {
     img: '/images/services/flow-setup/abandoned-cart-browse.jpg',
     title: 'High-Recovery Cart & Checkout Flow',
     sub: 'Klaviyo Automation · Home & Living',
@@ -741,33 +706,18 @@ const portfolio: PortfolioItem[] = [
     ],
   },
   {
-    img: '/images/services/email-development/cross-client-compatibility.jpg',
-    title: 'Bulletproof Outlook & Mobile HTML',
-    sub: 'Custom HTML/Liquid · B2B & SaaS',
-    category: 'Email Design & HTML',
-    metric: '100% Render Accuracy',
-    href: '/services/email-development',
-    summary: 'Enterprise-grade HTML email engineering designed specifically for B2B decision-makers using legacy desktop Outlook (2016–2021), Office 365, and iOS Mail.',
+    img: '/images/services/email-deliverability/hero-email-deliverability.jpg',
+    title: 'Primary Inbox Placement & DNS Recovery',
+    sub: 'Deliverability · 8-Figure Supplement Brand',
+    category: 'Klaviyo Flows',
+    metric: '21% → 49.6% Open Rate',
+    href: '/services/email-deliverability',
+    summary: 'Complete sender reputation turnaround including custom branded sending domain authentication, sunset suppression flows, and 30-day tiered warm-up.',
     deliverables: [
-      'Hybrid fluid-responsive table & ghost-table VML code',
-      'Live HTML typography & bulletproof VML CTA buttons',
-      'Litmus & Email on Acid 50+ client QA test report',
-      'Dynamic Liquid variables for account-level metrics',
-    ],
-  },
-  {
-    img: '/images/services/shopify-speed-optimization/vitals-before-after.jpg',
-    title: 'Core Web Vitals & Speed Overhaul',
-    sub: 'Shopify Engineering · Beauty Brand',
-    category: 'Shopify Builds',
-    metric: '−31% Cart Abandonment',
-    href: '/services/shopify-speed-optimization',
-    summary: 'Surgical Shopify performance sprint eliminating leftover third-party scripts, optimizing Liquid render loops, and fixing LCP/INP Core Web Vitals.',
-    deliverables: [
-      'Removed 14 ghost app scripts & unused JS bundles',
-      'Native Liquid replacement for 3 heavy frontend apps',
-      'Preloaded hero WebP assets & deferred non-critical scripts',
-      'Mobile LCP reduced from 4.6s down to 1.7s',
+      'Branded sending domain SPF, 2048-bit DKIM & DMARC p=quarantine',
+      '30/60/90-day engaged behavioral segmentation matrix',
+      'Automated 3-part Sunset Flow & spam-trap purging',
+      'Google Postmaster Tools & Microsoft SNDS monitoring',
     ],
   },
   {
@@ -801,33 +751,33 @@ const portfolio: PortfolioItem[] = [
     ],
   },
   {
-    img: '/images/services/email-deliverability/hero-email-deliverability.jpg',
-    title: 'Primary Inbox Placement & DNS Recovery',
-    sub: 'Deliverability · 8-Figure Supplement Brand',
-    category: 'Klaviyo Flows',
-    metric: '21% → 49.6% Open Rate',
-    href: '/services/email-deliverability',
-    summary: 'Complete sender reputation turnaround including custom branded sending domain authentication, sunset suppression flows, and 30-day tiered warm-up.',
+    img: '/images/services/email-design/hero-pixel-perfect.jpg',
+    title: 'Figma-to-HTML Campaign System',
+    sub: 'Email Design & Code · Luxury Retail',
+    category: 'Email Design & HTML',
+    metric: '50+ Clients & Dark Mode QA',
+    href: '/services/email-design',
+    summary: 'Modular Figma design system and hand-coded responsive HTML master templates built for rapid weekly campaign deployment across global markets.',
     deliverables: [
-      'Branded sending domain SPF, 2048-bit DKIM & DMARC p=quarantine',
-      '30/60/90-day engaged behavioral segmentation matrix',
-      'Automated 3-part Sunset Flow & spam-trap purging',
-      'Google Postmaster Tools & Microsoft SNDS monitoring',
+      '20+ reusable Figma & Klaviyo universal content blocks',
+      'Hand-coded HTML/CSS with Outlook VML fallbacks',
+      'True dark-mode color & logo inversion styling',
+      'Sub-85KB HTML payload to prevent Gmail clipping',
     ],
   },
   {
-    img: '/images/services/shopify-custom-features/bespoke-features-showcase.jpg',
-    title: 'Native Bundle Builder & Tiered Cart',
-    sub: 'Shopify Custom Liquid · Pet Wellness',
-    category: 'Shopify Builds',
-    metric: '+$19.40 Average Order Value',
-    href: '/services/shopify-custom-features',
-    summary: 'Custom-coded "Build Your Pack" bundle configurator built directly into Shopify OS 2.0 theme blocks—eliminating $299/mo in recurring app fees.',
+    img: '/images/services/email-development/cross-client-compatibility.jpg',
+    title: 'Bulletproof Outlook & Mobile HTML',
+    sub: 'Custom HTML/Liquid · B2B & SaaS',
+    category: 'Email Design & HTML',
+    metric: '100% Render Accuracy',
+    href: '/services/email-development',
+    summary: 'Enterprise-grade HTML email engineering designed specifically for B2B decision-makers using legacy desktop Outlook (2016–2021), Office 365, and iOS Mail.',
     deliverables: [
-      'Interactive 3-tier bundle selector (Save 10% / 15% / 20%)',
-      '100% editable inside Shopify Theme Editor via blocks',
-      'Zero external script delay—instant native Cart AJAX API',
-      'Seamless Klaviyo cart-item property passing for flows',
+      'Hybrid fluid-responsive table & ghost-table VML code',
+      'Live HTML typography & bulletproof VML CTA buttons',
+      'Litmus & Email on Acid 50+ client QA test report',
+      'Dynamic Liquid variables for account-level metrics',
     ],
   },
   {
@@ -843,6 +793,51 @@ const portfolio: PortfolioItem[] = [
       'Dark-mode tested hero, comparison table & review modules',
       'Annotated Figma component library with brand guardrails',
       'Team Loom training & pre-send QA checklist',
+    ],
+  },
+  {
+    img: '/images/services/shopify-theme-development/conversion-ux.jpg',
+    title: 'Custom Shopify OS 2.0 Rebuild',
+    sub: 'Shopify Theme · Apparel & Lifestyle',
+    category: 'Shopify Builds',
+    metric: '+24% Conversion · 1.4s Load',
+    href: '/services/shopify-theme-development',
+    summary: 'Bespoke Online Store 2.0 theme architecture with native slide-out cart upsells, thumb-zone mobile product pages, and zero-bloat Liquid sections.',
+    deliverables: [
+      'Custom OS 2.0 modular theme sections & metafields',
+      'Slide-out AJAX cart drawer with free-shipping progress bar',
+      'Mobile thumb-zone sticky ATC & size guide modal',
+      '96/100 Desktop & 89/100 Mobile PageSpeed score',
+    ],
+  },
+  {
+    img: '/images/services/shopify-speed-optimization/vitals-before-after.jpg',
+    title: 'Core Web Vitals & Speed Overhaul',
+    sub: 'Shopify Engineering · Beauty Brand',
+    category: 'Shopify Builds',
+    metric: '−31% Cart Abandonment',
+    href: '/services/shopify-speed-optimization',
+    summary: 'Surgical Shopify performance sprint eliminating leftover third-party scripts, optimizing Liquid render loops, and fixing LCP/INP Core Web Vitals.',
+    deliverables: [
+      'Removed 14 ghost app scripts & unused JS bundles',
+      'Native Liquid replacement for 3 heavy frontend apps',
+      'Preloaded hero WebP assets & deferred non-critical scripts',
+      'Mobile LCP reduced from 4.6s down to 1.7s',
+    ],
+  },
+  {
+    img: '/images/services/shopify-custom-features/bespoke-features-showcase.jpg',
+    title: 'Native Bundle Builder & Tiered Cart',
+    sub: 'Shopify Custom Liquid · Pet Wellness',
+    category: 'Shopify Builds',
+    metric: '+$19.40 Average Order Value',
+    href: '/services/shopify-custom-features',
+    summary: 'Custom-coded "Build Your Pack" bundle configurator built directly into Shopify OS 2.0 theme blocks, eliminating $299/mo in recurring app fees.',
+    deliverables: [
+      'Interactive 3-tier bundle selector (Save 10% / 15% / 20%)',
+      '100% editable inside Shopify Theme Editor via blocks',
+      'Zero external script delay, instant native Cart AJAX API',
+      'Seamless Klaviyo cart-item property passing for flows',
     ],
   },
   {
@@ -862,6 +857,12 @@ const portfolio: PortfolioItem[] = [
   },
 ]
 
+// The home page shows eight: Klaviyo, forms and email first, then two Shopify builds.
+const homePicks = [
+  ...portfolio.filter((p) => p.category !== 'Shopify Builds').slice(0, 6),
+  ...portfolio.filter((p) => p.category === 'Shopify Builds').slice(0, 2),
+]
+
 export function Portfolio({ hideHeader = false }: { hideHeader?: boolean }) {
   const [activeCat, setActiveCat] = useState<string>('All')
   const [selectedItem, setSelectedItem] = useState<PortfolioItem | null>(null)
@@ -871,7 +872,7 @@ export function Portfolio({ hideHeader = false }: { hideHeader?: boolean }) {
       ? portfolio
       : portfolio.filter((p) => p.category === activeCat)
     : activeCat === 'All'
-      ? portfolio.slice(0, 8)
+      ? homePicks
       : portfolio.filter((p) => p.category === activeCat).slice(0, 8)
 
   return (
@@ -906,11 +907,11 @@ export function Portfolio({ hideHeader = false }: { hideHeader?: boolean }) {
           background: var(--ink);
           border-color: var(--ink);
           color: #fff;
-          box-shadow: 0 6px 18px rgba(15, 22, 35, 0.14);
+          box-shadow: none;
         }
         .port-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
         .port-item {
-          border-radius: 16px;
+          border-radius: 10px;
           overflow: hidden;
           background: #fff;
           border: 1px solid var(--border);
@@ -924,8 +925,7 @@ export function Portfolio({ hideHeader = false }: { hideHeader?: boolean }) {
           transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
         }
         .port-item:hover {
-          transform: translateY(-5px);
-          box-shadow: 0 16px 38px rgba(15, 22, 35, 0.1);
+          box-shadow: none;
           border-color: var(--gm);
         }
         .port-img-wrap {
@@ -944,8 +944,7 @@ export function Portfolio({ hideHeader = false }: { hideHeader?: boolean }) {
           transition: transform .4s ease;
         }
         .port-item:hover .port-img-wrap img {
-          transform: scale(1.06);
-        }
+          }
         .port-metric-badge {
           position: absolute;
           bottom: 10px;
@@ -976,8 +975,7 @@ export function Portfolio({ hideHeader = false }: { hideHeader?: boolean }) {
         }
         .port-item:hover .port-zoom-pill {
           opacity: 1;
-          transform: translateY(0);
-        }
+          }
         .port-info {
           padding: 18px 20px 20px;
           display: flex;
@@ -1029,7 +1027,7 @@ export function Portfolio({ hideHeader = false }: { hideHeader?: boolean }) {
         }
         .port-modal-card {
           background: #fff;
-          border-radius: 22px;
+          border-radius: 10px;
           max-width: 920px;
           width: 100%;
           max-height: 90vh;
@@ -1062,8 +1060,7 @@ export function Portfolio({ hideHeader = false }: { hideHeader?: boolean }) {
         }
         .port-modal-close:hover {
           background: #fff;
-          transform: scale(1.06);
-        }
+          }
         .port-modal-visual {
           background: var(--dark);
           position: relative;
@@ -1177,7 +1174,7 @@ export function Portfolio({ hideHeader = false }: { hideHeader?: boolean }) {
           {!hideHeader && (
             <div className="sh-row" data-reveal="up">
               <h2>Crafted to look flawless <em>and convert.</em></h2>
-              <p className="section-sub">A look at our custom Shopify theme builds, Klaviyo flow systems, and hand-coded HTML email templates.</p>
+              <p className="section-sub">A look at our Klaviyo flow systems, hand-coded HTML email templates, and custom Shopify theme builds.</p>
               <Link href="/portfolio" className="link-more">Full Portfolio →</Link>
             </div>
           )}
@@ -1249,7 +1246,7 @@ export function Portfolio({ hideHeader = false }: { hideHeader?: boolean }) {
               <span className="port-modal-cat">{selectedItem.category}</span>
               <h3>{selectedItem.title}</h3>
               <div className="port-modal-sub">{selectedItem.sub}</div>
-              <div className="port-modal-metric">⚡ {selectedItem.metric}</div>
+              <div className="port-modal-metric">{selectedItem.metric}</div>
               <p className="port-modal-desc">{selectedItem.summary}</p>
               <div className="port-modal-deliv-title">What Was Engineered</div>
               <ul className="port-modal-list">
@@ -1287,8 +1284,8 @@ export function Portfolio({ hideHeader = false }: { hideHeader?: boolean }) {
 /* ══════════════ HOMEPAGE FAQ ACCORDION ══════════════ */
 const homeFaqs = [
   {
-    q: 'How is PlusSquire different from hiring a separate Shopify dev and email agency?',
-    a: 'Most email agencies cannot touch Shopify Liquid code, and most Shopify developers do not build Klaviyo flows or hand-code Outlook-proof HTML emails. At PlusSquire, we engineer both under one roof—meaning zero vendor handoffs, faster launches, and a storefront + inbox built as one revenue system.',
+    q: 'How is PlusSquire different from hiring a separate Klaviyo agency and Shopify developer?',
+    a: 'Most email agencies cannot touch Shopify Liquid code, and most Shopify developers do not build Klaviyo flows or hand-code Outlook-proof HTML emails. At PlusSquire, we engineer both under one roof, meaning zero vendor handoffs, faster launches, and a storefront + inbox built as one revenue system.',
   },
   {
     q: 'Do you provide white-label or overflow support for other agencies?',
@@ -1300,11 +1297,11 @@ const homeFaqs = [
   },
   {
     q: 'Will my emails render properly in Outlook, Apple Mail, and Gmail Dark Mode?',
-    a: 'Guaranteed. With 13+ years and 7,000+ HTML templates coded, we test every email across 50+ device and inbox combinations (including legacy desktop Outlook and iOS/Android Dark Mode) before launch.',
+    a: 'Guaranteed. With 14 years and 7,000+ HTML templates coded, we test every email across 50+ device and inbox combinations (including legacy desktop Outlook and iOS/Android Dark Mode) before launch.',
   },
   {
     q: 'Do you require long-term lock-in contracts?',
-    a: 'Never. We offer both fixed-price one-time projects (audits, theme builds, flow setups, template coding) and flexible monthly retainers that you can pause or cancel anytime.',
+    a: 'Never. We offer both fixed-price one-time projects (audits, flow setups, template coding, theme builds) and flexible monthly retainers that you can pause or cancel anytime.',
   },
 ]
 
@@ -1319,9 +1316,9 @@ export function HomeFaq() {
           margin: 0 auto;
           background: #fff;
           border: 1px solid var(--border);
-          border-radius: 20px;
+          border-radius: 10px;
           overflow: hidden;
-          box-shadow: 0 8px 30px rgba(15, 22, 35, 0.04);
+          box-shadow: none;
         }
         .hfaq-item { border-bottom: 1px solid var(--border); }
         .hfaq-item:last-child { border-bottom: none; }
@@ -1364,8 +1361,8 @@ export function HomeFaq() {
       <section className="hfaq">
         <div className="wrap">
           <div className="sh-row" data-reveal="up">
-            <h2>Common questions, <em>straight answers.</em></h2>
-            <p className="section-sub">Everything you need to know about working with PlusSquire.</p>
+            <h2>Questions we get asked</h2>
+            
           </div>
           <div className="hfaq-box" data-reveal="up">
             {homeFaqs.map((item, i) => (
@@ -1411,7 +1408,7 @@ export function StatsBar() {
           border-right: 1px solid rgba(255,255,255,.07);
         }
         .hs-item-d:last-child { border-right: none; }
-        .hs-num-d { font-family: 'Inter', sans-serif; font-size: 36px; font-weight: 800; color: #fff; line-height: 1; }
+        .hs-num-d { font-family: inherit; font-size: 36px; font-weight: 800; color: #fff; line-height: 1; }
         .hs-num-d span { color: var(--g); }
         .hs-lbl-d { font-size: 12.5px; color: rgba(255,255,255,.5); margin-top: 6px; font-weight: 600; }
         @media(max-width:1100px){
@@ -1424,9 +1421,9 @@ export function StatsBar() {
           {[
             { num: '7,000', sup: '+',     lbl: 'Email Templates Built' },
             { num: '800',   sup: '+',     lbl: 'Projects Delivered' },
-            { num: '13',    sup: '+ yrs', lbl: 'Industry Experience' },
+            { num: '14',    sup: ' yrs', lbl: 'Industry Experience' },
             { num: '100',   sup: '%',     lbl: 'Job Success Score' },
-            { num: 'Top',   sup: ' ⭐',   lbl: 'Rated Plus · Upwork' },
+            { num: 'Top',   sup: '',   lbl: 'Rated Plus · Upwork' },
           ].map((s, i) => (
             <div key={s.lbl} className="hs-item-d" data-reveal="up" style={{ transitionDelay: `${i * 80}ms` }}>
               <div className="hs-num-d">{s.num}<span>{s.sup}</span></div>
@@ -1444,7 +1441,7 @@ export function CtaBand() {
   return (
     <>
       <style>{`
-        .cta-band { background: linear-gradient(135deg, #0d6846 0%, #1ea672 50%, #158058 100%); padding: 80px 0; }
+        .cta-band { background: var(--g); padding: 80px 0; }
         .cta-inner { display: flex; align-items: center; justify-content: space-between; gap: 40px; flex-wrap: wrap; }
         .cta-band h2 { color: #fff; margin: 0; }
         .cta-band h2 em { font-style: normal; color: #bbf7d0; }
@@ -1452,12 +1449,12 @@ export function CtaBand() {
         .btn-cta-solid {
           background: #fff; color: var(--gd); padding: 15px 30px; border-radius: 10px;
           font-size: 15px; font-weight: 800; text-decoration: none;
-          box-shadow: 0 10px 28px rgba(0,0,0,0.15);
+          box-shadow: none;
           transition: transform .18s, box-shadow .18s;
         }
-        .btn-cta-solid:hover { transform: translateY(-2px); box-shadow: 0 14px 34px rgba(0,0,0,0.22); }
+        .btn-cta-solid:hover { box-shadow: none; }
         .btn-cta-white { background: transparent; color: #fff; border: 2px solid rgba(255,255,255,0.75); padding: 13.5px 28px; border-radius: 10px; font-size: 15px; font-weight: 700; text-decoration: none; flex-shrink: 0; white-space: nowrap; transition: border-color .18s, background .18s, transform .18s; position: relative; z-index: 1; }
-        .btn-cta-white:hover { transform: translateY(-2px); border-color: #fff; background: rgba(255,255,255,0.12); }
+        .btn-cta-white:hover { border-color: #fff; background: rgba(255,255,255,0.12); }
         @media(max-width:768px){ .cta-band { padding: 60px 0; } .cta-band .cta-br { display: none; } }
       `}</style>
       <div className="cta-band">
@@ -1501,7 +1498,7 @@ export function Contact() {
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault()
     const formData = new FormData(e.currentTarget)
-    const service = (formData.get('service') as string) || 'Shopify & Klaviyo Inquiry'
+    const service = (formData.get('service') as string) || 'Klaviyo & Shopify Inquiry'
     const interest = (formData.get('interest') as string) || ''
     const message = (formData.get('message') as string) || ''
 
@@ -1553,13 +1550,19 @@ export function Contact() {
   return (
     <>
       <style>{`
+        .next-steps { list-style: none; counter-reset: n; margin: 8px 0 20px; }
+        .next-steps li { counter-increment: n; position: relative; padding: 13px 0 13px 34px; border-top: 1px solid var(--border); font-size: 16px; color: var(--ink3); line-height: 1.5; }
+        .next-steps li::before { content: counter(n); position: absolute; left: 0; top: 13px; font-weight: 600; color: var(--g); }
+        .next-steps strong { color: var(--ink); font-weight: 600; display: block; }
+        .contact-left p.contact-mail { margin: 0 0 24px; font-size: 16px; }
+        .contact-mail a { color: var(--g); font-weight: 600; }
         .contact { background: #fff; padding: 96px 0; }
         .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: stretch; }
         .contact-left h2 { text-align: left; }
         .contact-left p { color: var(--ink3); font-size: 15.5px; line-height: 1.8; margin-bottom: 32px; }
         .cinfo { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; color: var(--ink2); font-size: 14.5px; font-weight: 500; text-decoration: none; }
         .cinfo-ico { width: 38px; height: 38px; border-radius: 10px; background: var(--gl); color: var(--g); display: flex; align-items: center; justify-content: center; font-size: 15px; flex-shrink: 0; }
-        .cal-block { margin-top: 32px; background: var(--soft); border: 1px solid var(--border); border-radius: 16px; padding: 28px; }
+        .cal-block { margin-top: 32px; background: var(--soft); border: 1px solid var(--border); border-radius: 10px; padding: 28px; }
         .cal-block h4 { font-size: 16.5px; margin-bottom: 8px; color: var(--ink); }
         .cal-block p { font-size: 14px; color: var(--ink3); margin-bottom: 18px; }
         .cal-btns { display: flex; gap: 10px; }
@@ -1570,19 +1573,19 @@ export function Contact() {
         .btn-whatsapp:hover { background: var(--gd); }
         .btn-cal svg, .btn-whatsapp svg { flex-shrink: 0; }
         @media(max-width:480px){ .cal-btns { flex-direction: column; } }
-        .contact-form { background: var(--soft); border: 1px solid var(--border); border-radius: 20px; padding: 40px; height: 100%; box-sizing: border-box; }
+        .contact-form { background: var(--soft); border: 1px solid var(--border); border-radius: 10px; padding: 40px; height: 100%; box-sizing: border-box; }
         .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
         .fg { display: flex; flex-direction: column; gap: 7px; margin-bottom: 14px; }
         label { font-size: 11.5px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--ink3); }
         input,textarea,select { background: #fff; border: 1.5px solid var(--border); color: var(--ink); padding: 12px 15px; border-radius: 8px; font-size: 14.5px; font-family: inherit; outline: none; transition: border-color .18s, box-shadow .18s; width: 100%; -webkit-appearance: none; }
-        input:focus,textarea:focus,select:focus { border-color: var(--g); box-shadow: 0 0 0 3px rgba(30,166,114,.1); }
+        input:focus,textarea:focus,select:focus { border-color: var(--g); box-shadow: none; }
         textarea { min-height: 120px; resize: vertical; }
-        .form-submit { width: 100%; background: linear-gradient(135deg, #1ea672 0%, #158058 100%); color: #fff; border: none; cursor: pointer; padding: 15px; border-radius: 10px; font-size: 15px; font-weight: 700; font-family: inherit; transition: transform .18s, box-shadow .18s; margin-top: 6px; position: relative; z-index: 1; box-shadow: 0 4px 16px rgba(30,166,114,0.28); }
-        .form-submit:hover { transform: translateY(-1px); box-shadow: 0 8px 24px rgba(30,166,114,0.36); }
+        .form-submit { width: 100%; background: var(--g); color: #fff; border: none; cursor: pointer; padding: 15px; border-radius: 10px; font-size: 15px; font-weight: 700; font-family: inherit; transition: transform .18s, box-shadow .18s; margin-top: 6px; position: relative; z-index: 1; box-shadow: none; }
+        .form-submit:hover { box-shadow: none; }
         .form-success {
           background: var(--gl);
           border: 1.5px solid var(--g);
-          border-radius: 14px;
+          border-radius: 10px;
           padding: 28px;
           text-align: center;
           color: var(--ink);
@@ -1590,7 +1593,7 @@ export function Contact() {
         .form-success h4 { font-size: 20px; margin: 10px 0 8px; color: var(--gd); }
         .btn-copy-email { display: inline-flex; align-items: center; justify-content: center; background: #fff; color: var(--gd); border: 1.5px solid var(--g); padding: 12px 22px; border-radius: 10px; font-size: 14.5px; font-weight: 700; text-decoration: none; transition: background .18s, color .18s; }
         .btn-copy-email:hover { background: var(--g); color: #fff; }
-        .form-error { background: #fef2f2; border: 1.5px solid #f3b4b4; border-radius: 12px; padding: 18px; margin-top: 16px; }
+        .form-error { background: #fef2f2; border: 1.5px solid #f3b4b4; border-radius: 10px; padding: 18px; margin-top: 16px; }
         .form-error p { font-size: 14px; line-height: 1.6; color: #8a1f1f; margin-bottom: 14px; }
         .form-error-btns { display: flex; flex-wrap: wrap; gap: 10px; }
         .form-success p { font-size: 14.5px; color: var(--ink2); margin-bottom: 18px; }
@@ -1600,35 +1603,27 @@ export function Contact() {
         <div className="wrap">
           <div className="contact-grid">
             <div className="contact-left" data-reveal="left">
-              <h2>Let&apos;s build something<br /><em>great together.</em></h2>
-              <p>Whether it&apos;s a custom Shopify build, a Klaviyo retention overhaul, or white-label agency support—tell us about your goals. We respond within 24 hours.</p>
-              <a href="mailto:hello@plussquire.com" className="cinfo">
-                <div className="cinfo-ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg></div>
-                hello@plussquire.com
-              </a>
-              <div className="cinfo">
-                <div className="cinfo-ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
-                Fast response within 24 hours
-              </div>
-              <div className="cinfo">
-                <div className="cinfo-ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
-                Serving DTC brands &amp; agencies across US, UK, CA &amp; AU
-              </div>
-              <a href={UPWORK_URL} target="_blank" rel="noopener noreferrer" className="cinfo">
-                <div className="cinfo-ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
-                Top Rated Plus on Upwork · 100% Job Success (800+ Projects) ↗
-              </a>
+              <h2>Tell us about your store</h2>
+              <p>A few lines are enough. Here is what happens after you press send:</p>
+              <ol className="next-steps">
+                <li><strong>We reply within 24 hours.</strong> A real answer from Zahidul, not an autoresponder.</li>
+                <li><strong>We look at your store first.</strong> So the call is about your numbers, not our slides.</li>
+                <li><strong>30 minute call, then a fixed quote.</strong> No commitment, and no lock-in later.</li>
+              </ol>
+              <p className="contact-mail">
+                Prefer email? <a href="mailto:hello@plussquire.com">hello@plussquire.com</a>
+              </p>
               <div className="cal-block">
-                <h4>📅 Prefer to talk first?</h4>
-                <p>Book a free 30-minute discovery call, no commitment, just a quick chat to see if we&apos;re a good fit.</p>
+                <h4>Prefer to talk first?</h4>
+                <p>Pick a time that suits you. 30 minutes, free, no commitment.</p>
                 <div className="cal-btns">
                   <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className="btn-cal">
                     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-                    Book a Free Discovery Call
+                    Book a call
                   </a>
                   <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="btn-whatsapp">
                     <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.05 2zm5.8 14.1c-.24.68-1.4 1.3-1.93 1.38-.5.08-1.11.11-1.79-.11a16.7 16.7 0 0 1-1.6-.6c-2.82-1.22-4.66-4.07-4.8-4.26-.14-.19-1.15-1.53-1.15-2.92 0-1.39.73-2.07.99-2.35.26-.28.57-.35.76-.35.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.58.81 2 .88 2.15.07.15.12.32.02.51-.09.19-.14.31-.28.48-.14.17-.29.37-.42.5-.14.14-.28.29-.12.57.16.28.72 1.19 1.55 1.93 1.06.95 1.96 1.24 2.24 1.38.28.14.44.12.61-.07.17-.19.71-.83.9-1.11.19-.28.38-.24.64-.14.26.09 1.66.78 1.94.92.28.14.47.21.54.33.07.12.07.68-.17 1.36z"/></svg>
-                    Urgent? Chat on WhatsApp
+                    WhatsApp us
                   </a>
                 </div>
               </div>
@@ -1637,9 +1632,9 @@ export function Contact() {
               {submitted ? (
                 <div className="form-success">
                   <CheckCircle2 size={44} color="var(--g)" style={{ margin: '0 auto' }} />
-                  <h4>Inquiry Received — Thank You, {firstName || 'There'}!</h4>
+                  <h4>Thanks{firstName ? `, ${firstName}` : ''}. We got your message.</h4>
                   <p>
-                    Your project details have been submitted to <strong>hello@plussquire.com</strong>. Zahidul and the engineering team will review your requirements and reply within <strong>24 hours</strong>.
+                    Zahidul will read it and reply to your email within <strong>24 hours</strong>.
                   </p>
                   <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px', justifyContent: 'center', marginTop: '14px' }}>
                     <a
@@ -1648,11 +1643,11 @@ export function Contact() {
                       rel="noopener noreferrer"
                       className="btn-primary"
                     >
-                      Fast-Track on WhatsApp ↗
+                      Message us on WhatsApp
                     </a>
                     {fallbackMailto && (
                       <a href={fallbackMailto} className="btn-copy-email">
-                        Send Copy via Email App
+                        Email yourself a copy
                       </a>
                     )}
                     <button
@@ -1670,7 +1665,7 @@ export function Contact() {
                         marginTop: '6px',
                       }}
                     >
-                      Submit another inquiry
+                      Send another message
                     </button>
                   </div>
                 </div>
@@ -1698,7 +1693,7 @@ export function Contact() {
                   {/* Hidden from people. Bots that fill every field give themselves away. */}
                   <input type="text" name="confirm_details" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ display: 'none' }} />
                   <button type="submit" className="form-submit" disabled={isSending} style={{ opacity: isSending ? 0.75 : 1 }}>
-                    {isSending ? 'Sending Project Inquiry...' : 'Send Project Inquiry →'}
+                    {isSending ? 'Sending...' : 'Send'}
                   </button>
                   {sendFailed && (
                     <div className="form-error" role="alert">
@@ -1729,7 +1724,7 @@ export function Footer() {
         footer { background: var(--dark); padding: 72px 0 36px; }
         .footer-inner { max-width: var(--max); margin: 0 auto; padding: 0 var(--px); }
         .footer-top { display: grid; grid-template-columns: 2.2fr 1fr 1fr 1fr; gap: 60px; padding-bottom: 56px; border-bottom: 1px solid rgba(255,255,255,.07); }
-        .footer-logo { display: flex; align-items: center; gap: 8px; text-decoration: none; margin-bottom: 16px; font-family: 'Inter', sans-serif; font-weight: 800; font-size: 20px; color: #fff; }
+        .footer-logo { display: flex; align-items: center; gap: 8px; text-decoration: none; margin-bottom: 16px; font-family: inherit; font-weight: 800; font-size: 20px; color: #fff; }
         .footer-desc { color: rgba(255,255,255,.5); font-size: 14px; line-height: 1.8; max-width: 300px; margin-bottom: 24px; }
         .social-links { display: flex; gap: 10px; }
         .social-btn { width: 36px; height: 36px; border-radius: 8px; border: 1px solid rgba(255,255,255,.1); display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; text-decoration: none; color: rgba(255,255,255,.5); transition: border-color .15s, color .15s; }
@@ -1752,25 +1747,21 @@ export function Footer() {
               <Link href="/" className="footer-logo">
                 <Image src="/plussquire-logo-dark.svg" alt="PlusSquire" width={141} height={24} unoptimized />
               </Link>
-              <p className="footer-desc">Shopify engineering, bulletproof HTML email development, and Klaviyo retention systems. Led by Zahidul Islam · Top Rated Plus on Upwork · 13+ years · 800+ projects delivered.</p>
+              <p className="footer-desc">Klaviyo email and SMS, hand-coded HTML email, and Shopify development. Led by Zahidul Islam · Top Rated Plus on Upwork · 14 years · 800+ projects delivered.</p>
               <div className="social-links">
                 <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" className="social-btn" aria-label="LinkedIn">in</a>
-                <a href="#" className="social-btn" aria-label="X / Twitter">𝕏</a>
-                <a href="#" className="social-btn" aria-label="Instagram">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
-                </a>
                 <a href={UPWORK_URL} target="_blank" rel="noopener noreferrer" className="social-btn" aria-label="Upwork">Up</a>
               </div>
             </div>
             <div className="fcol">
               <h4>Services</h4>
               <ul>
+                <li><Link href="/services/klaviyo-account-setup">Klaviyo Account Setup</Link></li>
+                <li><Link href="/services/flow-setup">Flow Setup &amp; Optimize</Link></li>
+                <li><Link href="/services/email-design">Email Design &amp; HTML Dev</Link></li>
+                <li><Link href="/services/email-deliverability">Email Deliverability</Link></li>
                 <li><Link href="/services/shopify-theme-development">Shopify Theme Development</Link></li>
                 <li><Link href="/services/shopify-migration">Shopify Migration</Link></li>
-                <li><Link href="/services/klaviyo-account-setup">Klaviyo Account Setup</Link></li>
-                <li><Link href="/services/email-design">Email Design &amp; HTML Dev</Link></li>
-                <li><Link href="/services/flow-setup">Flow Setup &amp; Optimize</Link></li>
-                <li><Link href="/services/email-deliverability">Email Deliverability</Link></li>
               </ul>
             </div>
             <div className="fcol">
@@ -1794,7 +1785,7 @@ export function Footer() {
           </div>
           <div className="footer-bottom">
             <span>© 2026 PlusSquire. All rights reserved.</span>
-            <span><Link href="/privacy">Privacy Policy</Link> · <Link href="/terms">Terms &amp; Conditions</Link></span>
+            <span><Link href="/privacy">Privacy Policy</Link> · <Link href="/terms">Terms &amp; Conditions</Link> · <Link href="/image-credits">Image credits</Link></span>
           </div>
         </div>
       </footer>

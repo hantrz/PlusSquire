@@ -15,7 +15,7 @@ export const metadata: Metadata = serviceMetadata({
   slug: 'shopify-theme-development',
   title: "Custom Shopify Theme Development",
   description: "Custom Shopify theme development on Online Store 2.0: brand-fit design, mobile-first build, fast Core Web Vitals and sections your team can edit without a developer. Usually 4 to 6 weeks.",
-  image: '/images/services/shopify-theme-development/hero-overview.jpg',
+  image: '/images/real/services/shopify-theme-development/hero-overview.jpg',
 })
 
 const included = [
@@ -51,10 +51,7 @@ export default function ShopifyThemeDevelopmentPage() {
         <style>{`
           .std-hero {
             padding: 64px 0 76px;
-            background:
-              radial-gradient(ellipse at top left, rgba(30, 166, 114, 0.14) 0%, transparent 60%),
-              radial-gradient(ellipse at bottom right, rgba(30, 166, 114, 0.14) 0%, transparent 60%),
-              #ffffff;
+            background: var(--tint);
             overflow: hidden; position: relative;
           }
           .std-hero-grid { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 48px; align-items: center; }
@@ -65,8 +62,8 @@ export default function ShopifyThemeDevelopmentPage() {
           .std-proof { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--ink3); }
 
           .std-hero-visual {
-            position: relative; border-radius: 20px; overflow: hidden;
-            box-shadow: 0 28px 70px rgba(15,22,35,.09);
+            position: relative; border-radius: 10px; overflow: hidden;
+            box-shadow: none;
             max-width: 650px; width: 100%; margin: 0 auto; background: var(--soft);
           }
           .std-hero-visual img { width: 100%; height: auto; display: block; }
@@ -82,10 +79,7 @@ export default function ShopifyThemeDevelopmentPage() {
              rules, not stacked inside a container. */
           .std-whatget {
             padding: 64px 0 72px; position: relative; overflow: hidden;
-            background:
-              radial-gradient(ellipse at top right, rgba(30,166,114,0.14) 0%, transparent 55%),
-              radial-gradient(ellipse at bottom left, rgba(30,166,114,0.10) 0%, transparent 55%),
-              var(--soft);
+            background: var(--tint);
             border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
           }
           .std-whatget-head { text-align: center; max-width: 720px; margin: 0 auto 48px; }
@@ -112,9 +106,9 @@ export default function ShopifyThemeDevelopmentPage() {
           }
           .std-whatget-ico {
             width: 54px; height: 54px; border-radius: 50%;
-            background: linear-gradient(135deg, #1ea672, #17845b); color: #fff;
+            background: var(--g); color: #fff;
             display: flex; align-items: center; justify-content: center;
-            box-shadow: 0 10px 24px rgba(30,166,114,.32);
+            box-shadow: none;
           }
           .std-whatget-item p { font-size: 14.5px; font-weight: 600; color: var(--ink2); line-height: 1.5; max-width: 200px; }
 
@@ -144,8 +138,8 @@ export default function ShopifyThemeDevelopmentPage() {
              shared frame keeps them consistent: rounded corners, a soft
              shadow, and a tinted loading background. */
           .std-diagram-img {
-            border-radius: 16px; overflow: hidden; background: var(--soft);
-            box-shadow: 0 20px 50px rgba(15,22,35,.08);
+            border-radius: 10px; overflow: hidden; background: var(--soft);
+            box-shadow: none;
           }
           .std-diagram-img img { width: 100%; height: auto; display: block; }
 
@@ -178,24 +172,20 @@ export default function ShopifyThemeDevelopmentPage() {
               <h1 style={{ fontSize: 'clamp(32px,3.8vw,46px)' }}>Built around your brand,<br /><em style={{ color: 'var(--g)', fontStyle: 'normal' }}>not a generic template.</em></h1>
               <p className="section-sub">Custom, fast, conversion-focused themes designed and built specifically for your products and customers, not a page-builder template with your logo dropped on top.</p>
               <div className="std-btns">
-                <Link href={contactHref('shopify-theme-development')} className="btn-primary">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
-                    <polygon points="5 3 19 12 5 21 5 3" />
-                  </svg>
-                  Book a Free Call
+                <Link href={contactHref('shopify-theme-development')} className="btn-primary">Book a Free Call
                 </Link>
                 <Link href="/#cases" className="btn-ghost">See Case Studies →</Link>
               </div>
               <div className="std-proof">
-                <span style={{ color: '#f5a623', fontSize: '15px', letterSpacing: '1px' }}>⭐⭐⭐⭐⭐</span>
+                <span style={{ color: '#f5a623', fontSize: '15px', letterSpacing: '1px' }}>★★★★★</span>
                 <span>5.0 · 752 reviews on Upwork</span>
               </div>
             </div>
 
             <div className="std-hero-visual" data-reveal="right" style={{ transitionDelay: '150ms' }}>
               <Image
-                src="/images/services/shopify-theme-development/hero-overview.jpg"
-                alt="Shopify OS 2.0 native, mobile-first UX, zero app bloat, PlusSquire brand theme"
+                src="/images/real/services/shopify-theme-development/hero-overview.jpg"
+                alt="Leather goods storefront on a laptop and its product page on a phone"
                 width={1400}
                 height={764}
               />
@@ -205,10 +195,6 @@ export default function ShopifyThemeDevelopmentPage() {
 
         <section className="std-whatget">
           <div className="wrap">
-            <div className="std-whatget-head" data-reveal="up">
-              <div className="std-whatget-tag">What You Get</div>
-              <h2>Everything included, <em style={{ color: 'var(--g)', fontStyle: 'normal' }}>nothing left to guess.</em></h2>
-            </div>
             <div className="std-whatget-row">
               {whatYouGet.map((item, i) => (
                 <div key={item.label} className="std-whatget-item" data-reveal="up" style={{ transitionDelay: `${i * 90}ms` }}>
@@ -236,8 +222,8 @@ export default function ShopifyThemeDevelopmentPage() {
             </div>
             <div className="std-diagram-img" data-reveal="zoom" style={{ transitionDelay: '120ms' }}>
               <Image
-                src="/images/services/shopify-theme-development/conversion-ux.jpg"
-                alt="Theme editor with custom metafields, announcement bars, and color schemes driving a live custom promo section"
+                src="/images/real/services/shopify-theme-development/conversion-ux.jpg"
+                alt="Four demo storefronts, each with its own type, color and photography"
                 width={1400}
                 height={764}
               />
@@ -249,8 +235,8 @@ export default function ShopifyThemeDevelopmentPage() {
           <div className="wrap std-feature-grid">
             <div className="std-diagram-img" data-reveal="zoom">
               <Image
-                src="/images/services/shopify-theme-development/mobile-thumb-zone.jpg"
-                alt="Mobile product page with optimized thumb zone, sticky add-to-cart, and 1-tap express checkout"
+                src="/images/real/services/shopify-theme-development/mobile-thumb-zone.jpg"
+                alt="Collection, product and cart screens on a phone, with buttons in easy reach"
                 width={1400}
                 height={764}
               />
@@ -282,8 +268,8 @@ export default function ShopifyThemeDevelopmentPage() {
             </div>
             <div className="std-diagram-img" data-reveal="zoom" style={{ transitionDelay: '120ms' }}>
               <Image
-                src="/images/services/shopify-theme-development/conversion-flow.jpg"
-                alt="Product page, slide-out cart drawer with upsells, and instant checkout lifting conversion rate from 1.2% to 2.4%"
+                src="/images/real/services/shopify-theme-development/conversion-flow.jpg"
+                alt="Product page, cart and checkout on three phones"
                 width={1400}
                 height={782}
               />
@@ -295,8 +281,8 @@ export default function ShopifyThemeDevelopmentPage() {
           <div className="wrap std-feature-grid">
             <div className="std-diagram-img" data-reveal="zoom">
               <Image
-                src="/images/services/shopify-theme-development/performance.jpg"
-                alt="98 Google Lighthouse performance score with 0.5s first contentful paint and zero layout shifts"
+                src="/images/real/services/shopify-theme-development/performance.jpg"
+                alt="Lighthouse mobile report for our demo store page, next to responsive image code"
                 width={1400}
                 height={781}
               />
@@ -317,14 +303,14 @@ export default function ShopifyThemeDevelopmentPage() {
         </section>
 
         <ServiceGallery
-          tag="Recent Work"
-          title="Stores we've built"
-          sub="Shared with permission, with brand details hidden where requested."
+          tag="Sample stores"
+          title="What your store could look like"
+          sub="Demo stores we designed to show layouts."
           items={[
-            { label: "Store 1: desktop + mobile conversion UX", alt: "Custom Shopify store design on desktop and mobile", src: "/images/services/shopify-theme-development/conversion-ux.jpg" },
-            { label: "Store 2: custom page & collection templates", alt: "Custom Shopify store design on desktop and mobile", src: "/images/services/shopify-theme-development/page-templates.jpg" },
-            { label: "Store 3: mobile-first thumb-zone layout", alt: "Custom Shopify store design on desktop and mobile", src: "/images/services/shopify-theme-development/mobile-thumb-zone.jpg" },
-            { label: "PageSpeed score of a delivered store", alt: "Google PageSpeed score of a delivered Shopify store", src: "/images/services/shopify-theme-development/performance.jpg" },
+            { label: "Four storefronts, four brands", alt: "Four demo storefronts, each with its own type, color and photography", src: "/images/real/services/shopify-theme-development/conversion-ux.jpg" },
+            { label: "From product page to checkout", alt: "Product page, cart and checkout on three phones", src: "/images/real/services/shopify-theme-development/conversion-flow.jpg" },
+            { label: "Collection, product and cart on a phone", alt: "Collection, product and cart screens on a phone, with buttons in easy reach", src: "/images/real/services/shopify-theme-development/mobile-thumb-zone.jpg" },
+            { label: "PageSpeed score of a delivered store", alt: "Lighthouse mobile report for our demo store page, next to responsive image code", src: "/images/real/services/shopify-theme-development/performance.jpg" },
           ]}
         />
 
@@ -365,7 +351,7 @@ export default function ShopifyThemeDevelopmentPage() {
 
         <ServiceFAQ items={[{"q": "Can you redesign our store without losing products or data?", "a": "Yes. A new theme only changes how the store looks and works. Products, customers, orders and settings stay exactly where they are."}, {"q": "We use a page builder like PageFly or Shogun. Why move to a custom theme?", "a": "Page builders add heavy scripts and monthly fees. Native Online Store 2.0 sections load faster and stay editable in Shopify's own theme editor."}, {"q": "Do you support the store after launch?", "a": "Yes. Every build includes 30 days of post-launch bug fixes, and ongoing support is available monthly."}, {"q": "Will our apps (Klaviyo, Recharge, Gorgias) still work?", "a": "Yes. We check every app you rely on during the build and test them again before launch."}, {"q": "How long does a custom theme take?", "a": "Usually 4 to 6 weeks from kickoff to launch, depending on the number of page templates and custom features."}]} />
 
-        <RelatedServices slugs={["shopify-speed-optimization", "shopify-migration", "shopify-custom-features"]} />
+        <RelatedServices slugs={["klaviyo-account-setup", "shopify-speed-optimization", "shopify-custom-features"]} />
 
         <ServiceJsonLd slug="shopify-theme-development" name="Shopify Theme Development" description="Custom Shopify theme development on Online Store 2.0: brand-fit design, mobile-first build, fast Core Web Vitals and sections your team can edit without a developer. Usually 4 to 6 weeks." />
 

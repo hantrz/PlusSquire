@@ -15,7 +15,7 @@ export const metadata: Metadata = serviceMetadata({
   slug: 'shopify-custom-features',
   title: "Shopify Custom Features & App Development",
   description: "Custom Shopify features without the monthly app fees: bundle builders, drawer carts, product configurators, B2B order forms, app integrations and sections your team can edit.",
-  image: '/images/services/shopify-custom-features/hero-custom-code.jpg',
+  image: '/images/real/services/shopify-custom-features/hero-custom-code.jpg',
 })
 
 const included = [
@@ -50,10 +50,7 @@ export default function ShopifyCustomFeaturesPage() {
         <style>{`
           .scf-hero {
             padding: 64px 0 76px;
-            background:
-              radial-gradient(ellipse at top left, rgba(30, 166, 114, 0.14) 0%, transparent 60%),
-              radial-gradient(ellipse at bottom right, rgba(30, 166, 114, 0.14) 0%, transparent 60%),
-              #ffffff;
+            background: var(--tint);
             overflow: hidden; position: relative;
           }
           .scf-hero-grid { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 48px; align-items: center; }
@@ -64,8 +61,8 @@ export default function ShopifyCustomFeaturesPage() {
           .scf-proof { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--ink3); }
 
           .scf-hero-visual {
-            position: relative; border-radius: 20px; overflow: hidden;
-            box-shadow: 0 28px 70px rgba(15,22,35,.09);
+            position: relative; border-radius: 10px; overflow: hidden;
+            box-shadow: none;
             max-width: 650px; width: 100%; margin: 0 auto; background: var(--soft);
           }
           .scf-hero-visual img { width: 100%; height: auto; display: block; }
@@ -81,10 +78,7 @@ export default function ShopifyCustomFeaturesPage() {
              rules, not stacked inside a container. */
           .scf-whatget {
             padding: 64px 0 72px; position: relative; overflow: hidden;
-            background:
-              radial-gradient(ellipse at top right, rgba(30,166,114,0.14) 0%, transparent 55%),
-              radial-gradient(ellipse at bottom left, rgba(30,166,114,0.10) 0%, transparent 55%),
-              var(--soft);
+            background: var(--tint);
             border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
           }
           .scf-whatget-head { text-align: center; max-width: 720px; margin: 0 auto 48px; }
@@ -111,9 +105,9 @@ export default function ShopifyCustomFeaturesPage() {
           }
           .scf-whatget-ico {
             width: 54px; height: 54px; border-radius: 50%;
-            background: linear-gradient(135deg, #1ea672, #17845b); color: #fff;
+            background: var(--g); color: #fff;
             display: flex; align-items: center; justify-content: center;
-            box-shadow: 0 10px 24px rgba(30,166,114,.32);
+            box-shadow: none;
           }
           .scf-whatget-item p { font-size: 14.5px; font-weight: 600; color: var(--ink2); line-height: 1.5; max-width: 200px; }
 
@@ -139,8 +133,8 @@ export default function ShopifyCustomFeaturesPage() {
           }
 
           .scf-diagram-img {
-            border-radius: 16px; overflow: hidden; background: var(--soft);
-            box-shadow: 0 20px 50px rgba(15,22,35,.08);
+            border-radius: 10px; overflow: hidden; background: var(--soft);
+            box-shadow: none;
           }
           .scf-diagram-img img { width: 100%; height: auto; display: block; }
 
@@ -173,24 +167,20 @@ export default function ShopifyCustomFeaturesPage() {
               <h1 style={{ fontSize: 'clamp(32px,3.8vw,46px)' }}>Custom functionality,<br /><em style={{ color: 'var(--g)', fontStyle: 'normal' }}>built exactly the way you need it.</em></h1>
               <p className="section-sub">Custom sections, app integrations, and store functionality your theme doesn&apos;t come with out of the box.</p>
               <div className="scf-btns">
-                <Link href={contactHref('shopify-custom-features')} className="btn-primary">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
-                    <polygon points="5 3 19 12 5 21 5 3" />
-                  </svg>
-                  Book a Free Call
+                <Link href={contactHref('shopify-custom-features')} className="btn-primary">Book a Free Call
                 </Link>
                 <Link href="/#cases" className="btn-ghost">See Case Studies →</Link>
               </div>
               <div className="scf-proof">
-                <span style={{ color: '#f5a623', fontSize: '15px', letterSpacing: '1px' }}>⭐⭐⭐⭐⭐</span>
+                <span style={{ color: '#f5a623', fontSize: '15px', letterSpacing: '1px' }}>★★★★★</span>
                 <span>5.0 · 752 reviews on Upwork</span>
               </div>
             </div>
 
             <div className="scf-hero-visual" data-reveal="right" style={{ transitionDelay: '150ms' }}>
               <Image
-                src="/images/services/shopify-custom-features/hero-custom-code.jpg"
-                alt="Custom Liquid and metafields built exactly to spec, zero monthly app fees, replacing bloated third-party apps"
+                src="/images/real/services/shopify-custom-features/hero-custom-code.jpg"
+                alt="Liquid code for a bundle builder next to the finished bundle builder on a demo store"
                 width={1400}
                 height={764}
               />
@@ -200,10 +190,6 @@ export default function ShopifyCustomFeaturesPage() {
 
         <section className="scf-whatget">
           <div className="wrap">
-            <div className="scf-whatget-head" data-reveal="up">
-              <div className="scf-whatget-tag">What You Get</div>
-              <h2>Everything included, <em style={{ color: 'var(--g)', fontStyle: 'normal' }}>nothing left to guess.</em></h2>
-            </div>
             <div className="scf-whatget-row">
               {whatYouGet.map((item, i) => (
                 <div key={item.label} className="scf-whatget-item" data-reveal="up" style={{ transitionDelay: `${i * 90}ms` }}>
@@ -229,8 +215,8 @@ export default function ShopifyCustomFeaturesPage() {
             </div>
             <div className="scf-diagram-img" data-reveal="zoom" style={{ transitionDelay: '120ms' }}>
               <Image
-                src="/images/services/shopify-custom-features/theme-editor-blocks.jpg"
-                alt="Shopify theme editor with custom metafields, dynamic pricing rules, and promotional banners built as a custom section block"
+                src="/images/real/services/shopify-custom-features/theme-editor-blocks.jpg"
+                alt="Bundle builder section being edited in the theme editor"
                 width={1400}
                 height={764}
               />
@@ -242,8 +228,8 @@ export default function ShopifyCustomFeaturesPage() {
           <div className="wrap scf-feature-grid">
             <div className="scf-diagram-img" data-reveal="zoom">
               <Image
-                src="/images/services/shopify-custom-features/app-integrations-hub.jpg"
-                alt="Shopify connected to Recharge and Skio subscriptions, Yotpo and Judge.me reviews, Smile.io loyalty, and Gorgias and Zendesk support"
+                src="/images/real/services/shopify-custom-features/app-integrations-hub.jpg"
+                alt="Product page with subscription, reviews and loyalty points working together"
                 width={1400}
                 height={764}
               />
@@ -276,8 +262,8 @@ export default function ShopifyCustomFeaturesPage() {
             </div>
             <div className="scf-diagram-img" data-reveal="zoom" style={{ transitionDelay: '120ms' }}>
               <Image
-                src="/images/services/shopify-custom-features/bespoke-features-showcase.jpg"
-                alt="Custom bundle and tiered discount builder, advanced slide-out cart drawer, and an interactive product configurator"
+                src="/images/real/services/shopify-custom-features/bespoke-features-showcase.jpg"
+                alt="Slide-out cart with an add-on offer, and a product page with quantity breaks and engraving"
                 width={1400}
                 height={764}
               />
@@ -285,12 +271,12 @@ export default function ShopifyCustomFeaturesPage() {
           </div>
         </section>
 
-        <section className="scf-feature scf-feature-alt">
+        <section id="support" style={{ scrollMarginTop: 90 }} className="scf-feature scf-feature-alt">
           <div className="wrap scf-feature-grid">
             <div className="scf-diagram-img" data-reveal="zoom">
               <Image
-                src="/images/services/shopify-custom-features/ongoing-feature-sprints.jpg"
-                alt="Dedicated monthly feature sprints with code hygiene, 24-hour emergency bug fixes, and third-party app compatibility updates"
+                src="/images/real/services/shopify-custom-features/ongoing-feature-sprints.jpg"
+                alt="Board of store requests, from requested to live"
                 width={1400}
                 height={764}
               />
@@ -316,8 +302,8 @@ export default function ShopifyCustomFeaturesPage() {
           title="Built to be edited without a developer"
           sub="Custom features show up in Shopify's theme editor like any other section."
           items={[
-            { label: "Custom section in the Shopify theme editor", alt: "Custom section settings in the Shopify theme editor", src: "/images/services/shopify-custom-features/theme-editor-blocks.jpg" },
-            { label: "The same feature live on a store", alt: "Custom Shopify feature live on a store", src: "/images/services/shopify-custom-features/bespoke-features-showcase.jpg" },
+            { label: "Custom section in the Shopify theme editor", alt: "Bundle builder section being edited in the theme editor", src: "/images/real/services/shopify-custom-features/theme-editor-blocks.jpg" },
+            { label: "The same feature live on a store", alt: "Slide-out cart with an add-on offer, and a product page with quantity breaks and engraving", src: "/images/real/services/shopify-custom-features/bespoke-features-showcase.jpg" },
           ]}
         />
 

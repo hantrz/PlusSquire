@@ -16,7 +16,7 @@ export const metadata: Metadata = serviceMetadata({
   slug: 'reporting-improvement',
   title: "Email Reporting & Optimization",
   description: "A monthly email reporting and optimization retainer: plain-language reports, A/B testing, deliverability monitoring and continuous flow improvements based on real data.",
-  image: '/images/services/reporting-improvement/hero-reporting-dashboard.jpg',
+  image: '/images/real/services/reporting-improvement/hero-reporting-dashboard.jpg',
 })
 
 const included = [
@@ -51,10 +51,7 @@ export default function ReportingImprovementPage() {
         <style>{`
           .rpi-hero {
             padding: 64px 0 76px;
-            background:
-              radial-gradient(ellipse at top left, rgba(30, 166, 114, 0.14) 0%, transparent 60%),
-              radial-gradient(ellipse at bottom right, rgba(30, 166, 114, 0.14) 0%, transparent 60%),
-              #ffffff;
+            background: var(--tint);
             overflow: hidden; position: relative;
           }
           .rpi-hero-grid { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 48px; align-items: center; }
@@ -65,8 +62,8 @@ export default function ReportingImprovementPage() {
           .rpi-proof { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--ink3); }
 
           .rpi-hero-visual {
-            position: relative; border-radius: 20px; overflow: hidden;
-            box-shadow: 0 28px 70px rgba(15,22,35,.09);
+            position: relative; border-radius: 10px; overflow: hidden;
+            box-shadow: none;
             max-width: 650px; width: 100%; margin: 0 auto; background: var(--soft);
           }
           .rpi-hero-visual img { width: 100%; height: auto; display: block; }
@@ -82,10 +79,7 @@ export default function ReportingImprovementPage() {
              rules, not stacked inside a container. */
           .rpi-whatget {
             padding: 64px 0 72px; position: relative; overflow: hidden;
-            background:
-              radial-gradient(ellipse at top right, rgba(30,166,114,0.14) 0%, transparent 55%),
-              radial-gradient(ellipse at bottom left, rgba(30,166,114,0.10) 0%, transparent 55%),
-              var(--soft);
+            background: var(--tint);
             border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
           }
           .rpi-whatget-head { text-align: center; max-width: 720px; margin: 0 auto 48px; }
@@ -112,9 +106,9 @@ export default function ReportingImprovementPage() {
           }
           .rpi-whatget-ico {
             width: 54px; height: 54px; border-radius: 50%;
-            background: linear-gradient(135deg, #1ea672, #17845b); color: #fff;
+            background: var(--g); color: #fff;
             display: flex; align-items: center; justify-content: center;
-            box-shadow: 0 10px 24px rgba(30,166,114,.32);
+            box-shadow: none;
           }
           .rpi-whatget-item p { font-size: 14.5px; font-weight: 600; color: var(--ink2); line-height: 1.5; max-width: 200px; }
 
@@ -140,8 +134,8 @@ export default function ReportingImprovementPage() {
           }
 
           .rpi-diagram-img {
-            border-radius: 16px; overflow: hidden; background: var(--soft);
-            box-shadow: 0 20px 50px rgba(15,22,35,.08);
+            border-radius: 10px; overflow: hidden; background: var(--soft);
+            box-shadow: none;
           }
           .rpi-diagram-img img { width: 100%; height: auto; display: block; }
 
@@ -174,24 +168,20 @@ export default function ReportingImprovementPage() {
               <h1 style={{ fontSize: 'clamp(32px,3.8vw,46px)' }}>Clear reporting,<br /><em style={{ color: 'var(--g)', fontStyle: 'normal' }}>and a plan to keep improving it.</em></h1>
               <p className="section-sub">A monthly retainer pairing clear performance reporting with continuous testing and optimization, so results keep improving month over month.</p>
               <div className="rpi-btns">
-                <Link href={contactHref('reporting-improvement')} className="btn-primary">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
-                    <polygon points="5 3 19 12 5 21 5 3" />
-                  </svg>
-                  Book a Free Call
+                <Link href={contactHref('reporting-improvement')} className="btn-primary">Book a Free Call
                 </Link>
                 <Link href="/#cases" className="btn-ghost">See Case Studies →</Link>
               </div>
               <div className="rpi-proof">
-                <span style={{ color: '#f5a623', fontSize: '15px', letterSpacing: '1px' }}>⭐⭐⭐⭐⭐</span>
+                <span style={{ color: '#f5a623', fontSize: '15px', letterSpacing: '1px' }}>★★★★★</span>
                 <span>5.0 · 752 reviews on Upwork</span>
               </div>
             </div>
 
             <div className="rpi-hero-visual" data-reveal="right" style={{ transitionDelay: '150ms' }}>
               <Image
-                src="/images/services/reporting-improvement/hero-reporting-dashboard.jpg"
-                alt="Executive monthly performance summary with revenue chart, +34% attributed revenue, 98.2% deliverability KPI, and an action plan roadmap"
+                src="/images/real/services/reporting-improvement/hero-reporting-dashboard.jpg"
+                alt="Sample monthly report in plain language, with next month's four jobs beside it"
                 width={1400}
                 height={764}
                 priority
@@ -202,10 +192,6 @@ export default function ReportingImprovementPage() {
 
         <section className="rpi-whatget">
           <div className="wrap">
-            <div className="rpi-whatget-head" data-reveal="up">
-              <div className="rpi-whatget-tag">What You Get</div>
-              <h2>Everything included, <em style={{ color: 'var(--g)', fontStyle: 'normal' }}>nothing left to guess.</em></h2>
-            </div>
             <div className="rpi-whatget-row">
               {whatYouGet.map((item, i) => (
                 <div key={item.label} className="rpi-whatget-item" data-reveal="up" style={{ transitionDelay: `${i * 90}ms` }}>
@@ -232,8 +218,8 @@ export default function ReportingImprovementPage() {
             </div>
             <div className="rpi-diagram-img" data-reveal="zoom" style={{ transitionDelay: '120ms' }}>
               <Image
-                src="/images/services/reporting-improvement/monthly-performance-reporting.jpg"
-                alt="Monthly performance report bar chart of rising revenue, with flow versus campaign split, list health, and revenue per recipient metrics"
+                src="/images/real/services/reporting-improvement/monthly-performance-reporting.jpg"
+                alt="Flow and campaign revenue for one month in a demo account, with a plain comment on each"
                 width={1400}
                 height={764}
               />
@@ -245,8 +231,8 @@ export default function ReportingImprovementPage() {
           <div className="wrap rpi-feature-grid">
             <div className="rpi-diagram-img" data-reveal="zoom" style={{ order: 1 }}>
               <Image
-                src="/images/services/reporting-improvement/ab-testing-program.jpg"
-                alt="A/B test comparing a control variant at 28% open rate with a winning variant at 41% open rate, a 46% lift"
+                src="/images/real/services/reporting-improvement/ab-testing-program.jpg"
+                alt="Test log with version A, version B, the winner and what changed because of it"
                 width={1400}
                 height={764}
               />
@@ -278,8 +264,8 @@ export default function ReportingImprovementPage() {
             </div>
             <div className="rpi-diagram-img" data-reveal="zoom" style={{ transitionDelay: '120ms' }}>
               <Image
-                src="/images/services/reporting-improvement/deliverability-monitoring.jpg"
-                alt="Deliverability monitoring dashboard showing spam rate, bounce rate, inbox placement, domain health, and SPF and DKIM passing"
+                src="/images/real/services/reporting-improvement/deliverability-monitoring.jpg"
+                alt="Inbox placement by provider, bounce rate and domain checks for a demo domain"
                 width={1400}
                 height={764}
               />
@@ -291,8 +277,8 @@ export default function ReportingImprovementPage() {
           <div className="wrap rpi-feature-grid">
             <div className="rpi-diagram-img" data-reveal="zoom" style={{ order: 1 }}>
               <Image
-                src="/images/services/reporting-improvement/continuous-flow-optimization.jpg"
-                alt="Continuous optimization loop: audit and review, hypothesis, test and execute, then scale the winner"
+                src="/images/real/services/reporting-improvement/continuous-flow-optimization.jpg"
+                alt="Board of flow improvements moving from review to live"
                 width={1400}
                 height={764}
               />
@@ -313,10 +299,10 @@ export default function ReportingImprovementPage() {
         <ServiceGallery
           tag="Sample Report"
           title="What your monthly report looks like"
-          sub="A real report with client details removed."
+          sub="A sample report for a demo store. Yours is written around your own numbers."
           items={[
-            { label: "Sample monthly report (anonymized)", alt: "Sample monthly email performance report", src: "/images/services/reporting-improvement/monthly-performance-reporting.jpg" },
-            { label: "Reporting dashboard (Klaviyo or Looker Studio)", alt: "Email reporting dashboard", src: "/images/services/reporting-improvement/hero-reporting-dashboard.jpg" },
+            { label: "Sample monthly report", alt: "Flow and campaign revenue for one month in a demo account, with a plain comment on each", src: "/images/real/services/reporting-improvement/monthly-performance-reporting.jpg" },
+            { label: "Reporting dashboard (Klaviyo or Looker Studio)", alt: "Sample monthly report in plain language, with next month's four jobs beside it", src: "/images/real/services/reporting-improvement/hero-reporting-dashboard.jpg" },
           ]}
         />
 

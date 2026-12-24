@@ -4,7 +4,7 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Privacy Policy',
-  description: 'Privacy Policy for PlusSquire (plussquire.com) — how we collect, use, and protect your information.',
+  description: 'Privacy Policy for PlusSquire (plussquire.com): how we collect, use, and protect your information.',
   alternates: { canonical: '/privacy' },
 }
 
@@ -16,10 +16,7 @@ export default function PrivacyPage() {
         <style>{`
           .legal-hero {
             padding: 64px 0 56px;
-            background:
-              radial-gradient(ellipse at top left, rgba(30, 166, 114, 0.14) 0%, transparent 60%),
-              radial-gradient(ellipse at bottom right, rgba(30, 166, 114, 0.14) 0%, transparent 60%),
-              #ffffff;
+            background: var(--tint);
           }
           .legal { background: #fff; padding: 56px 0 96px; }
           .legal-head { text-align: center; }
@@ -53,7 +50,7 @@ export default function PrivacyPage() {
           <div className="wrap">
             <div className="legal-body" data-reveal="up">
               <h2>1. Introduction</h2>
-              <p>PlusSquire (&quot;we&quot;, &quot;us&quot;, &quot;our&quot;) provides Shopify development and email/SMS marketing services for eCommerce brands. This Privacy Policy explains what information we collect through plussquire.com, how we use it, and the choices you have.</p>
+              <p>PlusSquire (&quot;we&quot;, &quot;us&quot;, &quot;our&quot;) provides Klaviyo email/SMS marketing and Shopify development services for eCommerce brands. This Privacy Policy explains what information we collect through plussquire.com, how we use it, and the choices you have.</p>
 
               <h2>2. Information We Collect</h2>
               <ul>
@@ -66,7 +63,7 @@ export default function PrivacyPage() {
               <h2>3. How We Use Your Information</h2>
               <ul>
                 <li>To respond to inquiries and prepare project proposals.</li>
-                <li>To deliver the Shopify and email marketing services you engage us for.</li>
+                <li>To deliver the email marketing and Shopify services you engage us for.</li>
                 <li>To send project updates and, where you&apos;ve opted in, occasional marketing emails.</li>
                 <li>To improve our website and services.</li>
               </ul>

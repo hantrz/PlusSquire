@@ -15,7 +15,7 @@ export const metadata: Metadata = serviceMetadata({
   slug: 'shopify-migration',
   title: "Shopify Migration Services",
   description: "Migrate to Shopify from WooCommerce, Magento, BigCommerce and more with zero data loss, zero SEO drop and zero downtime: full data migration, 301 redirects and a planned cutover.",
-  image: '/images/services/shopify-migration/hero-cutover.jpg',
+  image: '/images/real/services/shopify-migration/hero-cutover.jpg',
 })
 
 const included = [
@@ -50,10 +50,7 @@ export default function ShopifyMigrationPage() {
         <style>{`
           .smg-hero {
             padding: 64px 0 76px;
-            background:
-              radial-gradient(ellipse at top left, rgba(30, 166, 114, 0.14) 0%, transparent 60%),
-              radial-gradient(ellipse at bottom right, rgba(30, 166, 114, 0.14) 0%, transparent 60%),
-              #ffffff;
+            background: var(--tint);
             overflow: hidden; position: relative;
           }
           .smg-hero-grid { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 48px; align-items: center; }
@@ -64,8 +61,8 @@ export default function ShopifyMigrationPage() {
           .smg-proof { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--ink3); }
 
           .smg-hero-visual {
-            position: relative; border-radius: 20px; overflow: hidden;
-            box-shadow: 0 28px 70px rgba(15,22,35,.09);
+            position: relative; border-radius: 10px; overflow: hidden;
+            box-shadow: none;
             max-width: 650px; width: 100%; margin: 0 auto; background: var(--soft);
           }
           .smg-hero-visual img { width: 100%; height: auto; display: block; }
@@ -81,10 +78,7 @@ export default function ShopifyMigrationPage() {
              rules, not stacked inside a container. */
           .smg-whatget {
             padding: 64px 0 72px; position: relative; overflow: hidden;
-            background:
-              radial-gradient(ellipse at top right, rgba(30,166,114,0.14) 0%, transparent 55%),
-              radial-gradient(ellipse at bottom left, rgba(30,166,114,0.10) 0%, transparent 55%),
-              var(--soft);
+            background: var(--tint);
             border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
           }
           .smg-whatget-head { text-align: center; max-width: 720px; margin: 0 auto 48px; }
@@ -111,9 +105,9 @@ export default function ShopifyMigrationPage() {
           }
           .smg-whatget-ico {
             width: 54px; height: 54px; border-radius: 50%;
-            background: linear-gradient(135deg, #1ea672, #17845b); color: #fff;
+            background: var(--g); color: #fff;
             display: flex; align-items: center; justify-content: center;
-            box-shadow: 0 10px 24px rgba(30,166,114,.32);
+            box-shadow: none;
           }
           .smg-whatget-item p { font-size: 14.5px; font-weight: 600; color: var(--ink2); line-height: 1.5; max-width: 200px; }
 
@@ -139,8 +133,8 @@ export default function ShopifyMigrationPage() {
           }
 
           .smg-diagram-img {
-            border-radius: 16px; overflow: hidden; background: var(--soft);
-            box-shadow: 0 20px 50px rgba(15,22,35,.08);
+            border-radius: 10px; overflow: hidden; background: var(--soft);
+            box-shadow: none;
           }
           .smg-diagram-img img { width: 100%; height: auto; display: block; }
 
@@ -173,24 +167,20 @@ export default function ShopifyMigrationPage() {
               <h1 style={{ fontSize: 'clamp(32px,3.8vw,46px)' }}>Move to Shopify<br /><em style={{ color: 'var(--g)', fontStyle: 'normal' }}>without losing a single order.</em></h1>
               <p className="section-sub">Migrating from WooCommerce, BigCommerce, or another platform: clean data, no downtime, and a design that&apos;s ready to sell from launch day.</p>
               <div className="smg-btns">
-                <Link href={contactHref('shopify-migration')} className="btn-primary">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
-                    <polygon points="5 3 19 12 5 21 5 3" />
-                  </svg>
-                  Book a Free Call
+                <Link href={contactHref('shopify-migration')} className="btn-primary">Book a Free Call
                 </Link>
                 <Link href="/#cases" className="btn-ghost">See Case Studies →</Link>
               </div>
               <div className="smg-proof">
-                <span style={{ color: '#f5a623', fontSize: '15px', letterSpacing: '1px' }}>⭐⭐⭐⭐⭐</span>
+                <span style={{ color: '#f5a623', fontSize: '15px', letterSpacing: '1px' }}>★★★★★</span>
                 <span>5.0 · 752 reviews on Upwork</span>
               </div>
             </div>
 
             <div className="smg-hero-visual" data-reveal="right" style={{ transitionDelay: '150ms' }}>
               <Image
-                src="/images/services/shopify-migration/hero-cutover.jpg"
-                alt="Legacy platform migrating to Shopify Plus with zero orders lost and 100% customer data synced"
+                src="/images/real/services/shopify-migration/hero-cutover.jpg"
+                alt="Boxes in a stock room with a migration progress list for products, customers and orders"
                 width={1400}
                 height={781}
               />
@@ -200,10 +190,6 @@ export default function ShopifyMigrationPage() {
 
         <section className="smg-whatget">
           <div className="wrap">
-            <div className="smg-whatget-head" data-reveal="up">
-              <div className="smg-whatget-tag">What You Get</div>
-              <h2>Everything included, <em style={{ color: 'var(--g)', fontStyle: 'normal' }}>nothing left to guess.</em></h2>
-            </div>
             <div className="smg-whatget-row">
               {whatYouGet.map((item, i) => (
                 <div key={item.label} className="smg-whatget-item" data-reveal="up" style={{ transitionDelay: `${i * 90}ms` }}>
@@ -233,8 +219,8 @@ export default function ShopifyMigrationPage() {
             </div>
             <div className="smg-diagram-img" data-reveal="zoom" style={{ transitionDelay: '120ms' }}>
               <Image
-                src="/images/services/shopify-migration/zero-downtime-cutover.jpg"
-                alt="Legacy platform to Shopify Plus cutover with 100% uptime guaranteed and live customer sessions transferred"
+                src="/images/real/services/shopify-migration/zero-downtime-cutover.jpg"
+                alt="Launch night plan with each step, the time and who does it"
                 width={1400}
                 height={781}
               />
@@ -246,8 +232,8 @@ export default function ShopifyMigrationPage() {
           <div className="wrap smg-feature-grid">
             <div className="smg-diagram-img" data-reveal="zoom">
               <Image
-                src="/images/services/shopify-migration/data-migration-hub.jpg"
-                alt="Product catalog, customer accounts, and historical orders migrating into Shopify with zero data loss"
+                src="/images/real/services/shopify-migration/data-migration-hub.jpg"
+                alt="Count check comparing the old store with Shopify, row by row"
                 width={1400}
                 height={764}
               />
@@ -280,8 +266,8 @@ export default function ShopifyMigrationPage() {
             </div>
             <div className="smg-diagram-img" data-reveal="zoom" style={{ transitionDelay: '120ms' }}>
               <Image
-                src="/images/services/shopify-migration/design-upgrade.jpg"
-                alt="Before and after theme upgrade to Shopify 2.0 with fast filtering navigation and a dynamic product page"
+                src="/images/real/services/shopify-migration/design-upgrade.jpg"
+                alt="A store before and after moving to Shopify, showing the same products"
                 width={1400}
                 height={781}
               />
@@ -293,8 +279,8 @@ export default function ShopifyMigrationPage() {
           <div className="wrap smg-feature-grid">
             <div className="smg-diagram-img" data-reveal="zoom">
               <Image
-                src="/images/services/shopify-migration/post-launch-support.jpg"
-                alt="SEO rankings protected with 301 redirects active, organic traffic growth, and day 1 to day 30 post-launch QA support"
+                src="/images/real/services/shopify-migration/post-launch-support.jpg"
+                alt="Redirect list after launch, with old addresses, new addresses and anything left to fix"
                 width={1400}
                 height={781}
               />

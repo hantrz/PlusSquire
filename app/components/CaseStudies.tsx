@@ -10,7 +10,7 @@ const cases = [
       { val: '$574K', lbl: 'Email & SMS (30 Days)' },
       { val: '+215%', lbl: 'Retention Revenue Lift' },
     ],
-    img: '/images/services/klaviyo-account-setup/hero-dashboard.jpg',
+    img: '/images/real/services/klaviyo-account-setup/hero-dashboard.jpg',
     href: '/case-studies/dtc-skincare-growth-case-study',
     featured: true,
   },
@@ -23,7 +23,7 @@ const cases = [
       { val: '$5.12M', lbl: 'Monthly Store Revenue' },
       { val: '+18.5%', lbl: 'AOV Increase' },
     ],
-    img: '/images/services/reporting-improvement/hero-reporting-dashboard.jpg',
+    img: '/images/real/services/reporting-improvement/hero-reporting-dashboard.jpg',
     href: '/case-studies/luxury-spirits-growth-case-study',
     featured: false,
   },
@@ -36,7 +36,7 @@ const cases = [
       { val: '+34.2%', lbl: 'Weekly Store Sales' },
       { val: '0.01%', lbl: 'Complaint Rate' },
     ],
-    img: '/images/services/email-campaigns/hero-campaign-results.jpg',
+    img: '/images/real/services/email-campaigns/hero-campaign-results.jpg',
     href: '/case-studies/7-day-flash-growth-case-study',
     featured: false,
   },
@@ -51,7 +51,7 @@ export default function CaseStudies() {
         .case-card {
           background: #fff;
           border: 1px solid var(--border);
-          border-radius: 20px;
+          border-radius: 10px;
           overflow: hidden;
           cursor: pointer;
           transition: box-shadow .25s ease, transform .25s ease, border-color .25s ease;
@@ -61,8 +61,7 @@ export default function CaseStudies() {
           justify-content: space-between;
         }
         .case-card:hover {
-          box-shadow: 0 18px 44px rgba(15, 22, 35, 0.09);
-          transform: translateY(-4px);
+          box-shadow: none;
           border-color: var(--gm);
         }
         .case-body { padding: 36px; display: flex; flex-direction: column; flex: 1; }
@@ -88,7 +87,7 @@ export default function CaseStudies() {
           padding-top: 20px;
           border-top: 1px solid var(--border);
         }
-        .cn-val { font-family: 'Inter', sans-serif; font-size: 26px; font-weight: 800; color: var(--g); line-height: 1; }
+        .cn-val { font-family: inherit; font-size: 26px; font-weight: 800; color: var(--g); line-height: 1; }
         .cn-lbl { font-size: 11.5px; color: var(--ink3); font-weight: 600; margin-top: 4px; }
         .case-read {
           display: inline-flex;
@@ -116,8 +115,7 @@ export default function CaseStudies() {
           transition: transform .45s ease;
         }
         .case-card:hover .case-thumb img {
-          transform: scale(1.04);
-        }
+          }
         .case-featured {
           grid-column: span 2;
           display: grid;
@@ -144,7 +142,7 @@ export default function CaseStudies() {
         <div className="wrap">
           <div className="sh-row" data-reveal="up">
             <h2>Real clients. Real revenue. <em>Real results.</em></h2>
-            <p className="section-sub">From custom Shopify builds to full-funnel Klaviyo retention architectures—explore our verified growth breakdowns.</p>
+            <p className="section-sub">From custom Shopify builds to full-funnel Klaviyo retention systems. Read how each one was done and what our verified growth breakdowns.</p>
           </div>
           <div className="cases-grid">
             {cases.map((c, i) => (

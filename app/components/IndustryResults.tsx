@@ -7,7 +7,6 @@ import Image from 'next/image'
 type IndustryTab = {
   key: string
   line1: string
-  line2: string
   headline: string
   description: string
   metrics: [
@@ -17,14 +16,12 @@ type IndustryTab = {
   ]
   image: string
   imageAlt: string
-  icon: React.ReactNode
 }
 
 const industries: IndustryTab[] = [
   {
     key: 'skincare-beauty',
     line1: 'Skincare & Beauty',
-    line2: 'Industry',
     headline: 'From One-Time Buyers to Daily Rituals: 38.4% of Total Store Revenue from Klaviyo',
     description:
       'By pairing a skin-type quiz pop-up with automated replenishment reminders and custom-coded HTML campaigns, we turned first-time sample buyers into loyal repeat subscribers.',
@@ -33,56 +30,26 @@ const industries: IndustryTab[] = [
       { val: '+118%', label: 'Increase in Click-Through Rate' },
       { val: '+54%', label: 'Increase in Attributed Email Revenue' },
     ],
-    image: '/images/services/industry-results/beauty-skincare-industry.jpg',
-    imageAlt: 'Skincare and beauty brand Klaviyo email marketing and Shopify results showcase',
-    icon: (
-      <svg width="26" height="32" viewBox="0 0 26 32" fill="none">
-        <defs>
-          <linearGradient id="indGrad1" x1="0" y1="0" x2="26" y2="32" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stopColor="#1ea672" />
-            <stop offset="100%" stopColor="#46d39a" />
-          </linearGradient>
-        </defs>
-        <rect x="6" y="11" width="14" height="19" rx="3" stroke="url(#indGrad1)" strokeWidth="2" />
-        <path d="M10 11V7H16V11" stroke="url(#indGrad1)" strokeWidth="2" strokeLinecap="round" />
-        <path d="M13 7V3M10 3H17" stroke="url(#indGrad1)" strokeWidth="2" strokeLinecap="round" />
-        <path d="M9.5 18H16.5M9.5 22.5H14.5" stroke="url(#indGrad1)" strokeWidth="1.8" strokeLinecap="round" />
-      </svg>
-    ),
+    image: '/images/real/services/industry-results/beauty-skincare-industry.jpg',
+    imageAlt: "Makeup brushes on a wooden table with a skincare refill email on a phone",
   },
   {
     key: 'food-beverage',
     line1: 'Food & Beverage',
-    line2: 'Industry',
     headline: 'High-Velocity Repeat Orders: Scaling Subscription & Bundle Revenue',
     description:
-      'A complete Klaviyo lifecycle overhaul—combining flavor-based segmentation, post-purchase cross-sell flows, and VIP SMS drops—transformed this consumable brand’s retention metrics.',
+      'A complete Klaviyo lifecycle overhaul, combining flavor-based segmentation, post-purchase cross-sell flows, and VIP SMS drops, transformed this consumable brand’s retention metrics.',
     metrics: [
       { val: '+49%', label: 'Increase in Open Rate' },
       { val: '+94%', label: 'Increase in Flow Click Rate' },
       { val: '+68%', label: 'Increase in Attributed Email Revenue' },
     ],
-    image: '/images/services/industry-results/food-beverage-industry.jpg',
-    imageAlt: 'Food and beverage brand email flow and campaign revenue growth showcase',
-    icon: (
-      <svg width="26" height="30" viewBox="0 0 26 30" fill="none">
-        <defs>
-          <linearGradient id="indGrad2" x1="0" y1="0" x2="26" y2="30" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stopColor="#1ea672" />
-            <stop offset="100%" stopColor="#46d39a" />
-          </linearGradient>
-        </defs>
-        <path d="M5 10H21L19.5 27C19.4 28.1 18.5 29 17.4 29H8.6C7.5 29 6.6 28.1 6.5 27L5 10Z" stroke="url(#indGrad2)" strokeWidth="2" />
-        <path d="M3 10H23" stroke="url(#indGrad2)" strokeWidth="2" strokeLinecap="round" />
-        <path d="M15 10L17.5 3H21" stroke="url(#indGrad2)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-        <circle cx="13" cy="19" r="3.5" stroke="url(#indGrad2)" strokeWidth="1.8" />
-      </svg>
-    ),
+    image: '/images/real/services/industry-results/food-beverage-industry.jpg',
+    imageAlt: "Latte on a cafe table with a coffee subscription reminder on a phone",
   },
   {
     key: 'fashion-apparel',
     line1: 'Fashion & Apparel',
-    line2: 'Industry',
     headline: 'Lookbook Editorial Meets High-Converting Flows: 2.4X Cart Recovery Lift',
     description:
       'We rebuilt their multi-step abandoned cart and browse abandonment sequences with dynamic size/stock blocks and mobile-first HTML templates that render flawlessly in dark mode.',
@@ -91,24 +58,12 @@ const industries: IndustryTab[] = [
       { val: '+82%', label: 'Increase in Click-Through Rate' },
       { val: '+142%', label: 'Increase in Attributed Email Revenue' },
     ],
-    image: '/images/services/industry-results/fashion-apparel-industry.jpg',
-    imageAlt: 'Fashion and apparel brand Shopify and Klaviyo email revenue showcase',
-    icon: (
-      <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
-        <defs>
-          <linearGradient id="indGrad3" x1="0" y1="0" x2="28" y2="28" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stopColor="#1ea672" />
-            <stop offset="100%" stopColor="#46d39a" />
-          </linearGradient>
-        </defs>
-        <path d="M9 4L3 8.5L6 13L9 11V24H19V11L22 13L25 8.5L19 4C18 6.2 16.2 7.5 14 7.5C11.8 7.5 10 6.2 9 4Z" stroke="url(#indGrad3)" strokeWidth="2" strokeLinejoin="round" />
-      </svg>
-    ),
+    image: '/images/real/services/industry-results/fashion-apparel-industry.jpg',
+    imageAlt: "Clothes on a rail with an early access email on a phone",
   },
   {
     key: 'health-wellness',
     line1: 'Health & Wellness',
-    line2: 'Industry',
     headline: 'Inbox Recovery & Lifecycle Education: From 14% to 41% Email Revenue Share',
     description:
       'After repairing their sender reputation with full DMARC authentication and a 30-day warm-up, we launched educational onboarding and 30/60/90-day win-back sequences that compounded LTV.',
@@ -117,20 +72,8 @@ const industries: IndustryTab[] = [
       { val: '+91%', label: 'Increase in Click-Through Rate' },
       { val: '+210%', label: 'Increase in Attributed Email Revenue' },
     ],
-    image: '/images/services/industry-results/health-wellness-industry.jpg',
-    imageAlt: 'Health and wellness brand Klaviyo retention and email revenue showcase',
-    icon: (
-      <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
-        <defs>
-          <linearGradient id="indGrad4" x1="0" y1="0" x2="28" y2="28" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stopColor="#1ea672" />
-            <stop offset="100%" stopColor="#46d39a" />
-          </linearGradient>
-        </defs>
-        <path d="M14 24.5C14 24.5 4 18.2 4 10.5C4 6.9 6.8 4 10.3 4C12.3 4 14 5 14 5C14 5 15.7 4 17.7 4C21.2 4 24 6.9 24 10.5C24 18.2 14 24.5 14 24.5Z" stroke="url(#indGrad4)" strokeWidth="2" strokeLinejoin="round" />
-        <path d="M9 13.5H12L13.5 10L15.5 16.5L17 13.5H19.5" stroke="url(#indGrad4)" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
-      </svg>
-    ),
+    image: '/images/real/services/industry-results/health-wellness-industry.jpg',
+    imageAlt: "Aloe plant with a week one check-in email on a phone",
   },
 ]
 
@@ -143,27 +86,11 @@ export default function IndustryResults() {
       <style>{`
         .ind-res-sec {
           position: relative;
-          background:
-            radial-gradient(ellipse at 70% 35%, rgba(30, 166, 114, 0.20) 0%, transparent 55%),
-            radial-gradient(ellipse at 15% 80%, rgba(23, 132, 91, 0.16) 0%, transparent 50%),
-            #0f1623;
+          background: var(--dark);
           padding: 110px 0 0;
           overflow: hidden;
           color: #ffffff;
         }
-        /* Bottom fade-out gradient overlay just like Flowium */
-        .ind-res-sec::after {
-          content: '';
-          position: absolute;
-          bottom: 0;
-          left: 0;
-          width: 100%;
-          height: 110px;
-          background: linear-gradient(0deg, #0f1623 0%, rgba(15, 22, 35, 0) 100%);
-          pointer-events: none;
-          z-index: 2;
-        }
-
         .ind-res-head {
           text-align: left;
           margin-bottom: 36px;
@@ -229,7 +156,7 @@ export default function IndustryResults() {
           transform: translateX(-50%);
           width: 0;
           height: 4px;
-          border-radius: 20px;
+          border-radius: 10px;
           background: #1ea672;
           transition: width 0.3s ease;
         }
@@ -271,16 +198,6 @@ export default function IndustryResults() {
           max-width: 540px;
         }
 
-        /* 2+1 KPI Metrics Grid */
-        .ind-metrics-row1 {
-          display: grid;
-          grid-template-columns: 1fr 1fr;
-          gap: 28px;
-          margin-bottom: 32px;
-        }
-        .ind-metrics-row2 {
-          margin-bottom: 40px;
-        }
         .ind-metric-val {
           font-size: clamp(32px, 3.4vw, 44px);
           font-weight: 800;
@@ -296,27 +213,6 @@ export default function IndustryResults() {
           color: #e2e8f0;
         }
 
-        /* Ghost Pill CTA Button */
-        .ind-ghost-btn {
-          display: inline-flex;
-          align-items: center;
-          justify-content: center;
-          padding: 14px 30px;
-          border-radius: 100px;
-          border: 1px solid #ffffff;
-          background: transparent;
-          color: #ffffff;
-          font-size: 14px;
-          font-weight: 600;
-          text-decoration: none;
-          transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
-        }
-        .ind-ghost-btn:hover {
-          background: rgba(30, 166, 114, 0.22);
-          border-color: #1ea672;
-          transform: translateY(-2px);
-        }
-
         /* Right Column Showcase Image */
         .ind-panel-right {
           position: relative;
@@ -329,9 +225,9 @@ export default function IndustryResults() {
           position: relative;
           width: 108%;
           max-width: 680px;
-          border-radius: 18px 18px 0 0;
+          border-radius: 10px 18px 0 0;
           overflow: hidden;
-          box-shadow: 0 28px 70px rgba(0, 0, 0, 0.45);
+          box-shadow: none;
           border: 1px solid rgba(255, 255, 255, 0.12);
           border-bottom: none;
           background: #162032;
@@ -366,10 +262,6 @@ export default function IndustryResults() {
             min-width: 185px;
             padding: 16px 20px;
           }
-          .ind-metrics-row1 {
-            grid-template-columns: 1fr 1fr;
-            gap: 18px;
-          }
           .ind-metric-lbl {
             font-size: 13.5px;
           }
@@ -378,8 +270,8 @@ export default function IndustryResults() {
 
       <div className="wrap">
         <div className="ind-res-head" data-reveal="up">
-          <h2>Grow Your Business Revenue and Get Real Results</h2>
-          <p>Just like these eCommerce brands we&apos;ve scaled across Shopify &amp; Klaviyo!</p>
+          <h2>Results by industry</h2>
+          <p>Pick the one closest to your store.</p>
         </div>
 
         <div className="ind-tabs-bar" role="tablist" aria-label="Results by Industry">
@@ -394,12 +286,7 @@ export default function IndustryResults() {
                 className={`ind-tab-btn${isActive ? ' active' : ''}`}
                 onClick={() => setActiveKey(tab.key)}
               >
-                <span className="ind-tab-ico">{tab.icon}</span>
-                <span>
-                  {tab.line1}
-                  <br />
-                  {tab.line2}
-                </span>
+                {tab.line1}
               </button>
             )
           })}
@@ -410,24 +297,17 @@ export default function IndustryResults() {
             <h3>{activeTab.headline}</h3>
             <p className="ind-panel-desc">{activeTab.description}</p>
 
-            <div className="ind-metrics-row1">
-              <div>
-                <div className="ind-metric-val">{activeTab.metrics[0].val}</div>
-                <div className="ind-metric-lbl">{activeTab.metrics[0].label}</div>
-              </div>
-              <div>
-                <div className="ind-metric-val">{activeTab.metrics[1].val}</div>
-                <div className="ind-metric-lbl">{activeTab.metrics[1].label}</div>
-              </div>
+            <div className="ind-metrics">
+              {activeTab.metrics.map((m) => (
+                <div key={m.label}>
+                  <div className="ind-metric-val">{m.val}</div>
+                  <div className="ind-metric-lbl">{m.label}</div>
+                </div>
+              ))}
             </div>
 
-            <div className="ind-metrics-row2">
-              <div className="ind-metric-val">{activeTab.metrics[2].val}</div>
-              <div className="ind-metric-lbl">{activeTab.metrics[2].label}</div>
-            </div>
-
-            <Link href="/case-studies" className="ind-ghost-btn">
-              View More Case Studies
+            <Link href="/case-studies" className="link-more">
+              See the case studies
             </Link>
           </div>
 

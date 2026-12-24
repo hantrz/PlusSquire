@@ -2,7 +2,7 @@ import Link from 'next/link'
 
 const reasons = [
   { num: '01', title: 'Design, Dev & Automation Under One Roof', body: 'Unlike most agencies, we handle everything in-house: Shopify builds, pixel-perfect HTML, revenue-driving flows, and full automation setup. No handoffs. No miscommunication. Figma to inbox, start to finish.' },
-  { num: '02', title: '13+ Years, 800+ Projects Delivered', body: 'We have built and delivered 800+ projects across Shopify builds and every type of email: campaigns, transactional, flows, and full automation series. That depth means fewer mistakes and faster results.' },
+  { num: '02', title: '14 Years, 800+ Projects Delivered', body: 'We have built and delivered 800+ projects across Shopify builds and every type of email: campaigns, transactional, flows, and full automation series. That depth means fewer mistakes and faster results.' },
   { num: '03', title: 'Your Email Looks Perfect. Everywhere.', body: 'Gmail, Outlook, Apple Mail, Samsung Mail. Your emails will render flawlessly everywhere. We test across 50+ client and device combinations before every send.' },
   { num: '04', title: 'Revenue-First Approach', body: 'Every decision we make, from Shopify UX and page speed to subject lines, flow logic, and send timing, is driven by one question: will this make our client more money? Everything we build is designed to make you money.' },
 ]
@@ -25,7 +25,7 @@ export default function Why() {
         .why-card {
           position: relative; overflow: hidden;
           background: #fff; padding: 44px 40px;
-          border: 1px solid var(--border); border-radius: 14px;
+          border: 1px solid var(--border); border-radius: 10px;
           transition: all 0.3s ease;
         }
         /* Animated green top border bar */
@@ -36,13 +36,12 @@ export default function Why() {
         }
         .why-card:hover::before { width: 100%; }
         .why-card:hover {
-          transform: translateY(-4px);
-          box-shadow: 0 8px 30px rgba(30, 166, 114, 0.2);
+          box-shadow: none;
           background: #f8fefb;
         }
 
         .why-num {
-          font-family: var(--font-inter), sans-serif;
+          font-family: var(--font-site), sans-serif;
           font-size: 48px; font-weight: 800; color: var(--gl);
           line-height: 1; margin-bottom: 20px;
           -webkit-text-stroke: 2px var(--gm);
@@ -53,12 +52,12 @@ export default function Why() {
         /* Bottom banner */
         .why-full {
           grid-column: span 2;
-          background: linear-gradient(135deg, #1ea672 0%, #17845b 100%) !important;
+          background: var(--g);
           padding: 36px 40px;
-          border-radius: 14px;
+          border-radius: 10px;
         }
         .why-full::before { display: none; }
-        .why-full:hover { transform: none; box-shadow: none; background: linear-gradient(135deg, #1ea672 0%, #17845b 100%) !important; }
+        .why-full:hover { transform: none; box-shadow: none; background: var(--g); }
         .why-full-inner { display: flex; align-items: center; justify-content: space-between; gap: 32px; max-width: 1000px; margin: 0 auto; width: 100%; }
         .why-full-text { min-width: 750px; flex-shrink: 0; }
         .why-full h3 { font-size: 22px; color: #fff; margin-bottom: 8px; }
@@ -72,7 +71,7 @@ export default function Why() {
           font-size: 14px; font-weight: 700; text-decoration: none;
           flex-shrink: 0; white-space: nowrap; transition: box-shadow .18s;
         }
-        .btn-white-sm:hover { box-shadow: 0 6px 20px rgba(0,0,0,.12); }
+        .btn-white-sm:hover { box-shadow: none; }
 
         @media(max-width:768px){
           .why-grid { grid-template-columns: 1fr; }

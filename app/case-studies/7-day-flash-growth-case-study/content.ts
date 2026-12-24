@@ -46,6 +46,10 @@ export const flashSaleHtml = String.raw`
       </div>
     </div>
   </header>
+  <figure class="case-cover">
+    <img src="/images/real/case-studies/apparel-flash.jpg" alt="Rail of checked and striped shirts in a shop" width="1400" height="764" />
+    <figcaption>Photo for illustration. The client's name is kept private.</figcaption>
+  </figure>
 
   <!-- MAIN CONTENT -->
   <main class="container">
@@ -360,7 +364,7 @@ export const flashSaleHtml = String.raw`
 
           <!-- Banner callout -->
           <text x="400" y="170" fill="#0f1623" font-size="13" font-weight="700" text-anchor="middle">
-            🔥 Result: 41% of purchasers added a second item to cross Tier 2, lifting cart value by +23.8%!
+            Result: 41% of purchasers added a second item to cross Tier 2, lifting cart value by +23.8%!
           </text>
         </svg>
       </section>

@@ -9,6 +9,7 @@ const staticRoutes = [
   '/portfolio',
   '/insights',
   '/pricing',
+  '/image-credits',
   '/faq',
   '/case-studies',
   '/case-studies/dtc-skincare-growth-case-study',

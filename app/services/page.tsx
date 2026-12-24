@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import Image from 'next/image'
 import Navbar from '../components/Navbar'
 import { Footer } from '../components/Sections'
 import IndustryResults from '../components/IndustryResults'
@@ -7,7 +8,7 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Services',
-  description: 'Shopify theme development, migrations, speed optimization and custom features, plus Klaviyo setup, flows, campaigns, SMS and email design and development.',
+  description: 'Klaviyo setup, flows, campaigns and SMS, email design and development, plus Shopify theme development, migrations, speed optimization and custom features.',
   alternates: { canonical: '/services' },
 }
 
@@ -28,18 +29,6 @@ function KlaviyoIcon({ size = 24 }: { size?: number }) {
 }
 
 const serviceCategories = [
-  {
-    id: 'shopify-engineering',
-    label: 'Shopify Engineering',
-    sub: 'Custom theme builds, migrations, speed optimization, and store functionality, engineered to convert.',
-    icon: ShopifyIcon,
-    items: [
-      { icon: ShoppingBag,   title: 'Shopify Theme Development', desc: 'Custom, fast, conversion-focused themes built to your brand, not a generic template.', href: '/services/shopify-theme-development' },
-      { icon: RefreshCw,     title: 'Shopify Migration',   desc: 'Moving from WooCommerce, BigCommerce, or another platform: clean, no data loss, no downtime.', href: '/services/shopify-migration' },
-      { icon: Gauge,         title: 'Shopify Speed Optimization', desc: 'Faster load times, better Core Web Vitals, fewer abandoned carts.',                    href: '/services/shopify-speed-optimization' },
-      { icon: Puzzle,        title: 'Shopify App & Custom Features', desc: "Custom sections, app integrations, and store functionality your theme doesn't come with.", href: '/services/shopify-custom-features' },
-    ],
-  },
   {
     id: 'klaviyo-management',
     label: 'Klaviyo Management',
@@ -67,23 +56,18 @@ const serviceCategories = [
       { icon: ShieldCheck,   title: 'Email Deliverability',  desc: 'SPF, DKIM & DMARC authentication, domain warm-up, list hygiene, and primary inbox placement recovery.',        href: '/services/email-deliverability' },
     ],
   },
-]
-
-// The 10 services framed around the hero's radial diagram: 2 across the
-// top, 3 down the right, 2 across the bottom, 3 down the left. Each side
-// shares one fixed x (columns) or y (rows) coordinate so the boxes line up
-// in a straight, evenly-spaced edge instead of zig-zagging.
-const svphNodes = [
-  { title: 'Shopify Theme Development',      icon: ShoppingBag,   href: '/services/shopify-theme-development', x: 34, y: 11 },
-  { title: 'Shopify Migration',              icon: RefreshCw,     href: '/services/shopify-migration', x: 66, y: 11 },
-  { title: 'Shopify Speed Optimization',      icon: Gauge,         href: '/services/shopify-speed-optimization', x: 86, y: 30 },
-  { title: 'Shopify App & Custom Features',   icon: Puzzle,        href: '/services/shopify-custom-features', x: 86, y: 50 },
-  { title: 'Klaviyo Account Setup & Audit',   icon: Settings2,     href: '/services/klaviyo-account-setup',  x: 86, y: 70 },
-  { title: 'Flow Setup & Optimize',           icon: Workflow,      href: '/services/flow-setup',  x: 66, y: 89 },
-  { title: 'Sign-Up/Pop-Up Forms',            icon: ClipboardList, href: '/services/sign-up-forms',  x: 34, y: 89 },
-  { title: 'Email & SMS Campaigns',           icon: Send,          href: '/services/email-campaigns',  x: 14, y: 70 },
-  { title: 'Email Deliverability',            icon: ShieldCheck,   href: '/services/email-deliverability', x: 14, y: 50 },
-  { title: 'Email Design & Development',      icon: Paintbrush,    href: '/services/email-design',     x: 14, y: 30 },
+  {
+    id: 'shopify-engineering',
+    label: 'Shopify Engineering',
+    sub: 'Custom theme builds, migrations, speed optimization, and store functionality, engineered to convert.',
+    icon: ShopifyIcon,
+    items: [
+      { icon: ShoppingBag,   title: 'Shopify Theme Development', desc: 'Custom, fast, conversion-focused themes built to your brand, not a generic template.', href: '/services/shopify-theme-development' },
+      { icon: RefreshCw,     title: 'Shopify Migration',   desc: 'Moving from WooCommerce, BigCommerce, or another platform: clean, no data loss, no downtime.', href: '/services/shopify-migration' },
+      { icon: Gauge,         title: 'Shopify Speed Optimization', desc: 'Faster load times, better Core Web Vitals, fewer abandoned carts.',                    href: '/services/shopify-speed-optimization' },
+      { icon: Puzzle,        title: 'Shopify App & Custom Features', desc: "Custom sections, app integrations, and store functionality your theme doesn't come with.", href: '/services/shopify-custom-features' },
+    ],
+  },
 ]
 
 export default function ServicesPage() {
@@ -92,16 +76,9 @@ export default function ServicesPage() {
       <Navbar />
       <main style={{ paddingTop: '68px' }}>
         <style>{`
-          /* Services hero — same composition as the homepage hero: headline
-             + CTAs on the left, a visual on the right. Here the visual is a
-             radial diagram of services orbiting a central "everything under
-             one roof" hub instead of the storefront/email mockup. */
           .svph-hero {
             padding: 64px 0 76px;
-            background:
-              radial-gradient(ellipse at top left, rgba(30, 166, 114, 0.14) 0%, transparent 60%),
-              radial-gradient(ellipse at bottom right, rgba(30, 166, 114, 0.14) 0%, transparent 60%),
-              #ffffff;
+            background: var(--tint);
             overflow: hidden; position: relative;
           }
           .svph-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
@@ -111,58 +88,16 @@ export default function ServicesPage() {
           .svph-btns { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 28px; }
           .svph-proof { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--ink3); }
 
-          /* Radial diagram */
-          .svph-visual { position: relative; width: 100%; max-width: 720px; aspect-ratio: 1 / 1; margin: 0 auto; }
-          .svph-lines { position: absolute; inset: 0; width: 100%; height: 100%; }
-          .svph-hub {
-            position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%);
-            width: 27%; aspect-ratio: 1 / 1; border-radius: 50%;
-            background: linear-gradient(135deg, #1ea672, #17845b);
-            color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center;
-            text-align: center; gap: 4px; z-index: 2; padding: 8px;
-            box-shadow: 0 20px 50px rgba(30,166,114,.32);
-          }
-          .svph-hub strong { font-size: 12px; font-weight: 800; letter-spacing: .03em; text-transform: uppercase; }
-          .svph-hub p { font-size: 10px; opacity: .85; line-height: 1.35; max-width: 90px; }
-          .svph-hub-tags { display: flex; gap: 5px; margin-top: 6px; }
-          .svph-hub-tags span { background: rgba(255,255,255,.2); padding: 2px 8px; border-radius: 20px; font-size: 9px; font-weight: 700; }
+          @media(max-width:900px){ .svph-grid { grid-template-columns: 1fr; gap: 32px; } }
+          .svph-photo img { width: 100%; height: auto; display: block; border-radius: 8px; }
 
-          /* Nodes are real links now — hovering pops them forward so it
-             reads as clickable, not just decorative */
-          .svph-node {
-            position: absolute; transform: translate(-50%,-50%) scale(1);
-            width: 27%; min-width: 155px;
-            background: #fff; border: 1px solid var(--border); border-radius: 12px;
-            padding: 14px 10px; text-align: center; text-decoration: none;
-            box-shadow: 0 8px 22px rgba(15,22,35,.06);
-            z-index: 2; cursor: pointer;
-            transition: transform .25s cubic-bezier(.34,1.56,.64,1), box-shadow .25s ease, border-color .25s ease;
-          }
-          .svph-node:hover {
-            transform: translate(-50%,-50%) scale(1.1) rotate(-10deg);
-            box-shadow: 0 16px 34px rgba(30,166,114,.22);
-            border-color: var(--gm);
-            z-index: 3;
-          }
-          .svph-node-ico {
-            width: 30px; height: 30px; border-radius: 8px; background: var(--gl); color: var(--g);
-            display: flex; align-items: center; justify-content: center; margin: 0 auto 6px;
-            transition: background .25s ease, color .25s ease;
-          }
-          .svph-node:hover .svph-node-ico { background: var(--g); color: #fff; }
-          .svph-node span { font-size: 11px; font-weight: 700; color: var(--ink); line-height: 1.12; display: block; }
-
-          @media(max-width:1100px){
-            .svph-grid { grid-template-columns: 1fr; }
-            .svph-visual { display: none; }
-          }
 
           .svp-category { padding: 72px 0; scroll-margin-top: 96px; border-bottom: 1px solid var(--border); }
           .svp-category:last-of-type { border-bottom: none; }
 
           .svp-cat-head { display: flex; align-items: center; gap: 18px; margin-bottom: 10px; }
           .svp-cat-icon {
-            width: 56px; height: 56px; border-radius: 14px;
+            width: 56px; height: 56px; border-radius: 10px;
             background: var(--gl); color: var(--g);
             display: flex; align-items: center; justify-content: center;
             flex-shrink: 0;
@@ -172,19 +107,18 @@ export default function ServicesPage() {
           @media(max-width:900px){ .svp-cat-sub { white-space: normal; } }
 
           .svp-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-          /* Shopify Engineering and Email Marketing have exactly 4 items —
+          /* Shopify Engineering and Email Marketing have exactly 4 items:
              give those two a 4-across row instead of wrapping 3+1. Klaviyo
              Management (5 items) keeps the default 3-column wrap. */
           .svp-grid-4 { grid-template-columns: repeat(4, 1fr); }
 
           .svp-card {
-            background: #fff; border: 1px solid var(--border); border-left: 3px solid var(--g); border-radius: 14px;
+            background: #fff; border: 1px solid var(--border); border-left: 3px solid var(--g); border-radius: 10px;
             padding: 30px 26px; transition: box-shadow .22s, transform .22s, border-color .22s;
             display: block; text-decoration: none; color: inherit; cursor: pointer;
           }
           .svp-card:hover {
-            box-shadow: 0 10px 32px rgba(0,0,0,.07);
-            transform: translateY(-3px) rotate(-5deg);
+            box-shadow: none;
             border-color: var(--gm);
             border-left-color: var(--g);
           }
@@ -208,47 +142,22 @@ export default function ServicesPage() {
         <section className="svph-hero">
           <div className="wrap svph-grid">
             <div className="svph-left" data-reveal="up">
-              <h1 style={{ fontSize: 'clamp(36px,4.2vw,52px)' }}>Full-stack Shopify <br />&amp; email, <em style={{ color: 'var(--g)', fontStyle: 'normal' }}>under one roof.</em></h1>
-              <p className="section-sub">Everything under one roof: Shopify engineering, Klaviyo management, and email marketing.</p>
+              <h1 style={{ fontSize: 'clamp(36px,4.2vw,52px)' }}>Klaviyo, email and Shopify, done by one team</h1>
+              <p className="section-sub">Pick one service or hand us the whole thing. The emails and the store are built to work together.</p>
               <div className="svph-btns">
-                <Link href="/#contact" className="btn-primary">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
-                    <polygon points="5 3 19 12 5 21 5 3" />
-                  </svg>
-                  Start a Project
+                <Link href="/?service=account-audit#contact" className="btn-primary">
+                  Get a free audit
                 </Link>
-                <Link href="#shopify-engineering" className="btn-ghost">See All Services →</Link>
+                <Link href="#klaviyo-management" className="btn-ghost">See All Services →</Link>
               </div>
               <div className="svph-proof">
-                <span style={{ color: '#f5a623', fontSize: '15px', letterSpacing: '1px' }}>⭐⭐⭐⭐⭐</span>
+                <span style={{ color: '#f5a623', fontSize: '15px', letterSpacing: '1px' }}>★★★★★</span>
                 <span>5.0 · 800+ Projects Delivered · 100% JSS on Upwork</span>
               </div>
             </div>
 
-            <div className="svph-visual" data-reveal="zoom" style={{ transitionDelay: '150ms' }}>
-              <svg className="svph-lines" viewBox="0 0 100 100">
-                {svphNodes.map((n) => (
-                  <line key={n.title} x1="50" y1="50" x2={n.x} y2={n.y} style={{ stroke: '#d9e6e0' }} strokeWidth="0.7" />
-                ))}
-              </svg>
-
-              <div className="svph-hub">
-                <strong>Everything</strong>
-                <p>Managed by PlusSquire</p>
-                <div className="svph-hub-tags"><span>Shopify</span><span>Email</span></div>
-              </div>
-
-              {svphNodes.map((n) => (
-                <Link
-                  key={n.title}
-                  href={n.href}
-                  className="svph-node"
-                  style={{ top: `${n.y}%`, left: `${n.x}%` }}
-                >
-                  <div className="svph-node-ico"><n.icon size={16} strokeWidth={1.75} /></div>
-                  <span>{n.title}</span>
-                </Link>
-              ))}
+            <div className="svph-photo">
+              <Image src="/images/real/home/services.jpg" alt="Desk with three finished emails on the monitor and the HTML behind one of them on a laptop" width={1400} height={1000} sizes="(max-width: 1000px) 100vw, 600px" preload />
             </div>
           </div>
         </section>

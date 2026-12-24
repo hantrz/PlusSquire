@@ -2,6 +2,7 @@
 import Link from 'next/link'
 import Image from 'next/image'
 import { useState, useEffect } from 'react'
+import { BOOKING_URL } from '../lib/site'
 
 import { Send, Zap, Wrench, Handshake } from 'lucide-react'
 
@@ -139,7 +140,7 @@ const megaMenuColumns: MegaColumn[] = [
         icon: <Wrench size={13} strokeWidth={2.4} />,
         label: 'Store Maintenance & Support',
         sub: 'Ongoing bug fixes, section updates & sprints',
-        href: '/services/shopify-maintenance-support',
+        href: '/services/shopify-custom-features#support',
       },
     ],
   },
@@ -179,12 +180,12 @@ export default function Navbar() {
           backdrop-filter: blur(20px) saturate(180%);
           -webkit-backdrop-filter: blur(20px) saturate(180%);
           border-bottom: 1px solid rgba(15, 22, 35, 0.08);
-          box-shadow: 0 8px 30px rgba(15, 22, 35, 0.06);
+          box-shadow: none;
         }
         .logo {
           display: flex; align-items: center; gap: 7px;
           text-decoration: none; justify-self: start;
-          font-family: 'Inter', sans-serif;
+          font-family: inherit;
           font-weight: 800; font-size: 21px; color: var(--gd);
         }
         .nav-links {
@@ -238,7 +239,7 @@ export default function Navbar() {
           backdrop-filter: blur(20px);
           -webkit-backdrop-filter: blur(20px);
           border: 1px solid var(--border);
-          border-radius: 14px; padding: 8px; min-width: 175px; width: fit-content;
+          border-radius: 10px; padding: 8px; min-width: 175px; width: fit-content;
           box-shadow: 0 16px 40px rgba(15, 22, 35, 0.12);
           opacity: 0; visibility: hidden; pointer-events: none;
           z-index: 99999;
@@ -271,7 +272,7 @@ export default function Navbar() {
           width: min(940px, calc(100vw - 40px));
           background: #ffffff;
           border: 1px solid rgba(15, 22, 35, 0.08);
-          border-radius: 22px;
+          border-radius: 10px;
           padding: 0;
           box-shadow: 0 28px 70px rgba(15, 22, 35, 0.14), 0 4px 16px rgba(15, 22, 35, 0.04);
           opacity: 0;
@@ -298,7 +299,7 @@ export default function Navbar() {
         }
         /* Full-width top header section with top-to-bottom gradient */
         .mega-top-bar {
-          background: linear-gradient(180deg, rgba(30, 166, 114, 0.09) 0%, rgba(30, 166, 114, 0.015) 100%);
+          background: var(--tint);
           border-top-left-radius: 21px;
           border-top-right-radius: 21px;
           padding: 18px 34px 14px;
@@ -363,7 +364,7 @@ export default function Navbar() {
           border-bottom: none;
         }
         .mega-link:hover {
-          background: linear-gradient(90deg, rgba(30, 166, 114, 0.12) 0%, rgba(30, 166, 114, 0.02) 100%);
+          background: var(--tint);
           border-bottom-color: transparent;
           transform: translateX(3px);
         }
@@ -383,7 +384,6 @@ export default function Navbar() {
           transition: transform .22s cubic-bezier(.34,1.56,.64,1), background .18s ease, color .18s ease, box-shadow .18s ease;
         }
         .mega-link:hover .mega-link-ico {
-          transform: scale(1.22) rotate(-5deg);
           background: var(--g);
           color: #ffffff;
           box-shadow: 0 4px 10px rgba(30, 166, 114, 0.35);
@@ -447,8 +447,7 @@ export default function Navbar() {
         }
         .mega-bottom-link-wl:hover .mega-wl-ico {
           color: var(--gd);
-          transform: scale(1.1);
-        }
+          }
         .mega-bottom-link-all {
           display: inline-flex;
           align-items: center;
@@ -483,13 +482,13 @@ export default function Navbar() {
         }
         .btn-nav-fill {
           padding: 8.5px 17px; border-radius: 8px;
-          background: linear-gradient(135deg, #1ea672 0%, #158058 100%); color: #fff;
+          background: var(--g); color: #fff;
           font-size: 14px; font-weight: 700; text-decoration: none;
           transition: transform .15s, box-shadow .15s;
           white-space: nowrap;
-          box-shadow: 0 3px 12px rgba(30,166,114,0.28);
+          box-shadow: none;
         }
-        .btn-nav-fill:hover { transform: translateY(-1px); box-shadow: 0 6px 18px rgba(30,166,114,0.36); }
+        .btn-nav-fill:hover { box-shadow: none; }
         .hamburger {
           display: none; background: none; border: none;
           cursor: pointer; padding: 8px; color: var(--ink);
@@ -600,8 +599,8 @@ export default function Navbar() {
           </ul>
 
           <div className="nav-right" style={{display:'flex', alignItems:'center', gap:'8px', justifyContent:'flex-end', flex:'0 0 auto'}}>
-            <Link href="/services/account-audit" className="btn-nav-outline">Free Klaviyo Audit</Link>
-            <Link href="/#contact" className="btn-nav-fill">Book a Call →</Link>
+            <Link href="/services/account-audit" className="btn-nav-outline">Free audit</Link>
+            <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className="btn-nav-fill">Book a call</a>
             <button className="hamburger" onClick={() => setMobileOpen(!mobileOpen)} aria-label="Menu">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                 {mobileOpen
@@ -624,7 +623,7 @@ export default function Navbar() {
         <Link href="/insights" onClick={() => setMobileOpen(false)}>Insights</Link>
         <Link href="/faq" onClick={() => setMobileOpen(false)}>FAQ</Link>
         <Link href="/services/account-audit" onClick={() => setMobileOpen(false)} style={{ color: 'var(--gd)', fontWeight: 700 }}>Free Klaviyo Audit →</Link>
-        <Link href="/#contact" onClick={() => setMobileOpen(false)} style={{ background: 'var(--g)', color: '#fff', textAlign: 'center', marginTop: '8px' }}>Book a Call →</Link>
+        <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" onClick={() => setMobileOpen(false)} style={{ background: 'var(--g)', color: '#fff', textAlign: 'center', marginTop: '8px' }}>Book a call</a>
       </div>
     </>
   )

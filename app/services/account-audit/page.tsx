@@ -15,7 +15,7 @@ export const metadata: Metadata = serviceMetadata({
   slug: 'account-audit',
   title: "Free Klaviyo Account Audit",
   description: "A free Klaviyo account audit: deliverability, flows, segmentation and templates reviewed, with a prioritized action plan and a live walkthrough of every finding.",
-  image: '/images/services/account-audit/hero-account-audit.jpg',
+  image: '/images/real/services/account-audit/hero-account-audit.jpg',
 })
 
 const included = [
@@ -50,10 +50,7 @@ export default function AccountAuditPage() {
         <style>{`
           .aud-hero {
             padding: 64px 0 76px;
-            background:
-              radial-gradient(ellipse at top left, rgba(30, 166, 114, 0.14) 0%, transparent 60%),
-              radial-gradient(ellipse at bottom right, rgba(30, 166, 114, 0.14) 0%, transparent 60%),
-              #ffffff;
+            background: var(--tint);
             overflow: hidden; position: relative;
           }
           .aud-hero-grid { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 48px; align-items: center; }
@@ -64,8 +61,8 @@ export default function AccountAuditPage() {
           .aud-proof { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--ink3); }
 
           .aud-hero-visual {
-            position: relative; border-radius: 20px; overflow: hidden;
-            box-shadow: 0 28px 70px rgba(15,22,35,.09);
+            position: relative; border-radius: 10px; overflow: hidden;
+            box-shadow: none;
             max-width: 650px; width: 100%; margin: 0 auto; background: var(--soft);
           }
           .aud-hero-visual img { width: 100%; height: auto; display: block; }
@@ -81,10 +78,7 @@ export default function AccountAuditPage() {
              rules, not stacked inside a container. */
           .aud-whatget {
             padding: 64px 0 72px; position: relative; overflow: hidden;
-            background:
-              radial-gradient(ellipse at top right, rgba(30,166,114,0.14) 0%, transparent 55%),
-              radial-gradient(ellipse at bottom left, rgba(30,166,114,0.10) 0%, transparent 55%),
-              var(--soft);
+            background: var(--tint);
             border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
           }
           .aud-whatget-head { text-align: center; max-width: 720px; margin: 0 auto 48px; }
@@ -111,9 +105,9 @@ export default function AccountAuditPage() {
           }
           .aud-whatget-ico {
             width: 54px; height: 54px; border-radius: 50%;
-            background: linear-gradient(135deg, #1ea672, #17845b); color: #fff;
+            background: var(--g); color: #fff;
             display: flex; align-items: center; justify-content: center;
-            box-shadow: 0 10px 24px rgba(30,166,114,.32);
+            box-shadow: none;
           }
           .aud-whatget-item p { font-size: 14.5px; font-weight: 600; color: var(--ink2); line-height: 1.5; max-width: 200px; }
 
@@ -139,8 +133,8 @@ export default function AccountAuditPage() {
           }
 
           .aud-diagram-img {
-            border-radius: 16px; overflow: hidden; background: var(--soft);
-            box-shadow: 0 20px 50px rgba(15,22,35,.08);
+            border-radius: 10px; overflow: hidden; background: var(--soft);
+            box-shadow: none;
           }
           .aud-diagram-img img { width: 100%; height: auto; display: block; }
 
@@ -173,24 +167,20 @@ export default function AccountAuditPage() {
               <h1 style={{ fontSize: 'clamp(32px,3.8vw,46px)' }}>Know exactly what&apos;s working,<br /><em style={{ color: 'var(--g)', fontStyle: 'normal' }}>and what&apos;s costing you revenue.</em></h1>
               <p className="section-sub">A free, in-depth review of your entire email program, with a prioritized action plan you can hand straight to your team.</p>
               <div className="aud-btns">
-                <Link href={contactHref('account-audit')} className="btn-primary">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
-                    <polygon points="5 3 19 12 5 21 5 3" />
-                  </svg>
-                  Get Your Free Audit
+                <Link href={contactHref('account-audit')} className="btn-primary">Get Your Free Audit
                 </Link>
                 <Link href="/#cases" className="btn-ghost">See Case Studies →</Link>
               </div>
               <div className="aud-proof">
-                <span style={{ color: '#f5a623', fontSize: '15px', letterSpacing: '1px' }}>⭐⭐⭐⭐⭐</span>
+                <span style={{ color: '#f5a623', fontSize: '15px', letterSpacing: '1px' }}>★★★★★</span>
                 <span>5.0 · 752 reviews on Upwork</span>
               </div>
             </div>
 
             <div className="aud-hero-visual" data-reveal="right" style={{ transitionDelay: '150ms' }}>
               <Image
-                src="/images/services/account-audit/hero-account-audit.jpg"
-                alt="Klaviyo account audit dashboard showing audit health score, deliverability, flow gap analysis, and unlocked revenue opportunity"
+                src="/images/real/services/account-audit/hero-account-audit.jpg"
+                alt="Sample Klaviyo account audit report with findings listed by priority"
                 width={1400}
                 height={764}
                 priority
@@ -201,10 +191,6 @@ export default function AccountAuditPage() {
 
         <section className="aud-whatget">
           <div className="wrap">
-            <div className="aud-whatget-head" data-reveal="up">
-              <div className="aud-whatget-tag">What You Get</div>
-              <h2>Everything included, <em style={{ color: 'var(--g)', fontStyle: 'normal' }}>nothing left to guess.</em></h2>
-            </div>
             <div className="aud-whatget-row">
               {whatYouGet.map((item, i) => (
                 <div key={item.label} className="aud-whatget-item" data-reveal="up" style={{ transitionDelay: `${i * 90}ms` }}>
@@ -230,8 +216,8 @@ export default function AccountAuditPage() {
             </div>
             <div className="aud-diagram-img" data-reveal="zoom" style={{ transitionDelay: '120ms' }}>
               <Image
-                src="/images/services/account-audit/deliverability-list-health.jpg"
-                alt="Email deliverability audit showing DMARC, SPF and DKIM verification, Google and Yahoo sender compliance, and inbox placement"
+                src="/images/real/services/account-audit/deliverability-list-health.jpg"
+                alt="Sample deliverability check: SPF, DKIM and DMARC records next to list health numbers for a demo store"
                 width={1400}
                 height={764}
               />
@@ -243,8 +229,8 @@ export default function AccountAuditPage() {
           <div className="wrap aud-feature-grid">
             <div className="aud-diagram-img" data-reveal="zoom" style={{ order: 1 }}>
               <Image
-                src="/images/services/account-audit/flow-automation-review.jpg"
-                alt="Klaviyo flow review showing welcome series and abandoned cart flows verified, a browse abandonment gap fixed, and $8,200 recovered"
+                src="/images/real/services/account-audit/flow-automation-review.jpg"
+                alt="Flow review notes marked on a demo store's automations"
                 width={1400}
                 height={764}
               />
@@ -276,8 +262,8 @@ export default function AccountAuditPage() {
             </div>
             <div className="aud-diagram-img" data-reveal="zoom" style={{ transitionDelay: '120ms' }}>
               <Image
-                src="/images/services/account-audit/segmentation-targeting.jpg"
-                alt="Segmentation and targeting audit showing VIP spenders, active clickers, at-risk inactive and window shopper segments"
+                src="/images/real/services/account-audit/segmentation-targeting.jpg"
+                alt="Segment list in a demo account, with sizes and how often each group is emailed"
                 width={1400}
                 height={764}
               />
@@ -289,8 +275,8 @@ export default function AccountAuditPage() {
           <div className="wrap aud-feature-grid">
             <div className="aud-diagram-img" data-reveal="zoom" style={{ order: 1 }}>
               <Image
-                src="/images/services/account-audit/prioritized-action-plan.jpg"
-                alt="Prioritized three-phase action plan: Phase 1 quick wins, Phase 2 flow rebuild, and Phase 3 revenue scale"
+                src="/images/real/services/account-audit/prioritized-action-plan.jpg"
+                alt="Sample action plan sheet with fixes ranked by effort and impact"
                 width={1400}
                 height={764}
               />

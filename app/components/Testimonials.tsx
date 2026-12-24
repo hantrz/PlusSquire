@@ -151,8 +151,8 @@ export default function Testimonials() {
         .testi-scroll-wrap::after {
           content: ''; position: absolute; top: 0; bottom: 0; width: 72px; z-index: 2; pointer-events: none;
         }
-        .testi-scroll-wrap::before { left: 0; background: linear-gradient(90deg, #ffffff, transparent); }
-        .testi-scroll-wrap::after { right: 0; background: linear-gradient(270deg, #ffffff, transparent); }
+        .testi-scroll-wrap::before { left: 0; background: transparent; }
+        .testi-scroll-wrap::after { right: 0; background: transparent; }
 
         .testi-track {
           display: flex; gap: 24px; align-items: stretch;
@@ -169,7 +169,7 @@ export default function Testimonials() {
         .testi-card {
           flex: 0 0 420px; max-width: 420px;
           background: var(--soft); border: 1px solid var(--border);
-          border-radius: 18px; padding: 32px 28px;
+          border-radius: 10px; padding: 32px 28px;
           opacity: .68; transform: scale(.95);
           display: flex; flex-direction: column; justify-content: space-between;
           transition: opacity .25s ease, transform .25s ease, box-shadow .25s ease, border-color .25s ease, background .25s ease;
@@ -178,7 +178,7 @@ export default function Testimonials() {
           opacity: 1; transform: scale(1.03);
           background: #ffffff;
           border-color: var(--gm);
-          box-shadow: 0 18px 44px rgba(30,166,114,.14);
+          box-shadow: none;
         }
         .testi-top-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
         .stars { color: #f59e0b; font-size: 16.5px; letter-spacing: 1px; }
@@ -190,7 +190,7 @@ export default function Testimonials() {
           background: linear-gradient(135deg, var(--g), var(--gd));
           color: #fff; font-weight: 800; font-size: 13.5px; letter-spacing: 0.03em;
           display: flex; align-items: center; justify-content: center; flex-shrink: 0;
-          box-shadow: 0 4px 12px rgba(30,166,114,0.25);
+          box-shadow: none;
         }
         .t-name { font-size: 14px; font-weight: 700; color: var(--ink); }
         .t-role { font-size: 12px; color: var(--ink3); margin-top: 1px; }

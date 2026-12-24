@@ -7,7 +7,8 @@ import {
   Smartphone, Palette, Gift, Sparkles,
 } from 'lucide-react'
 import type { Metadata } from 'next'
-import { RelatedServices, ServiceChips, ServiceFAQ, ServiceGallery, ServiceJsonLd, ServiceProof } from '../../components/service/ServiceBlocks'
+import { RelatedServices, ServiceChips, ServiceFAQ, ServiceJsonLd, ServiceProof } from '../../components/service/ServiceBlocks'
+import EmailGallery from '../../components/v2/EmailGallery'
 import { contactHref } from '../../lib/site'
 import { serviceMetadata } from '../../lib/seo'
 
@@ -15,7 +16,7 @@ export const metadata: Metadata = serviceMetadata({
   slug: 'email-design',
   title: "Email Design Services",
   description: "On-brand, mobile-first email design for eCommerce: campaign and flow templates, modular design systems and dark-mode-aware layouts built in Figma and ready for any ESP.",
-  image: '/images/services/email-design/hero-pixel-perfect.jpg',
+  image: '/images/real/services/email-design/hero-pixel-perfect.jpg',
 })
 
 const edgIncluded = [
@@ -50,10 +51,7 @@ export default function EmailDesignPage() {
         <style>{`
           .edg-hero {
             padding: 64px 0 76px;
-            background:
-              radial-gradient(ellipse at top left, rgba(30, 166, 114, 0.14) 0%, transparent 60%),
-              radial-gradient(ellipse at bottom right, rgba(30, 166, 114, 0.14) 0%, transparent 60%),
-              #ffffff;
+            background: var(--tint);
             overflow: hidden; position: relative;
           }
           .edg-hero-grid { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 48px; align-items: center; }
@@ -64,8 +62,8 @@ export default function EmailDesignPage() {
           .edg-proof { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--ink3); }
 
           .edg-hero-visual {
-            position: relative; border-radius: 20px; overflow: hidden;
-            box-shadow: 0 28px 70px rgba(15,22,35,.09);
+            position: relative; border-radius: 10px; overflow: hidden;
+            box-shadow: none;
             max-width: 650px; width: 100%; margin: 0 auto; background: var(--soft);
           }
           .edg-hero-visual img { width: 100%; height: auto; display: block; }
@@ -81,10 +79,7 @@ export default function EmailDesignPage() {
              rules, not stacked inside a container. */
           .edg-whatget {
             padding: 64px 0 72px; position: relative; overflow: hidden;
-            background:
-              radial-gradient(ellipse at top right, rgba(30,166,114,0.14) 0%, transparent 55%),
-              radial-gradient(ellipse at bottom left, rgba(30,166,114,0.10) 0%, transparent 55%),
-              var(--soft);
+            background: var(--tint);
             border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
           }
           .edg-whatget-head { text-align: center; max-width: 720px; margin: 0 auto 48px; }
@@ -111,9 +106,9 @@ export default function EmailDesignPage() {
           }
           .edg-whatget-ico {
             width: 54px; height: 54px; border-radius: 50%;
-            background: linear-gradient(135deg, #1ea672, #17845b); color: #fff;
+            background: var(--g); color: #fff;
             display: flex; align-items: center; justify-content: center;
-            box-shadow: 0 10px 24px rgba(30,166,114,.32);
+            box-shadow: none;
           }
           .edg-whatget-item p { font-size: 14.5px; font-weight: 600; color: var(--ink2); line-height: 1.5; max-width: 200px; }
 
@@ -139,8 +134,8 @@ export default function EmailDesignPage() {
           }
 
           .edg-diagram-img {
-            border-radius: 16px; overflow: hidden; background: var(--soft);
-            box-shadow: 0 20px 50px rgba(15,22,35,.08);
+            border-radius: 10px; overflow: hidden; background: var(--soft);
+            box-shadow: none;
           }
           .edg-diagram-img img { width: 100%; height: auto; display: block; }
 
@@ -173,24 +168,20 @@ export default function EmailDesignPage() {
               <h1 style={{ fontSize: 'clamp(32px,3.8vw,46px)' }}>Pixel-perfect designs<br /><em style={{ color: 'var(--g)', fontStyle: 'normal' }}>that stop the scroll.</em></h1>
               <p className="section-sub">On-brand, mobile-first email design built to take a subscriber from first impression to repeat purchase, without ever looking like a template.</p>
               <div className="edg-btns">
-                <Link href={contactHref('email-design')} className="btn-primary">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
-                    <polygon points="5 3 19 12 5 21 5 3" />
-                  </svg>
-                  Book a Free Call
+                <Link href={contactHref('email-design')} className="btn-primary">Book a Free Call
                 </Link>
                 <Link href="/#cases" className="btn-ghost">See Case Studies →</Link>
               </div>
               <div className="edg-proof">
-                <span style={{ color: '#f5a623', fontSize: '15px', letterSpacing: '1px' }}>⭐⭐⭐⭐⭐</span>
+                <span style={{ color: '#f5a623', fontSize: '15px', letterSpacing: '1px' }}>★★★★★</span>
                 <span>5.0 · 752 reviews on Upwork</span>
               </div>
             </div>
 
             <div className="edg-hero-visual" data-reveal="right" style={{ transitionDelay: '150ms' }}>
               <Image
-                src="/images/services/email-design/hero-pixel-perfect.jpg"
-                alt="On-brand mobile email template with a 38% average click lift, pixel-perfect dark mode, and Figma-to-inbox handoff"
+                src="/images/real/services/email-design/hero-pixel-perfect.jpg"
+                alt="Four email designs for demo brands: leather goods, stoneware, spirits and knitwear"
                 width={1400}
                 height={764}
               />
@@ -200,10 +191,6 @@ export default function EmailDesignPage() {
 
         <section className="edg-whatget">
           <div className="wrap">
-            <div className="edg-whatget-head" data-reveal="up">
-              <div className="edg-whatget-tag">What You Get</div>
-              <h2>Everything included, <em style={{ color: 'var(--g)', fontStyle: 'normal' }}>nothing left to guess.</em></h2>
-            </div>
             <div className="edg-whatget-row">
               {whatYouGet.map((item, i) => (
                 <div key={item.label} className="edg-whatget-item" data-reveal="up" style={{ transitionDelay: `${i * 90}ms` }}>
@@ -231,8 +218,8 @@ export default function EmailDesignPage() {
             </div>
             <div className="edg-diagram-img" data-reveal="zoom" style={{ transitionDelay: '120ms' }}>
               <Image
-                src="/images/services/email-design/brand-consistency.jpg"
-                alt="Brand style guide with primary and accent colors, typography scale, and social/product modules carried consistently across three email templates"
+                src="/images/real/services/email-design/brand-consistency.jpg"
+                alt="Email style sheet with colors, type and buttons, next to two emails that follow it"
                 width={1400}
                 height={781}
               />
@@ -244,8 +231,8 @@ export default function EmailDesignPage() {
           <div className="wrap edg-feature-grid">
             <div className="edg-diagram-img" data-reveal="zoom">
               <Image
-                src="/images/services/email-design/mobile-first-layout.jpg"
-                alt="Cluttered, shrunk desktop-first template next to a mobile-first layout optimized for thumb-friendly taps"
+                src="/images/real/services/email-design/mobile-first-layout.jpg"
+                alt="The same email on a desktop and on a phone"
                 width={1400}
                 height={781}
               />
@@ -278,8 +265,8 @@ export default function EmailDesignPage() {
             </div>
             <div className="edg-diagram-img" data-reveal="zoom" style={{ transitionDelay: '120ms' }}>
               <Image
-                src="/images/services/email-design/conversion-hierarchy.jpg"
-                alt="Email layout annotated with hook and headline attention, value proposition, balanced text-to-image ratio, and a single Shop Now CTA"
+                src="/images/real/services/email-design/conversion-hierarchy.jpg"
+                alt="Email design with four notes: photo, headline, short copy and one button"
                 width={1400}
                 height={764}
               />
@@ -291,8 +278,8 @@ export default function EmailDesignPage() {
           <div className="wrap edg-feature-grid">
             <div className="edg-diagram-img" data-reveal="zoom">
               <Image
-                src="/images/services/email-design/design-systems-hub.jpg"
-                alt="Modular email design system: header and navigation bars, dynamic product grids, review carousels, countdown timers, and footer layouts around a shared component library"
+                src="/images/real/services/email-design/design-systems-hub.jpg"
+                alt="Reusable email blocks: header, hero, product grid, cart line, review and footer"
                 width={1400}
                 height={764}
               />
@@ -311,17 +298,7 @@ export default function EmailDesignPage() {
           </div>
         </section>
 
-        <ServiceGallery
-          tag="Recent Work"
-          title="Email designs we've shipped"
-          sub="Shared with permission, with brand details hidden."
-          items={[
-            { label: "Black Friday campaign (long-scroll mobile)", alt: "Black Friday email design on mobile", src: "/images/services/email-design/mobile-first-layout.jpg" },
-            { label: "New arrival / product launch email", alt: "Product launch email design", src: "/images/services/email-design/conversion-hierarchy.jpg" },
-            { label: "Welcome email", alt: "Welcome email design", src: "/images/services/email-design/brand-consistency.jpg" },
-            { label: "Same email in light and dark mode", alt: "Email design shown in light and dark mode", src: "/images/services/email-design/design-systems-hub.jpg" },
-          ]}
-        />
+        <EmailGallery title="Email designs, start to finish" sub="Samples we made for demo brands, one for each moment in the customer journey. Scroll inside any email to read all of it." />
 
         <section className="edg-included">
           <div className="wrap">

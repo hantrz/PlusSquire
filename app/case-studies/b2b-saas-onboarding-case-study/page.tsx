@@ -19,13 +19,13 @@ export const metadata: Metadata = {
     siteName: SITE_NAME,
     title: `${title} | ${SITE_NAME}`,
     description,
-    images: [{ url: '/images/services/email-development/hero-code-renders.jpg', width: 1400, height: 764 }],
+    images: [{ url: '/images/real/case-studies/b2b-saas-onboarding.jpg', width: 1400, height: 764 }],
   },
   twitter: {
     card: 'summary_large_image',
     title: `${title} | ${SITE_NAME}`,
     description,
-    images: ['/images/services/email-development/hero-code-renders.jpg'],
+    images: ['/images/real/case-studies/b2b-saas-onboarding.jpg'],
   },
 }
 
@@ -71,6 +71,10 @@ const html = String.raw`
       </div>
     </div>
   </header>
+  <figure class="case-cover">
+    <img src="/images/real/case-studies/b2b-saas-onboarding.jpg" alt="Desk with a sample onboarding email on the monitor and the email plan on a laptop" width="1400" height="764" />
+    <figcaption>Photo for illustration. The client's name is kept private.</figcaption>
+  </figure>
 
   <main class="container">
     <div class="content-container">
@@ -93,14 +97,14 @@ const html = String.raw`
           </div>
         </div>
         <div class="headline-notice">
-          <strong>Technical Insight:</strong> Over 65% of B2B SaaS buyers open onboarding emails inside corporate Microsoft Outlook on Windows—where standard drag-and-drop emails suffer from broken columns, missing padding, and stripped buttons. By hand-coding MSO conditional ghost tables and VML bulletproof CTAs, click-through rates jumped immediately.
+          <strong>Technical Insight:</strong> Over 65% of B2B SaaS buyers open onboarding emails inside corporate Microsoft Outlook on Windows, where standard drag-and-drop emails suffer from broken columns, missing padding, and stripped buttons. By hand-coding MSO conditional ghost tables and VML bulletproof CTAs, click-through rates jumped immediately.
         </div>
       </section>
 
       <section class="article-section">
         <h2 class="section-title">The Problem: Time-Based Drip Emails That Ignored User Behavior</h2>
         <p class="lead-p">
-          When new teams signed up for a 14-day trial of this B2B SaaS platform, they received a rigid time-based drip email every 48 hours—even if they had already completed the exact setup step the email was nagging them about, or worse, if they were stuck on Step 1.
+          When new teams signed up for a 14-day trial of this B2B SaaS platform, they received a rigid time-based drip email every 48 hours, even if they had already completed the exact setup step the email was nagging them about, or worse, if they were stuck on Step 1.
         </p>
         <p>
           Additionally, their visual templates were built in a generic drag-and-drop editor that broke badly inside corporate Outlook desktop clients and dark mode, hurting brand credibility with enterprise buyers.
@@ -125,7 +129,7 @@ const html = String.raw`
             <span class="day-revenue-tag">100% Outlook QA</span>
           </div>
           <h3>Bulletproof Enterprise HTML &amp; Dark-Mode Engineering</h3>
-          <p>Hand-coded 12 responsive HTML templates with MSO conditional statements, VML rounded buttons, live HTML typography, and dark-mode meta schemes—verified across 90+ devices in Litmus.</p>
+          <p>Hand-coded 12 responsive HTML templates with MSO conditional statements, VML rounded buttons, live HTML typography, and dark-mode meta schemes, verified across 90+ devices in Litmus.</p>
         </div>
 
         <div class="day-step-card">

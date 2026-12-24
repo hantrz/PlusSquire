@@ -14,10 +14,7 @@ export default function Hero() {
       <style>{`
         .hero {
           padding-top: 68px;
-          background:
-            radial-gradient(ellipse at 12% 10%, rgba(30, 166, 114, 0.14) 0%, transparent 55%),
-            radial-gradient(ellipse at 88% 85%, rgba(30, 166, 114, 0.14) 0%, transparent 55%),
-            #ffffff;
+          background: var(--tint);
           overflow: hidden;
           position: relative;
           z-index: 1;
@@ -79,15 +76,14 @@ export default function Hero() {
           padding: 12px 18px 12px 12px;
           background: rgba(255, 255, 255, 0.9);
           border: 1px solid var(--border);
-          border-radius: 14px;
-          box-shadow: 0 8px 24px rgba(15, 22, 35, 0.05);
+          border-radius: 10px;
+          box-shadow: none;
           text-decoration: none;
           transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
         }
         .hero-trust-card:hover {
-          transform: translateY(-2px);
           border-color: var(--gm);
-          box-shadow: 0 12px 30px rgba(30, 166, 114, 0.14);
+          box-shadow: none;
         }
         .ht-avatar-wrap {
           position: relative;
@@ -125,7 +121,7 @@ export default function Hero() {
           content: '';
           position: absolute;
           inset: -50px -30px;
-          background: radial-gradient(ellipse at 45% 50%, rgba(30,166,114,0.18) 0%, transparent 65%);
+          background: transparent;
           filter: blur(40px);
           z-index: -1;
           pointer-events: none;
@@ -138,8 +134,8 @@ export default function Hero() {
           position: relative;
           z-index: 1;
           background: #0f1623;
-          border-radius: 20px;
-          box-shadow: 0 28px 72px rgba(15, 22, 35, 0.22), 0 4px 16px rgba(15, 22, 35, 0.08);
+          border-radius: 10px;
+          box-shadow: none;
           border: 1px solid rgba(255, 255, 255, 0.12);
           overflow: hidden;
         }
@@ -203,7 +199,7 @@ export default function Hero() {
           padding: 10px 12px;
         }
         .sk-lbl { font-size: 10.5px; color: rgba(255,255,255,0.5); text-transform: uppercase; letter-spacing: 0.05em; font-weight: 600; }
-        .sk-val { font-family: 'Inter', sans-serif; font-size: 18px; font-weight: 800; color: #fff; margin-top: 2px; display: flex; align-items: center; gap: 6px; }
+        .sk-val { font-family: inherit; font-size: 18px; font-weight: 800; color: #fff; margin-top: 2px; display: flex; align-items: center; gap: 6px; }
         .sk-delta { font-size: 11px; color: #34d399; font-weight: 700; background: rgba(52,211,153,0.14); padding: 1px 6px; border-radius: 4px; }
 
         /* Floating Klaviyo Flow Card */
@@ -214,8 +210,8 @@ export default function Hero() {
           right: -14px;
           bottom: -18px;
           background: #ffffff;
-          border-radius: 16px;
-          box-shadow: 0 24px 54px rgba(15, 22, 35, 0.22);
+          border-radius: 10px;
+          box-shadow: none;
           border: 1px solid var(--border);
           overflow: hidden;
         }
@@ -262,9 +258,9 @@ export default function Hero() {
           background: #fff;
           z-index: 5;
           border: 1px solid var(--border);
-          border-radius: 14px;
+          border-radius: 10px;
           padding: 11px 16px;
-          box-shadow: 0 14px 32px rgba(15, 22, 35, 0.12);
+          box-shadow: none;
           display: flex;
           align-items: center;
           gap: 11px;
@@ -273,7 +269,7 @@ export default function Hero() {
           white-space: nowrap;
         }
         .chip-top { top: -8px; left: -12px; }
-        .chip-val { font-family: 'Inter', sans-serif; font-size: 19px; font-weight: 800; color: var(--g); line-height: 1; }
+        .chip-val { font-family: inherit; font-size: 19px; font-weight: 800; color: var(--g); line-height: 1; }
         .chip-lbl { font-size: 11px; color: var(--ink3); margin-top: 2px; }
         .chip-ico {
           width: 36px; height: 36px; border-radius: 10px;
@@ -294,10 +290,10 @@ export default function Hero() {
           text-align: center;
           background: rgba(255, 255, 255, 0.85);
           border: 1px solid rgba(30, 166, 114, 0.22);
-          box-shadow: 0 6px 20px rgba(15, 22, 35, 0.04);
+          box-shadow: none;
           backdrop-filter: blur(8px);
           -webkit-backdrop-filter: blur(8px);
-          border-radius: 16px;
+          border-radius: 10px;
           position: relative;
           overflow: hidden;
           padding: 24px 20px 22px;
@@ -313,10 +309,9 @@ export default function Hero() {
         }
         .hs-item:hover::before { width: 100%; }
         .hs-item:hover {
-          transform: translateY(-4px);
-          box-shadow: 0 14px 32px rgba(30,166,114,0.14);
+          box-shadow: none;
         }
-        .hs-num { font-family: 'Inter', sans-serif; font-size: 34px; font-weight: 800; line-height: 1.15; color: var(--g); display: block; position: relative; z-index: 1; }
+        .hs-num { font-family: inherit; font-size: 34px; font-weight: 800; line-height: 1.15; color: var(--g); display: block; position: relative; z-index: 1; }
         .hs-lbl { font-size: 13px; font-weight: 600; color: var(--ink2); margin-top: 6px; position: relative; z-index: 1; }
 
         @media(max-width:1100px){
@@ -356,7 +351,7 @@ export default function Hero() {
             </div>
 
             <p className="hero-desc" data-reveal="up" style={{ transitionDelay: '180ms' }}>
-              High-converting Shopify themes, bulletproof HTML email development, and revenue-driving Klaviyo lifecycle flows—built under one roof with 13+ years of proven execution.
+              High-converting Shopify themes, bulletproof HTML email development, and revenue-driving Klaviyo lifecycle flows, built under one roof with 14 years of proven execution.
             </p>
 
             <div className="hero-btns" data-reveal="up" style={{ transitionDelay: '270ms' }}>
@@ -377,8 +372,8 @@ export default function Hero() {
               >
                 <div className="ht-avatar-wrap">
                   <Image
-                    src="/images/zahidul.png"
-                    alt="Zahidul Islam — Founder of PlusSquire"
+                    src="/images/real/zahidul.jpg"
+                    alt="Zahidul Islam, founder of PlusSquire"
                     width={44}
                     height={44}
                     style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center 15%' }}
@@ -426,8 +421,8 @@ export default function Hero() {
                   <div className="store-img-wrap">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
-                      src="/images/services/shopify-theme-development/hero-overview.jpg"
-                      alt="Custom Shopify Theme & Conversion Architecture"
+                      src="/images/real/services/shopify-theme-development/hero-overview.jpg"
+                      alt="Leather goods storefront on a laptop and its product page on a phone"
                     />
                   </div>
 
@@ -456,8 +451,8 @@ export default function Hero() {
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     className="ef-img"
-                    src="/images/services/flow-setup/hero-flows-autopilot.jpg"
-                    alt="Klaviyo Automated Flows Revenue Dashboard"
+                    src="/images/real/services/flow-setup/hero-flows-autopilot.jpg"
+                    alt="Flow list and welcome email for a demo store"
                   />
                   <div className="ef-foot">
                     <div className="ef-foot-stat"><strong>+$84.3K</strong> 7-Day Flow &amp; Campaign Lift</div>
@@ -472,7 +467,7 @@ export default function Hero() {
         <div className="hero-stats-bar">
           <div className="hero-stats-inner">
             {[
-              { num: '13+ Years', lbl: 'Klaviyo, Email & eCommerce Experience' },
+              { num: '14 Years', lbl: 'Klaviyo, Email & eCommerce Experience' },
               { num: '800+',      lbl: 'Shopify & Email Projects Delivered' },
               { num: '7,000+',    lbl: 'Bulletproof HTML Emails Coded' },
               { num: '100% JSS',  lbl: 'Top Rated Plus on Upwork' },

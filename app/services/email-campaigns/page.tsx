@@ -16,7 +16,7 @@ export const metadata: Metadata = serviceMetadata({
   slug: 'email-campaigns',
   title: "Email Campaign Management",
   description: "Email campaigns planned, written, designed, tested and sent for you, with smart segmentation, deliverability protection and reporting on every send.",
-  image: '/images/services/email-campaigns/hero-campaign-results.jpg',
+  image: '/images/real/services/email-campaigns/hero-campaign-results.jpg',
 })
 
 const ecpIncluded = [
@@ -51,10 +51,7 @@ export default function EmailCampaignsPage() {
         <style>{`
           .ecp-hero {
             padding: 64px 0 76px;
-            background:
-              radial-gradient(ellipse at top left, rgba(30, 166, 114, 0.14) 0%, transparent 60%),
-              radial-gradient(ellipse at bottom right, rgba(30, 166, 114, 0.14) 0%, transparent 60%),
-              #ffffff;
+            background: var(--tint);
             overflow: hidden; position: relative;
           }
           .ecp-hero-grid { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 48px; align-items: center; }
@@ -65,8 +62,8 @@ export default function EmailCampaignsPage() {
           .ecp-proof { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--ink3); }
 
           .ecp-hero-visual {
-            position: relative; border-radius: 20px; overflow: hidden;
-            box-shadow: 0 28px 70px rgba(15,22,35,.09);
+            position: relative; border-radius: 10px; overflow: hidden;
+            box-shadow: none;
             max-width: 650px; width: 100%; margin: 0 auto; background: var(--soft);
           }
           .ecp-hero-visual img { width: 100%; height: auto; display: block; }
@@ -82,10 +79,7 @@ export default function EmailCampaignsPage() {
              rules, not stacked inside a container. */
           .ecp-whatget {
             padding: 64px 0 72px; position: relative; overflow: hidden;
-            background:
-              radial-gradient(ellipse at top right, rgba(30,166,114,0.14) 0%, transparent 55%),
-              radial-gradient(ellipse at bottom left, rgba(30,166,114,0.10) 0%, transparent 55%),
-              var(--soft);
+            background: var(--tint);
             border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
           }
           .ecp-whatget-head { text-align: center; max-width: 720px; margin: 0 auto 48px; }
@@ -112,9 +106,9 @@ export default function EmailCampaignsPage() {
           }
           .ecp-whatget-ico {
             width: 54px; height: 54px; border-radius: 50%;
-            background: linear-gradient(135deg, #1ea672, #17845b); color: #fff;
+            background: var(--g); color: #fff;
             display: flex; align-items: center; justify-content: center;
-            box-shadow: 0 10px 24px rgba(30,166,114,.32);
+            box-shadow: none;
           }
           .ecp-whatget-item p { font-size: 14.5px; font-weight: 600; color: var(--ink2); line-height: 1.5; max-width: 200px; }
 
@@ -140,8 +134,8 @@ export default function EmailCampaignsPage() {
           }
 
           .ecp-diagram-img {
-            border-radius: 16px; overflow: hidden; background: var(--soft);
-            box-shadow: 0 20px 50px rgba(15,22,35,.08);
+            border-radius: 10px; overflow: hidden; background: var(--soft);
+            box-shadow: none;
           }
           .ecp-diagram-img img { width: 100%; height: auto; display: block; }
 
@@ -174,24 +168,20 @@ export default function EmailCampaignsPage() {
               <h1 style={{ fontSize: 'clamp(32px,3.8vw,46px)' }}>Campaigns built<br /><em style={{ color: 'var(--g)', fontStyle: 'normal' }}>to drive real revenue.</em></h1>
               <p className="section-sub">Strategy, copy, design and deployment handled end to end, so every campaign is built to earn opens, clicks and sales, not just fill a calendar slot.</p>
               <div className="ecp-btns">
-                <Link href={contactHref('email-campaigns')} className="btn-primary">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
-                    <polygon points="5 3 19 12 5 21 5 3" />
-                  </svg>
-                  Book a Free Call
+                <Link href={contactHref('email-campaigns')} className="btn-primary">Book a Free Call
                 </Link>
                 <Link href="/#cases" className="btn-ghost">See Case Studies →</Link>
               </div>
               <div className="ecp-proof">
-                <span style={{ color: '#f5a623', fontSize: '15px', letterSpacing: '1px' }}>⭐⭐⭐⭐⭐</span>
+                <span style={{ color: '#f5a623', fontSize: '15px', letterSpacing: '1px' }}>★★★★★</span>
                 <span>5.0 · 752 reviews on Upwork</span>
               </div>
             </div>
 
             <div className="ecp-hero-visual" data-reveal="right" style={{ transitionDelay: '150ms' }}>
               <Image
-                src="/images/services/email-campaigns/hero-campaign-results.jpg"
-                alt="VIP Black Friday email campaign dashboard showing a 51.2% unique open rate, $34,890 in placed orders and 42% attributed store revenue"
+                src="/images/real/services/email-campaigns/hero-campaign-results.jpg"
+                alt="Campaign report for a demo store next to the email that was sent"
                 width={1400}
                 height={764}
               />
@@ -201,10 +191,6 @@ export default function EmailCampaignsPage() {
 
         <section className="ecp-whatget">
           <div className="wrap">
-            <div className="ecp-whatget-head" data-reveal="up">
-              <div className="ecp-whatget-tag">What You Get</div>
-              <h2>Everything included, <em style={{ color: 'var(--g)', fontStyle: 'normal' }}>nothing left to guess.</em></h2>
-            </div>
             <div className="ecp-whatget-row">
               {whatYouGet.map((item, i) => (
                 <div key={item.label} className="ecp-whatget-item" data-reveal="up" style={{ transitionDelay: `${i * 90}ms` }}>
@@ -232,8 +218,8 @@ export default function EmailCampaignsPage() {
             </div>
             <div className="ecp-diagram-img" data-reveal="zoom" style={{ transitionDelay: '120ms' }}>
               <Image
-                src="/images/services/email-campaigns/strategy-planning.jpg"
-                alt="Marketing calendar with VIP early access drops, product launches, flash weekend sales and audience-specific sends scheduled at optimal send times"
+                src="/images/real/services/email-campaigns/strategy-planning.jpg"
+                alt="Monthly campaign calendar with sends planned by theme and audience"
                 width={1400}
                 height={781}
               />
@@ -245,8 +231,8 @@ export default function EmailCampaignsPage() {
           <div className="wrap ecp-feature-grid">
             <div className="ecp-diagram-img" data-reveal="zoom">
               <Image
-                src="/images/services/email-campaigns/copy-testing.jpg"
-                alt="Generic newsletter subject line at a 14.2% open rate compared with an A/B-tested optimized subject line at 54.8%, a 40.6% lift"
+                src="/images/real/services/email-campaigns/copy-testing.jpg"
+                alt="Two subject lines and layouts being tested against each other"
                 width={1400}
                 height={781}
               />
@@ -279,8 +265,8 @@ export default function EmailCampaignsPage() {
             </div>
             <div className="ecp-diagram-img" data-reveal="zoom" style={{ transitionDelay: '120ms' }}>
               <Image
-                src="/images/services/email-campaigns/segmentation.jpg"
-                alt="Audience segments for VIP customers, first-time buyers, engaged 30-day clickers and lapsed win-back subscribers feeding a central campaign engine"
+                src="/images/real/services/email-campaigns/segmentation.jpg"
+                alt="Segment builder with rules for recent buyers in a demo account"
                 width={1400}
                 height={764}
               />
@@ -292,8 +278,8 @@ export default function EmailCampaignsPage() {
           <div className="wrap ecp-feature-grid">
             <div className="ecp-diagram-img" data-reveal="zoom">
               <Image
-                src="/images/services/email-campaigns/send-time-deliverability.jpg"
-                alt="Campaign growth over eight weeks with a 48.6% open rate, 6.2% click-through rate, $1.84 revenue per recipient and 0.01% unsubscribe rate"
+                src="/images/real/services/email-campaigns/send-time-deliverability.jpg"
+                alt="Send time report and spam checks for a demo campaign"
                 width={1400}
                 height={781}
               />

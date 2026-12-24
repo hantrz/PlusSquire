@@ -22,7 +22,7 @@ export function ImageSlot({
     return (
       <div className="svb-img">
         <Image src={src} alt={alt} width={width} height={height} />
-        <style>{`.svb-img{border-radius:16px;overflow:hidden;background:var(--soft);box-shadow:0 20px 50px rgba(15,22,35,.08)}.svb-img img{width:100%;height:auto;display:block}`}</style>
+        <style>{`.svb-img{border-radius: 10px;overflow:hidden;background:var(--soft);box-shadow:0 20px 50px rgba(15,22,35,.08)}.svb-img img{width:100%;height:auto;display:block}`}</style>
       </div>
     )
   }
@@ -30,7 +30,7 @@ export function ImageSlot({
   return (
     <div className="svb-slot" style={{ aspectRatio: `${width} / ${height}` }}>
       <span>Image needed: {label}</span>
-      <style>{`.svb-slot{border:2px dashed var(--gm);border-radius:16px;background:var(--gl);display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;color:var(--gd);font-size:13px;font-weight:700}`}</style>
+      <style>{`.svb-slot{border:2px dashed var(--gm);border-radius: 10px;background:var(--gl);display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;color:var(--gd);font-size:13px;font-weight:700}`}</style>
     </div>
   )
 }
@@ -113,7 +113,7 @@ export function ServicePromise({
         .svb-promise-head h2 { font-size: clamp(24px, 2.4vw, 30px); color: var(--ink); margin-bottom: 10px; }
         .svb-promise-head p { color: var(--ink3); font-size: 15.5px; line-height: 1.7; }
         .svb-promise-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; max-width: 1040px; margin: 0 auto; }
-        .svb-promise-card { background: #fff; border: 1px solid var(--border); border-radius: 16px; padding: 26px 22px; }
+        .svb-promise-card { background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 26px 22px; }
         .svb-promise-tint .svb-promise-card { background: #fff; }
         .svb-promise-ico { width: 40px; height: 40px; border-radius: 10px; background: var(--gl); color: var(--g); display: flex; align-items: center; justify-content: center; margin-bottom: 14px; }
         .svb-promise-card h3 { font-size: 16px; color: var(--ink); margin-bottom: 8px; }
@@ -151,7 +151,7 @@ export function ServiceUseCases({
         .svb-uc-head h2 { font-size: clamp(24px, 2.4vw, 30px); color: var(--ink); margin-bottom: 10px; }
         .svb-uc-head p { color: var(--ink3); font-size: 15.5px; line-height: 1.7; }
         .svb-uc-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 18px; max-width: 960px; margin: 0 auto; }
-        .svb-uc-card { border: 1px solid var(--border); border-left: 3px solid var(--g); border-radius: 14px; padding: 24px 22px; background: #fff; }
+        .svb-uc-card { border: 1px solid var(--border); border-left: 3px solid var(--g); border-radius: 10px; padding: 24px 22px; background: #fff; }
         .svb-uc-card h3 { font-size: 16.5px; color: var(--ink); margin-bottom: 8px; }
         .svb-uc-card p { font-size: 14px; color: var(--ink3); line-height: 1.65; }
         @media(max-width:700px){ .svb-uc-grid { grid-template-columns: 1fr; } }
@@ -190,12 +190,12 @@ export function ServiceProof({
       <style>{`
         .svb-proof { padding: 72px 0; }
         .svb-proof-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; max-width: 1040px; margin: 0 auto; }
-        .svb-quote { background: var(--soft); border-radius: 18px; padding: 34px 32px; display: flex; flex-direction: column; justify-content: space-between; }
+        .svb-quote { background: var(--soft); border-radius: 10px; padding: 34px 32px; display: flex; flex-direction: column; justify-content: space-between; }
         .svb-stars { color: #f5a623; font-size: 15px; letter-spacing: 1px; margin-bottom: 14px; }
         .svb-quote blockquote { font-size: 16px; color: var(--ink2); line-height: 1.75; font-style: italic; margin: 0 0 20px; }
         .svb-quote-name { font-size: 14px; font-weight: 700; color: var(--ink); }
         .svb-quote-role { font-size: 12.5px; color: var(--ink4); margin-top: 2px; }
-        .svb-case { border: 1px solid var(--border); border-radius: 18px; padding: 32px; background: #fff; }
+        .svb-case { border: 1px solid var(--border); border-radius: 10px; padding: 32px; background: #fff; }
         .svb-case-tag { display: inline-block; background: var(--gl); color: var(--gd); font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 4px 11px; border-radius: 4px; margin-bottom: 14px; }
         .svb-case h3 { font-size: 18px; color: var(--ink); margin-bottom: 10px; line-height: 1.35; }
         .svb-case p { font-size: 14px; color: var(--ink3); line-height: 1.7; margin-bottom: 20px; }
@@ -256,8 +256,8 @@ export function ServiceOffer({
       <style>{`
         .svb-offer { padding: 24px 0 72px; }
         .svb-offer-box {
-          max-width: 1000px; margin: 0 auto; border-radius: 22px; padding: 44px 40px;
-          background: radial-gradient(ellipse at top right, rgba(30,166,114,0.18) 0%, transparent 60%), linear-gradient(135deg, #0f1f18, #133326);
+          max-width: 1000px; margin: 0 auto; border-radius: 10px; padding: 44px 40px;
+          background: var(--dark);
           color: #fff; display: grid; grid-template-columns: minmax(0,1.3fr) minmax(0,1fr); gap: 32px; align-items: center;
         }
         .svb-offer-tag { display: inline-block; background: rgba(30,166,114,.2); color: #7fe0b5; font-size: 11.5px; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; padding: 5px 12px; border-radius: 100px; margin-bottom: 14px; }
@@ -313,7 +313,7 @@ export function ServiceFAQ({ items }: { items: { q: string; a: string }[] }) {
         .svb-faq { padding: 72px 0; background: var(--soft); }
         .svb-faq-head { text-align: center; margin-bottom: 36px; }
         .svb-faq-list { max-width: 820px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
-        .svb-faq-item { background: #fff; border: 1px solid var(--border); border-radius: 14px; }
+        .svb-faq-item { background: #fff; border: 1px solid var(--border); border-radius: 10px; }
         .svb-faq-item summary { list-style: none; cursor: pointer; padding: 20px 56px 20px 22px; font-size: 15.5px; font-weight: 700; color: var(--ink); position: relative; line-height: 1.45; }
         .svb-faq-item summary::-webkit-details-marker { display: none; }
         .svb-faq-item summary::after { content: '+'; position: absolute; right: 22px; top: 50%; transform: translateY(-50%); width: 26px; height: 26px; border-radius: 50%; background: var(--gl); color: var(--gd); font-size: 18px; font-weight: 700; display: flex; align-items: center; justify-content: center; transition: transform .2s; }
@@ -347,8 +347,8 @@ export function RelatedServices({ slugs, title = 'Often paired with' }: { slugs:
         .svb-related { padding: 72px 0 16px; }
         .svb-related h2 { text-align: center; font-size: clamp(22px, 2.2vw, 28px); margin-bottom: 32px; }
         .svb-related-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; max-width: 1000px; margin: 0 auto; }
-        .svb-related-card { display: block; border: 1px solid var(--border); border-radius: 14px; padding: 22px; text-decoration: none; transition: border-color .2s, box-shadow .2s, transform .2s; background: #fff; }
-        .svb-related-card:hover { border-color: var(--gm); box-shadow: 0 12px 30px rgba(15,22,35,.07); transform: translateY(-2px); }
+        .svb-related-card { display: block; border: 1px solid var(--border); border-radius: 10px; padding: 22px; text-decoration: none; transition: border-color .2s, box-shadow .2s, transform .2s; background: #fff; }
+        .svb-related-card:hover { border-color: var(--gm); box-shadow: none; }
         .svb-related-card strong { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 15.5px; color: var(--ink); margin-bottom: 6px; }
         .svb-related-card strong svg { color: var(--g); flex-shrink: 0; }
         .svb-related-card span { font-size: 13.5px; color: var(--ink3); line-height: 1.6; }

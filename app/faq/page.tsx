@@ -36,12 +36,12 @@ const categories: FAQCategory[] = [
       {
         id: 'gs-1',
         q: 'How do we get started with PlusSquire?',
-        a: 'Getting started takes four straightforward steps: first, book a free discovery call or request a free audit through our website. Second, we review your Shopify store or Klaviyo account and send a clear proposal with scope, timeline, and fixed pricing. Third, once approved, we send collaborator/partner access requests and hold a kickoff call. Fourth, we begin execution with weekly milestone updates.',
+        a: 'Getting started takes four straightforward steps: first, book a free discovery call or request a free audit through our website. Second, we review your Klaviyo account or Shopify store and send a clear proposal with scope, timeline, and fixed pricing. Third, once approved, we send collaborator/partner access requests and hold a kickoff call. Fourth, we begin execution with weekly milestone updates.',
       },
       {
         id: 'gs-2',
         q: 'What happens right after we sign off on a project?',
-        a: 'Within 24 hours of agreement, we set up your dedicated project workspace (Slack, WhatsApp, or email—whichever your team prefers), request Shopify Collaborator or Klaviyo Partner access, collect your brand assets (logos, fonts, Figma files), and confirm your kickoff roadmap so production begins immediately without administrative lag.',
+        a: 'Within 24 hours of agreement, we set up your dedicated project workspace (Slack, WhatsApp, or email, whichever your team prefers), request Klaviyo Partner or Shopify Collaborator access, collect your brand assets (logos, fonts, Figma files), and confirm your kickoff roadmap so production begins immediately without administrative lag.',
       },
       {
         id: 'gs-3',
@@ -68,7 +68,7 @@ const categories: FAQCategory[] = [
       {
         id: 'gs-6',
         q: 'Do you offer one-time projects or ongoing monthly retainers?',
-        a: 'We offer both. You can hire us for a single defined project—such as a Klaviyo setup, deliverability repair, custom HTML email pack, or Shopify theme build—or partner with us on a monthly retainer for ongoing campaign management, continuous A/B testing, and store development.',
+        a: 'We offer both. You can hire us for a single defined project, such as a Klaviyo setup, deliverability repair, custom HTML email pack, or Shopify theme build, or partner with us on a monthly retainer for ongoing campaign management, continuous A/B testing, and store development.',
       },
     ],
   },
@@ -82,6 +82,16 @@ const categories: FAQCategory[] = [
         a: 'We keep pricing transparent and predictable. Standard packages and starting rates are published directly on our Pricing page. After a quick review of your store or email program, we give you a fixed project quote or flat monthly retainer fee so you always know the exact investment before work starts.',
       },
       {
+        id: 'pc-8',
+        q: 'Do I pay upfront, or can I pay on commission?',
+        a: 'There are two ways to pay for full Klaviyo management. On the monthly plan you pay at the start of each month. On commission you pay nothing upfront. At the end of each month we take 10 to 15% of the sales your emails brought in. We look at your account first, and we agree the exact rate in writing before any work starts.',
+      },
+      {
+        id: 'pc-9',
+        q: 'What is the 90 day guarantee?',
+        a: 'On the monthly Klaviyo plan, we commit to over 25% of your total store revenue coming from Klaviyo within 90 days, measured over the last 30 of those days in your own Klaviyo account. If we have not passed 25% by day 90, your monthly fee stops, and from month 4 we work free until we do. It covers stores that already sell at least $30,000 a month and have 5,000 or more email subscribers when we start, and the 90 days begin on the day we have full access.',
+      },
+      {
         id: 'pc-2',
         q: 'Are there any hidden fees or surprise add-ons?',
         a: 'Never. Every deliverable, revision round, and technical check included in your project is itemized in writing before we begin. If you ever request additional features outside the original scope, we quote and confirm them with you first.',
@@ -89,7 +99,7 @@ const categories: FAQCategory[] = [
       {
         id: 'pc-3',
         q: 'Do you require long-term contracts for monthly retainers?',
-        a: 'No. We do not lock clients into rigid 6- or 12-month contracts. Our ongoing retainers run month-to-month because we believe our revenue results and execution speed should be the reason you stay—not a legal lock-in.',
+        a: 'No. We do not lock clients into rigid 6- or 12-month contracts. Our ongoing retainers run month-to-month because we believe our revenue results and execution speed should be the reason you stay, not a legal lock-in.',
       },
       {
         id: 'pc-4',
@@ -103,151 +113,13 @@ const categories: FAQCategory[] = [
       },
       {
         id: 'pc-6',
-        q: 'Who owns the Shopify code, Klaviyo flows, and email templates after delivery?',
+        q: 'Who owns the Klaviyo flows, email templates, and Shopify code after delivery?',
         a: 'You own 100% of everything we build. All Klaviyo flows, segments, and templates are built directly inside your own account, and all custom Shopify Liquid themes and code belong entirely to your brand with zero licensing fees.',
       },
       {
         id: 'pc-7',
         q: 'Do you sign NDAs for brands and agency partners?',
         a: 'Yes. We routinely sign mutual Non-Disclosure Agreements (NDAs) for both direct DTC brands and white-label agency partners. Your store metrics, customer lists, and unreleased product launches remain strictly confidential.',
-      },
-    ],
-  },
-  {
-    key: 'shopify-theme-development',
-    label: 'Shopify Theme Development',
-    serviceHref: '/services/shopify-theme-development',
-    serviceName: 'Shopify Theme Development',
-    questions: [
-      {
-        id: 'std-1',
-        q: 'Can you build a 100% custom Shopify theme from our Figma design?',
-        a: 'Yes. Translating Figma, Adobe XD, or Sketch designs into pixel-perfect, high-speed Shopify Online Store 2.0 themes is one of our core specialties. Every section is built with modular JSON schemas so your team can edit text, images, and layouts directly inside the Shopify Theme Editor without touching code.',
-      },
-      {
-        id: 'std-2',
-        q: 'Should we build a custom theme from scratch or customize a premium OS 2.0 theme?',
-        a: 'It depends on your stage and budget. If you have a bespoke brand identity and custom UX requirements, a custom build gives you total design freedom and lean code. If you want to launch faster on a leaner budget, we can heavily customize a top-tier OS 2.0 foundation (like Dawn, Prestige, or Impulse) to look and feel completely unique to your brand.',
-      },
-      {
-        id: 'std-3',
-        q: 'How do you make sure a new Shopify theme actually converts visitors into buyers?',
-        a: 'We build every storefront around eCommerce CRO fundamentals: mobile-first thumb-zone navigation, sticky add-to-cart bars, fast-loading product galleries, clear trust signals above the fold, slide-out cart drawers with free-shipping progress bars, and zero layout shifts during checkout.',
-      },
-      {
-        id: 'std-4',
-        q: 'Do you work with both standard Shopify plans and Shopify Plus?',
-        a: 'Yes. We build and optimize stores across all Shopify tiers, including Shopify Plus stores requiring Checkout Extensibility customizations, B2B wholesale portals, multi-currency/multi-language markets, and custom discount logic.',
-      },
-      {
-        id: 'std-5',
-        q: 'Will our custom theme break when Shopify releases platform updates?',
-        a: 'No. Because we strictly follow Shopify’s native Online Store 2.0 architecture, clean Liquid standards, and native section APIs rather than brittle third-party hacks, your theme remains stable and compatible with future Shopify releases.',
-      },
-    ],
-  },
-  {
-    key: 'shopify-migration',
-    label: 'Shopify Migration',
-    serviceHref: '/services/shopify-migration',
-    serviceName: 'Shopify Migration',
-    questions: [
-      {
-        id: 'smg-1',
-        q: 'Which platforms can you migrate onto Shopify?',
-        a: 'We migrate stores to Shopify and Shopify Plus from WooCommerce, Magento (Adobe Commerce), BigCommerce, Wix, Squarespace, PrestaShop, Salesforce Commerce Cloud, and custom-coded databases.',
-      },
-      {
-        id: 'smg-2',
-        q: 'Will we lose our Google SEO rankings and organic traffic when migrating to Shopify?',
-        a: 'No—protecting your organic search equity is a primary pillar of our migration process. We crawl every legacy URL, map 1-to-1 301 redirects to Shopify’s URL structure, preserve meta titles, descriptions, alt tags, canonical tags, and structured schema markup, and verify everything in Google Search Console at launch.',
-      },
-      {
-        id: 'smg-3',
-        q: 'What historical store data can be migrated to Shopify?',
-        a: 'We migrate your complete catalog and store history cleanly so your operations continue without gaps:',
-        bullets: [
-          'Products, variants, SKUs, pricing, inventory levels, and collections',
-          'Customer profiles, shipping/billing addresses, and lifetime spend tags',
-          'Historical orders linked directly to customer accounts',
-          'Blog posts, static pages, product reviews, and gift card/loyalty balances',
-        ],
-      },
-      {
-        id: 'smg-4',
-        q: 'Will our live store experience downtime during the migration?',
-        a: 'Zero downtime. Your current store stays live and continues taking orders while we build, migrate, and test your new Shopify store in a private staging environment. On launch day, we run a final delta sync of recent orders/customers and switch DNS records seamlessly.',
-      },
-      {
-        id: 'smg-5',
-        q: 'How do you handle our existing plugins and integrations when moving to Shopify?',
-        a: 'Before we start, we audit every plugin on your legacy site and either replace it with native Shopify OS 2.0 features, connect the best-in-class Shopify app equivalent (including Klaviyo, review apps, subscriptions, and 3PLs), or code the functionality directly into your theme.',
-      },
-    ],
-  },
-  {
-    key: 'shopify-speed-optimization',
-    label: 'Shopify Speed Optimization',
-    serviceHref: '/services/shopify-speed-optimization',
-    serviceName: 'Shopify Speed Optimization',
-    questions: [
-      {
-        id: 'sso-1',
-        q: 'Why is my Shopify store loading slowly even on a modern theme?',
-        a: 'Most Shopify slowdowns come from four culprits: leftover JavaScript injected by uninstalled or bloated third-party apps, render-blocking CSS/JS in the theme header, unoptimized hero images and video assets, and inefficient Liquid loops running on collection and product pages.',
-      },
-      {
-        id: 'sso-2',
-        q: 'How do you improve Core Web Vitals (LCP, INP, and CLS) on Shopify?',
-        a: 'We optimize the real technical bottlenecks rather than using fake "speed booster" scripts: we preload critical hero assets for faster Largest Contentful Paint (LCP), defer non-essential third-party scripts to improve Interaction to Next Paint (INP), lock aspect ratios on dynamic elements to eliminate Cumulative Layout Shift (CLS), and refactor heavy Liquid templates.',
-      },
-      {
-        id: 'sso-3',
-        q: 'Will speed optimization change the look of our store or break our active apps?',
-        a: 'No. All optimizations are first implemented and tested on a duplicate backup theme. Your visual design, tracking pixels (Meta, GA4, TikTok, Klaviyo), and essential store functionality remain 100% intact—just significantly faster.',
-      },
-      {
-        id: 'sso-4',
-        q: 'Can you remove leftover code from apps we already uninstalled?',
-        a: 'Yes. Many Shopify apps inject script tags and snippets into `theme.liquid` that remain behind even after you delete the app. We audit your entire theme codebase, strip out orphaned app scripts, and replace simple app widgets with lightweight native code.',
-      },
-      {
-        id: 'sso-5',
-        q: 'How do you measure and prove the speed improvement?',
-        a: 'Before touching a line of code, we record baseline benchmarks across Google PageSpeed Insights, Lighthouse, and GTmetrix on your homepage, collection page, and product page. After optimization, we deliver a before-and-after performance report showing exact load-time and Core Web Vitals gains.',
-      },
-    ],
-  },
-  {
-    key: 'shopify-custom-features',
-    label: 'Shopify App & Custom Features',
-    serviceHref: '/services/shopify-custom-features',
-    serviceName: 'Shopify App & Custom Features',
-    questions: [
-      {
-        id: 'scf-1',
-        q: 'What types of custom Shopify features can you build?',
-        a: 'Everything from interactive bundle builders, build-your-own-box configurators, custom size calculators, tiered cart-drawer upsells, and dynamic free-gift logic to custom metaobject templates, wholesale pricing rules, and subscription portals.',
-      },
-      {
-        id: 'scf-2',
-        q: 'Can you build features natively into our theme so we can cancel expensive monthly apps?',
-        a: 'Yes—this is one of the highest-ROI projects we run for Shopify brands. Many features that apps charge $30–$150/month for (announcement bars, sticky carts, tabs, bundle upsells, size guides, custom badges, free shipping meters) can be coded natively into your theme once, saving you thousands per year and improving site speed.',
-      },
-      {
-        id: 'scf-3',
-        q: 'Will our team be able to edit custom features from the Shopify Admin?',
-        a: 'Always. Whenever we build a custom section or feature, we expose clean settings via Shopify Theme Settings, Section Schemas, or Product/Collection Metafields so your non-technical team can update copy, products, thresholds, and visuals effortlessly.',
-      },
-      {
-        id: 'scf-4',
-        q: 'Can you integrate Shopify with external APIs, ERPs, or 3PL fulfillment systems?',
-        a: 'Yes. Beyond storefront Liquid and JavaScript, we build custom Shopify middleware, webhook listeners, and Admin/Storefront API integrations to sync inventory, custom order attributes, and customer data with your external tools.',
-      },
-      {
-        id: 'scf-5',
-        q: 'How do you test custom features before pushing them to our live store?',
-        a: 'Every custom feature is developed in an isolated staging theme and tested across iOS Safari, Android Chrome, desktop browsers, and edge-case cart scenarios before you review and approve it for live publication.',
       },
     ],
   },
@@ -282,7 +154,7 @@ const categories: FAQCategory[] = [
       {
         id: 'kas-4',
         q: 'Why is Klaviyo our top recommendation for Shopify brands?',
-        a: 'Klaviyo’s native Shopify integration syncs real-time product catalog data, historical order behaviour, viewed products, checkout events, and predictive CLV metrics deeper than general email tools—allowing far more accurate segmentation and higher revenue per recipient.',
+        a: 'Klaviyo’s native Shopify integration syncs real-time product catalog data, historical order behaviour, viewed products, checkout events, and predictive CLV metrics deeper than general email tools, allowing far more accurate segmentation and higher revenue per recipient.',
       },
       {
         id: 'kas-5',
@@ -314,7 +186,7 @@ const categories: FAQCategory[] = [
       {
         id: 'fls-2',
         q: 'What is the difference between an Abandoned Cart flow and an Abandoned Checkout flow?',
-        a: 'An Abandoned Checkout flow triggers only after a shopper enters their email on the checkout page. An Added-to-Cart flow triggers earlier—as soon as an identified subscriber clicks "Add to Cart" on a product page, even if they never start checkout. Running both (with smart exclusion filters so they never overlap) recovers significantly more revenue.',
+        a: 'An Abandoned Checkout flow triggers only after a shopper enters their email on the checkout page. An Added-to-Cart flow triggers earlier, as soon as an identified subscriber clicks "Add to Cart" on a product page, even if they never start checkout. Running both (with smart exclusion filters so they never overlap) recovers significantly more revenue.',
       },
       {
         id: 'fls-3',
@@ -324,11 +196,11 @@ const categories: FAQCategory[] = [
       {
         id: 'fls-4',
         q: 'Do you use discounts in every flow, or can you build flows that protect profit margins?',
-        a: 'We protect your margins first. We never train customers to abandon carts just to farm coupons. We use conditional splits based on cart value, first-time vs repeat buyer status, and product margins—relying on social proof, guarantees, and educational copy first, and reserving incentives only where they make financial sense.',
+        a: 'We protect your margins first. We never train customers to abandon carts just to farm coupons. We use conditional splits based on cart value, first-time vs repeat buyer status, and product margins, relying on social proof, guarantees, and educational copy first, and reserving incentives only where they make financial sense.',
       },
       {
         id: 'fls-5',
-        q: 'Do you handle everything for the flows—strategy, copywriting, design, and Klaviyo logic?',
+        q: 'Do you handle everything for the flows, including strategy, copywriting, design, and Klaviyo logic?',
         a: 'Yes, end to end. We map the flow triggers, time delays, conditional splits, and smart-sending filters, write conversion-focused copy in your brand voice, design and code the responsive emails, and test every dynamic product block inside Klaviyo.',
       },
       {
@@ -400,7 +272,7 @@ const categories: FAQCategory[] = [
       {
         id: 'edl-5',
         q: 'Will suppressing unengaged subscribers reduce our email revenue?',
-        a: 'Quite the opposite—it protects and increases your revenue. Subscribers who haven’t opened an email in 180+ days rarely buy, but continuing to email them drags down your sender score and causes Gmail to route emails meant for your paying VIP customers into spam.',
+        a: 'Quite the opposite. It protects and increases your revenue. Subscribers who haven’t opened an email in 180+ days rarely buy, but continuing to email them drags down your sender score and causes Gmail to route emails meant for your paying VIP customers into spam.',
       },
       {
         id: 'edl-6',
@@ -466,7 +338,7 @@ const categories: FAQCategory[] = [
       {
         id: 'sms-4',
         q: 'When should we send standard SMS text messages vs MMS (with images/GIFs)?',
-        a: 'Standard 160-character SMS messages cost fewer credits and often feel more personal for quick cart reminders and text-only VIP codes. MMS (with product imagery) works best for new collection launches or visual hero products—and we A/B test both to maximize ROI per credit spent.',
+        a: 'Standard 160-character SMS messages cost fewer credits and often feel more personal for quick cart reminders and text-only VIP codes. MMS (with product imagery) works best for new collection launches or visual hero products, and we A/B test both to maximize ROI per credit spent.',
       },
       {
         id: 'sms-5',
@@ -494,7 +366,7 @@ const categories: FAQCategory[] = [
       {
         id: 'edd-3',
         q: 'How do you make sure emails look great in Dark Mode and Microsoft Outlook?',
-        a: 'With 13+ years of specialist HTML email coding experience, we write custom media queries, MSO conditional code for desktop Outlook, dark-mode meta tags, transparent PNG assets with subtle stroke outlines, and contrast-safe colour palettes tested across 90+ email clients via Litmus / Email on Acid.',
+        a: 'With 14 years of specialist HTML email coding experience, we write custom media queries, MSO conditional code for desktop Outlook, dark-mode meta tags, transparent PNG assets with subtle stroke outlines, and contrast-safe colour palettes tested across 90+ email clients via Litmus / Email on Acid.',
       },
       {
         id: 'edd-4',
@@ -527,7 +399,7 @@ const categories: FAQCategory[] = [
       {
         id: 'eca-2',
         q: 'How many email campaigns should an eCommerce brand send per week?',
-        a: 'Most growing DTC brands hit their sweet spot sending 2 to 4 segmented campaigns per week—blending educational/storytelling content, social proof, product spotlights, and strategic promotions so your list stays engaged without burning out.',
+        a: 'Most growing DTC brands hit their sweet spot sending 2 to 4 segmented campaigns per week, blending educational/storytelling content, social proof, product spotlights, and strategic promotions so your list stays engaged without burning out.',
       },
       {
         id: 'eca-3',
@@ -547,6 +419,144 @@ const categories: FAQCategory[] = [
     ],
   },
   {
+    key: 'shopify-theme-development',
+    label: 'Shopify Theme Development',
+    serviceHref: '/services/shopify-theme-development',
+    serviceName: 'Shopify Theme Development',
+    questions: [
+      {
+        id: 'std-1',
+        q: 'Can you build a 100% custom Shopify theme from our Figma design?',
+        a: 'Yes. Translating Figma, Adobe XD, or Sketch designs into pixel-perfect, high-speed Shopify Online Store 2.0 themes is one of our core specialties. Every section is built with modular JSON schemas so your team can edit text, images, and layouts directly inside the Shopify Theme Editor without touching code.',
+      },
+      {
+        id: 'std-2',
+        q: 'Should we build a custom theme from scratch or customize a premium OS 2.0 theme?',
+        a: 'It depends on your stage and budget. If you have a bespoke brand identity and custom UX requirements, a custom build gives you total design freedom and lean code. If you want to launch faster on a leaner budget, we can heavily customize a top-tier OS 2.0 foundation (like Dawn, Prestige, or Impulse) to look and feel completely unique to your brand.',
+      },
+      {
+        id: 'std-3',
+        q: 'How do you make sure a new Shopify theme actually converts visitors into buyers?',
+        a: 'We build every storefront around eCommerce CRO fundamentals: mobile-first thumb-zone navigation, sticky add-to-cart bars, fast-loading product galleries, clear trust signals above the fold, slide-out cart drawers with free-shipping progress bars, and zero layout shifts during checkout.',
+      },
+      {
+        id: 'std-4',
+        q: 'Do you work with both standard Shopify plans and Shopify Plus?',
+        a: 'Yes. We build and optimize stores across all Shopify tiers, including Shopify Plus stores requiring Checkout Extensibility customizations, B2B wholesale portals, multi-currency/multi-language markets, and custom discount logic.',
+      },
+      {
+        id: 'std-5',
+        q: 'Will our custom theme break when Shopify releases platform updates?',
+        a: 'No. Because we strictly follow Shopify’s native Online Store 2.0 architecture, clean Liquid standards, and native section APIs rather than brittle third-party hacks, your theme remains stable and compatible with future Shopify releases.',
+      },
+    ],
+  },
+  {
+    key: 'shopify-migration',
+    label: 'Shopify Migration',
+    serviceHref: '/services/shopify-migration',
+    serviceName: 'Shopify Migration',
+    questions: [
+      {
+        id: 'smg-1',
+        q: 'Which platforms can you migrate onto Shopify?',
+        a: 'We migrate stores to Shopify and Shopify Plus from WooCommerce, Magento (Adobe Commerce), BigCommerce, Wix, Squarespace, PrestaShop, Salesforce Commerce Cloud, and custom-coded databases.',
+      },
+      {
+        id: 'smg-2',
+        q: 'Will we lose our Google SEO rankings and organic traffic when migrating to Shopify?',
+        a: 'No, protecting your organic search equity is a primary pillar of our migration process. We crawl every legacy URL, map 1-to-1 301 redirects to Shopify’s URL structure, preserve meta titles, descriptions, alt tags, canonical tags, and structured schema markup, and verify everything in Google Search Console at launch.',
+      },
+      {
+        id: 'smg-3',
+        q: 'What historical store data can be migrated to Shopify?',
+        a: 'We migrate your complete catalog and store history cleanly so your operations continue without gaps:',
+        bullets: [
+          'Products, variants, SKUs, pricing, inventory levels, and collections',
+          'Customer profiles, shipping/billing addresses, and lifetime spend tags',
+          'Historical orders linked directly to customer accounts',
+          'Blog posts, static pages, product reviews, and gift card/loyalty balances',
+        ],
+      },
+      {
+        id: 'smg-4',
+        q: 'Will our live store experience downtime during the migration?',
+        a: 'Zero downtime. Your current store stays live and continues taking orders while we build, migrate, and test your new Shopify store in a private staging environment. On launch day, we run a final delta sync of recent orders/customers and switch DNS records seamlessly.',
+      },
+      {
+        id: 'smg-5',
+        q: 'How do you handle our existing plugins and integrations when moving to Shopify?',
+        a: 'Before we start, we audit every plugin on your legacy site and either replace it with native Shopify OS 2.0 features, connect the best-in-class Shopify app equivalent (including Klaviyo, review apps, subscriptions, and 3PLs), or code the functionality directly into your theme.',
+      },
+    ],
+  },
+  {
+    key: 'shopify-speed-optimization',
+    label: 'Shopify Speed Optimization',
+    serviceHref: '/services/shopify-speed-optimization',
+    serviceName: 'Shopify Speed Optimization',
+    questions: [
+      {
+        id: 'sso-1',
+        q: 'Why is my Shopify store loading slowly even on a modern theme?',
+        a: 'Most Shopify slowdowns come from four culprits: leftover JavaScript injected by uninstalled or bloated third-party apps, render-blocking CSS/JS in the theme header, unoptimized hero images and video assets, and inefficient Liquid loops running on collection and product pages.',
+      },
+      {
+        id: 'sso-2',
+        q: 'How do you improve Core Web Vitals (LCP, INP, and CLS) on Shopify?',
+        a: 'We optimize the real technical bottlenecks rather than using fake "speed booster" scripts: we preload critical hero assets for faster Largest Contentful Paint (LCP), defer non-essential third-party scripts to improve Interaction to Next Paint (INP), lock aspect ratios on dynamic elements to eliminate Cumulative Layout Shift (CLS), and refactor heavy Liquid templates.',
+      },
+      {
+        id: 'sso-3',
+        q: 'Will speed optimization change the look of our store or break our active apps?',
+        a: 'No. All optimizations are first implemented and tested on a duplicate backup theme. Your visual design, tracking pixels (Meta, GA4, TikTok, Klaviyo), and essential store functionality remain 100% intact, just significantly faster.',
+      },
+      {
+        id: 'sso-4',
+        q: 'Can you remove leftover code from apps we already uninstalled?',
+        a: 'Yes. Many Shopify apps inject script tags and snippets into `theme.liquid` that remain behind even after you delete the app. We audit your entire theme codebase, strip out orphaned app scripts, and replace simple app widgets with lightweight native code.',
+      },
+      {
+        id: 'sso-5',
+        q: 'How do you measure and prove the speed improvement?',
+        a: 'Before touching a line of code, we record baseline benchmarks across Google PageSpeed Insights, Lighthouse, and GTmetrix on your homepage, collection page, and product page. After optimization, we deliver a before-and-after performance report showing exact load-time and Core Web Vitals gains.',
+      },
+    ],
+  },
+  {
+    key: 'shopify-custom-features',
+    label: 'Shopify App & Custom Features',
+    serviceHref: '/services/shopify-custom-features',
+    serviceName: 'Shopify App & Custom Features',
+    questions: [
+      {
+        id: 'scf-1',
+        q: 'What types of custom Shopify features can you build?',
+        a: 'Everything from interactive bundle builders, build-your-own-box configurators, custom size calculators, tiered cart-drawer upsells, and dynamic free-gift logic to custom metaobject templates, wholesale pricing rules, and subscription portals.',
+      },
+      {
+        id: 'scf-2',
+        q: 'Can you build features natively into our theme so we can cancel expensive monthly apps?',
+        a: 'Yes, this is one of the highest-ROI projects we run for Shopify brands. Many features that apps charge $30–$150/month for (announcement bars, sticky carts, tabs, bundle upsells, size guides, custom badges, free shipping meters) can be coded natively into your theme once, saving you thousands per year and improving site speed.',
+      },
+      {
+        id: 'scf-3',
+        q: 'Will our team be able to edit custom features from the Shopify Admin?',
+        a: 'Always. Whenever we build a custom section or feature, we expose clean settings via Shopify Theme Settings, Section Schemas, or Product/Collection Metafields so your non-technical team can update copy, products, thresholds, and visuals effortlessly.',
+      },
+      {
+        id: 'scf-4',
+        q: 'Can you integrate Shopify with external APIs, ERPs, or 3PL fulfillment systems?',
+        a: 'Yes. Beyond storefront Liquid and JavaScript, we build custom Shopify middleware, webhook listeners, and Admin/Storefront API integrations to sync inventory, custom order attributes, and customer data with your external tools.',
+      },
+      {
+        id: 'scf-5',
+        q: 'How do you test custom features before pushing them to our live store?',
+        a: 'Every custom feature is developed in an isolated staging theme and tested across iOS Safari, Android Chrome, desktop browsers, and edge-case cart scenarios before you review and approve it for live publication.',
+      },
+    ],
+  },
+  {
     key: 'reporting-team-support',
     label: 'Reporting, A/B Testing & Our Team',
     serviceHref: '/services/reporting-improvement',
@@ -555,7 +565,7 @@ const categories: FAQCategory[] = [
       {
         id: 'rts-1',
         q: 'What does your monthly Reporting & Improvement retainer include?',
-        a: 'Every month you receive a clear, plain-English performance report tracking total email/SMS attributed revenue, flow vs campaign split, revenue per recipient (RPR), list growth vs churn, and deliverability health—paired with a concrete optimization plan we execute the following month.',
+        a: 'Every month you receive a clear, plain-English performance report tracking total email/SMS attributed revenue, flow vs campaign split, revenue per recipient (RPR), list growth vs churn, and deliverability health, paired with a concrete optimization plan we execute the following month.',
       },
       {
         id: 'rts-2',
@@ -569,8 +579,8 @@ const categories: FAQCategory[] = [
       },
       {
         id: 'rts-4',
-        q: 'Who will actually work on our account—junior account managers or senior specialists?',
-        a: 'You work directly with Founder Zahidul Islam (13+ years in Klaviyo, HTML email development & retention marketing, 752+ 5.0-star reviews on Upwork) and our senior Shopify & email specialists. Your account is never handed off to inexperienced juniors.',
+        q: 'Who will actually work on our account: junior account managers or senior specialists?',
+        a: 'You work directly with Founder Zahidul Islam (14 years in Klaviyo, HTML email development & retention marketing, 752+ 5.0-star reviews on Upwork) and our senior Shopify & email specialists. Your account is never handed off to inexperienced juniors.',
       },
       {
         id: 'rts-5',
@@ -580,7 +590,7 @@ const categories: FAQCategory[] = [
       {
         id: 'rts-6',
         q: 'Do you partner with other agencies on a white-label or overflow basis?',
-        a: 'Yes! We act as the behind-the-scenes Klaviyo, HTML Email Development, and Shopify execution partner for digital agencies in the US, UK, Canada, and Australia—working under strict NDA directly inside your Slack or project management tools.',
+        a: 'Yes! We act as the behind-the-scenes Klaviyo, HTML Email Development, and Shopify execution partner for digital agencies in the US, UK, Canada, and Australia, working under strict NDA directly inside your Slack or project management tools.',
       },
     ],
   },
@@ -729,10 +739,7 @@ export default function FAQPage() {
           /* ── Hero Section (Flowium-inspired centered header + live search bar) ── */
           .flw-faq-hero {
             padding: 76px 0 68px;
-            background:
-              radial-gradient(ellipse at top left, rgba(30, 166, 114, 0.14) 0%, transparent 58%),
-              radial-gradient(ellipse at bottom right, rgba(30, 166, 114, 0.12) 0%, transparent 58%),
-              #f3faf7;
+            background: var(--tint);
             border-bottom: 1px solid var(--border);
             position: relative;
           }
@@ -745,7 +752,7 @@ export default function FAQPage() {
             width: 50px;
             height: 4px;
             background: var(--g);
-            border-radius: 20px;
+            border-radius: 10px;
             margin: 0 auto 20px;
           }
           .flw-faq-hero h1 {
@@ -797,7 +804,7 @@ export default function FAQPage() {
             border: 1.5px solid #cbd8d2;
             border-radius: 10px;
             outline: none;
-            box-shadow: 0 8px 24px rgba(15, 22, 35, 0.05);
+            box-shadow: none;
             transition: border-color 0.18s ease, box-shadow 0.18s ease;
           }
           .flw-search-input::placeholder {
@@ -805,7 +812,7 @@ export default function FAQPage() {
           }
           .flw-search-input:focus {
             border-color: var(--g);
-            box-shadow: 0 10px 30px rgba(30, 166, 114, 0.14);
+            box-shadow: none;
           }
           .flw-search-clear {
             position: absolute;
@@ -834,8 +841,8 @@ export default function FAQPage() {
             right: 0;
             background: #ffffff;
             border: 1px solid var(--border);
-            border-radius: 12px;
-            box-shadow: 0 16px 40px rgba(15, 22, 35, 0.12);
+            border-radius: 10px;
+            box-shadow: none;
             max-height: 320px;
             overflow-y: auto;
             padding: 12px;
@@ -973,7 +980,7 @@ export default function FAQPage() {
             display: inline-flex;
             align-items: center;
             gap: 10px;
-            background: linear-gradient(135deg, #1ea672, #17845b);
+            background: var(--g);
             color: #ffffff;
             border: none;
             border-radius: 100px;
@@ -982,7 +989,7 @@ export default function FAQPage() {
             font-size: 14px;
             font-weight: 700;
             cursor: pointer;
-            box-shadow: 0 10px 24px rgba(30, 166, 114, 0.25);
+            box-shadow: none;
           }
           .flw-mobile-drawer-backdrop {
             position: fixed;
@@ -1000,10 +1007,10 @@ export default function FAQPage() {
             width: 100%;
             max-width: 420px;
             max-height: 82vh;
-            border-radius: 16px;
+            border-radius: 10px;
             padding: 24px 20px;
             overflow-y: auto;
-            box-shadow: 0 24px 60px rgba(15, 22, 35, 0.25);
+            box-shadow: none;
           }
           .flw-mobile-drawer-head {
             display: flex;
@@ -1093,7 +1100,7 @@ export default function FAQPage() {
           }
           .flw-acc-card.open {
             border-color: rgba(30, 166, 114, 0.45);
-            box-shadow: 0 7px 20px rgba(30, 166, 114, 0.11);
+            box-shadow: none;
           }
           .flw-acc-btn {
             width: 100%;
@@ -1179,10 +1186,8 @@ export default function FAQPage() {
           .flw-faq-cta {
             margin-top: 56px;
             padding: 40px 36px;
-            border-radius: 18px;
-            background:
-              radial-gradient(ellipse at top right, rgba(30, 166, 114, 0.14) 0%, transparent 60%),
-              var(--soft);
+            border-radius: 10px;
+            background: var(--tint);
             border: 1px solid var(--border);
             display: flex;
             align-items: center;
@@ -1199,7 +1204,7 @@ export default function FAQPage() {
           .flw-faq-cta-ico {
             width: 46px;
             height: 46px;
-            border-radius: 12px;
+            border-radius: 10px;
             background: var(--gl);
             color: var(--g);
             display: flex;
@@ -1263,7 +1268,7 @@ export default function FAQPage() {
             <div className="flw-faq-divider" />
             <h1>Frequently Asked Questions</h1>
             <p className="flw-faq-hero-sub">
-              Clear answers on how we work, pricing, and every Shopify, Klaviyo, and Email Marketing service we deliver at PlusSquire.
+              Clear answers on how we work, pricing, and every Klaviyo, email marketing and Shopify service we deliver at PlusSquire.
             </p>
 
             <div className="flw-search-wrap" ref={searchContainerRef}>
@@ -1458,7 +1463,7 @@ export default function FAQPage() {
                     <div>
                       <h3>Still have a specific question about your store?</h3>
                       <p>
-                        Book a free 30-minute discovery call with Zahidul Islam to walk through your Shopify store or Klaviyo account directly.
+                        Book a free 30-minute discovery call with Zahidul Islam to walk through your Klaviyo account or Shopify store directly.
                       </p>
                     </div>
                   </div>

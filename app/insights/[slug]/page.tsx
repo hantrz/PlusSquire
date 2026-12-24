@@ -66,10 +66,7 @@ export default async function InsightDetailPage({
         <style>{`
           .ina-hero {
             padding: 56px 0 48px;
-            background:
-              radial-gradient(ellipse at top left, rgba(30, 166, 114, 0.14) 0%, transparent 60%),
-              radial-gradient(ellipse at bottom right, rgba(30, 166, 114, 0.12) 0%, transparent 60%),
-              #ffffff;
+            background: var(--tint);
             border-bottom: 1px solid var(--border);
           }
           .ina-back {
@@ -128,9 +125,9 @@ export default async function InsightDetailPage({
             margin: 0 0 36px;
           }
           .ina-hero-img {
-            border-radius: 20px;
+            border-radius: 10px;
             overflow: hidden;
-            box-shadow: 0 28px 70px rgba(15, 22, 35, 0.1);
+            box-shadow: none;
             border: 1px solid var(--border);
             background: var(--soft);
           }
@@ -163,7 +160,7 @@ export default async function InsightDetailPage({
           .ina-toc-box {
             background: var(--soft);
             border: 1px solid var(--border);
-            border-radius: 16px;
+            border-radius: 10px;
             padding: 22px 20px;
           }
           .ina-toc-title {
@@ -204,7 +201,7 @@ export default async function InsightDetailPage({
           .ina-author-card {
             background: #ffffff;
             border: 1px solid var(--border);
-            border-radius: 16px;
+            border-radius: 10px;
             padding: 22px 20px;
           }
           .ina-author-top {
@@ -248,8 +245,8 @@ export default async function InsightDetailPage({
           }
 
           .ina-side-cta {
-            background: linear-gradient(145deg, #0f1623 0%, #162436 100%);
-            border-radius: 16px;
+            background: var(--dark);
+            border-radius: 10px;
             padding: 24px 20px;
             color: #ffffff;
           }
@@ -301,7 +298,7 @@ export default async function InsightDetailPage({
             background: #f2fbf7;
             border: 1px solid #cceadd;
             border-left: 4px solid var(--g);
-            border-radius: 14px;
+            border-radius: 10px;
             padding: 26px 28px;
             margin-bottom: 44px;
           }
@@ -363,7 +360,7 @@ export default async function InsightDetailPage({
             margin: 20px 0;
             background: var(--soft);
             border: 1px solid var(--border);
-            border-radius: 12px;
+            border-radius: 10px;
             display: flex;
             flex-direction: column;
             gap: 12px;
@@ -386,7 +383,7 @@ export default async function InsightDetailPage({
           .ina-protip {
             margin-top: 22px;
             padding: 20px 22px;
-            border-radius: 12px;
+            border-radius: 10px;
             background: #fffbeb;
             border: 1px solid #fde68a;
             display: flex;
@@ -411,11 +408,11 @@ export default async function InsightDetailPage({
 
           .ina-inline-figure {
             margin: 40px 0 48px;
-            border-radius: 16px;
+            border-radius: 10px;
             overflow: hidden;
             border: 1px solid var(--border);
             background: var(--soft);
-            box-shadow: 0 18px 44px rgba(15, 22, 35, 0.08);
+            box-shadow: none;
           }
           .ina-inline-figure img {
             width: 100%;
@@ -434,10 +431,8 @@ export default async function InsightDetailPage({
           .ina-bottom-cta {
             margin-top: 56px;
             padding: 38px 34px;
-            border-radius: 18px;
-            background:
-              radial-gradient(ellipse at top right, rgba(30, 166, 114, 0.16) 0%, transparent 60%),
-              var(--soft);
+            border-radius: 10px;
+            background: var(--tint);
             border: 1px solid var(--border);
             display: flex;
             align-items: center;
@@ -492,7 +487,7 @@ export default async function InsightDetailPage({
           .ina-rel-card {
             background: #ffffff;
             border: 1px solid var(--border);
-            border-radius: 18px;
+            border-radius: 10px;
             overflow: hidden;
             text-decoration: none;
             display: flex;
@@ -500,8 +495,7 @@ export default async function InsightDetailPage({
             transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
           }
           .ina-rel-card:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 16px 36px rgba(15, 22, 35, 0.08);
+            box-shadow: none;
             border-color: var(--gm);
           }
           .ina-rel-thumb {
@@ -518,8 +512,7 @@ export default async function InsightDetailPage({
             transition: transform 0.35s ease;
           }
           .ina-rel-card:hover .ina-rel-thumb img {
-            transform: scale(1.04);
-          }
+            }
           .ina-rel-body {
             padding: 24px 22px;
             display: flex;
@@ -643,7 +636,7 @@ export default async function InsightDetailPage({
                 <div className="ina-author-top">
                   <div className="ina-author-avatar">
                     <Image
-                      src="/images/zahidul.png"
+                      src="/images/real/zahidul.jpg"
                       alt="Zahidul Islam"
                       width={96}
                       height={96}
@@ -651,7 +644,7 @@ export default async function InsightDetailPage({
                   </div>
                   <div>
                     <div className="ina-author-name">Zahidul Islam</div>
-                    <div className="ina-author-role">Founder · 13+ Yrs Experience</div>
+                    <div className="ina-author-role">Founder · 14 Yrs Experience</div>
                   </div>
                 </div>
                 <p className="ina-author-bio">

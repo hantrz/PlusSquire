@@ -46,6 +46,10 @@ export const luxurySpiritsHtml = String.raw`
       </div>
     </div>
   </header>
+  <figure class="case-cover">
+    <img src="/images/real/case-studies/luxury-spirits.jpg" alt="Glass of whisky with ice in window light" width="1400" height="764" />
+    <figcaption>Photo for illustration. The client's name is kept private.</figcaption>
+  </figure>
 
   <!-- CONTENT -->
   <main class="container">
@@ -324,7 +328,7 @@ export const luxurySpiritsHtml = String.raw`
       <section class="testimonial-box">
         <div class="testimonial-top-row">
           <div class="stars">★★★★★</div>
-          <div class="testimonial-cat">Shopify + Klaviyo</div>
+          <div class="testimonial-cat">Klaviyo + Shopify</div>
         </div>
         <blockquote class="testimonial-quote">
           “Before working with PlusSquire, we were burning our list with the same generic discounts every week. Zahidul and his team completely transformed our retention system. They didn't just build Klaviyo flows; they redesigned our Shopify cart experience, optimized our page speed, and built an automated VIP engine that generates over $775K every single month. They take complete ownership.”
@@ -359,7 +363,7 @@ export const luxurySpiritsHtml = String.raw`
             </thead>
             <tbody>
               <tr>
-                <td class="td-ps"><span class="check-icon">✓</span> Shopify Liquid engineering & Klaviyo flows under one team</td>
+                <td class="td-ps"><span class="check-icon">✓</span> Klaviyo flows & Shopify Liquid engineering under one team</td>
                 <td class="td-other"><span class="cross-icon">✗</span> "That's a dev problem, ask your web team to fix it"</td>
               </tr>
               <tr>

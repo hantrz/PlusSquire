@@ -1,9 +1,9 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Pricing — Transparent Shopify, Klaviyo & Email Marketing Packages',
+  title: 'Pricing: Transparent Klaviyo, Email Marketing & Shopify Packages',
   description:
-    'Simple, transparent pricing for custom Shopify theme development, store migrations, Klaviyo flow setups, custom HTML email templates, and monthly retention retainers.',
+    'Simple, transparent pricing for Klaviyo flow setups, monthly Klaviyo management, custom HTML email templates, Shopify theme development, and store migrations.',
   alternates: { canonical: '/pricing' },
 }
 

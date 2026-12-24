@@ -15,7 +15,7 @@ export const metadata: Metadata = serviceMetadata({
   slug: 'klaviyo-account-setup',
   title: "Klaviyo Account Setup & Migration",
   description: "Klaviyo account setup or migration from Mailchimp, Omnisend and other platforms: clean data, an authenticated sending domain, integrations, warm-up and core flows built right.",
-  image: '/images/services/klaviyo-account-setup/hero-dashboard.jpg',
+  image: '/images/real/services/klaviyo-account-setup/hero-dashboard.jpg',
 })
 
 const included = [
@@ -50,10 +50,7 @@ export default function KlaviyoAccountSetupPage() {
         <style>{`
           .ksp-hero {
             padding: 64px 0 76px;
-            background:
-              radial-gradient(ellipse at top left, rgba(30, 166, 114, 0.14) 0%, transparent 60%),
-              radial-gradient(ellipse at bottom right, rgba(30, 166, 114, 0.14) 0%, transparent 60%),
-              #ffffff;
+            background: var(--tint);
             overflow: hidden; position: relative;
           }
           .ksp-hero-grid { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 48px; align-items: center; }
@@ -64,8 +61,8 @@ export default function KlaviyoAccountSetupPage() {
           .ksp-proof { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--ink3); }
 
           .ksp-hero-visual {
-            position: relative; border-radius: 20px; overflow: hidden;
-            box-shadow: 0 28px 70px rgba(15,22,35,.09);
+            position: relative; border-radius: 10px; overflow: hidden;
+            box-shadow: none;
             max-width: 650px; width: 100%; margin: 0 auto; background: var(--soft);
           }
           .ksp-hero-visual img { width: 100%; height: auto; display: block; }
@@ -82,10 +79,7 @@ export default function KlaviyoAccountSetupPage() {
              rules, not stacked inside a container. */
           .ksp-whatget {
             padding: 64px 0 72px; position: relative; overflow: hidden;
-            background:
-              radial-gradient(ellipse at top right, rgba(30,166,114,0.14) 0%, transparent 55%),
-              radial-gradient(ellipse at bottom left, rgba(30,166,114,0.10) 0%, transparent 55%),
-              var(--soft);
+            background: var(--tint);
             border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
           }
           .ksp-whatget-head { text-align: center; max-width: 720px; margin: 0 auto 48px; }
@@ -112,9 +106,9 @@ export default function KlaviyoAccountSetupPage() {
           }
           .ksp-whatget-ico {
             width: 54px; height: 54px; border-radius: 50%;
-            background: linear-gradient(135deg, #1ea672, #17845b); color: #fff;
+            background: var(--g); color: #fff;
             display: flex; align-items: center; justify-content: center;
-            box-shadow: 0 10px 24px rgba(30,166,114,.32);
+            box-shadow: none;
           }
           .ksp-whatget-item p { font-size: 14.5px; font-weight: 600; color: var(--ink2); line-height: 1.5; max-width: 200px; }
 
@@ -151,8 +145,8 @@ export default function KlaviyoAccountSetupPage() {
              One shared frame keeps them consistent: rounded corners, a
              soft shadow, and a tinted loading background. */
           .ksp-diagram-img {
-            border-radius: 16px; overflow: hidden; background: var(--soft);
-            box-shadow: 0 20px 50px rgba(15,22,35,.08);
+            border-radius: 10px; overflow: hidden; background: var(--soft);
+            box-shadow: none;
           }
           .ksp-diagram-img img { width: 100%; height: auto; display: block; }
 
@@ -187,24 +181,20 @@ export default function KlaviyoAccountSetupPage() {
               <h1 style={{ fontSize: 'clamp(32px,3.8vw,46px)' }}>Set up right from day one,<br /><em style={{ color: 'var(--g)', fontStyle: 'normal' }}>or migrated over without losing a thing.</em></h1>
               <p className="section-sub">Starting fresh on Klaviyo or moving from another platform, we handle the entire account: clean data, proper integrations, and flows built to convert from week one.</p>
               <div className="ksp-btns">
-                <Link href={contactHref('klaviyo-account-setup')} className="btn-primary">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
-                    <polygon points="5 3 19 12 5 21 5 3" />
-                  </svg>
-                  Book a Free Call
+                <Link href={contactHref('klaviyo-account-setup')} className="btn-primary">Book a Free Call
                 </Link>
                 <Link href="/#cases" className="btn-ghost">See Case Studies →</Link>
               </div>
               <div className="ksp-proof">
-                <span style={{ color: '#f5a623', fontSize: '15px', letterSpacing: '1px' }}>⭐⭐⭐⭐⭐</span>
+                <span style={{ color: '#f5a623', fontSize: '15px', letterSpacing: '1px' }}>★★★★★</span>
                 <span>5.0 · 752 reviews on Upwork</span>
               </div>
             </div>
 
             <div className="ksp-hero-visual" data-reveal="right" style={{ transitionDelay: '150ms' }}>
               <Image
-                src="/images/services/klaviyo-account-setup/hero-dashboard.jpg"
-                alt="Klaviyo account dashboard: verified sending domain, Shopify synced, 99.4% deliverability"
+                src="/images/real/services/klaviyo-account-setup/hero-dashboard.jpg"
+                alt="Klaviyo setup checklist for a demo store, with the welcome email ready"
                 width={1400}
                 height={764}
               />
@@ -214,10 +204,6 @@ export default function KlaviyoAccountSetupPage() {
 
         <section className="ksp-whatget">
           <div className="wrap">
-            <div className="ksp-whatget-head" data-reveal="up">
-              <div className="ksp-whatget-tag">What You Get</div>
-              <h2>Everything included, <em style={{ color: 'var(--g)', fontStyle: 'normal' }}>nothing left to guess.</em></h2>
-            </div>
             <div className="ksp-whatget-row">
               {whatYouGet.map((item, i) => (
                 <div key={item.label} className="ksp-whatget-item" data-reveal="up" style={{ transitionDelay: `${i * 90}ms` }}>
@@ -245,8 +231,8 @@ export default function KlaviyoAccountSetupPage() {
             </div>
             <div className="ksp-diagram-img" data-reveal="zoom" style={{ transitionDelay: '120ms' }}>
               <Image
-                src="/images/services/klaviyo-account-setup/foundation-setup.jpg"
-                alt="Unified technical setup: account structure, domain authentication, branding & templates, lists & properties"
+                src="/images/real/services/klaviyo-account-setup/foundation-setup.jpg"
+                alt="Profile properties, verified sending domain and lists in a demo account"
                 width={1400}
                 height={764}
               />
@@ -258,8 +244,8 @@ export default function KlaviyoAccountSetupPage() {
           <div className="wrap ksp-feature-grid">
             <div className="ksp-diagram-img" data-reveal="zoom">
               <Image
-                src="/images/services/klaviyo-account-setup/list-migration.jpg"
-                alt="List migration from Mailchimp, Omnisend, and ActiveCampaign into Klaviyo with zero data loss"
+                src="/images/real/services/klaviyo-account-setup/list-migration.jpg"
+                alt="Import screen matching old platform columns to new profile fields"
                 width={1400}
                 height={764}
               />
@@ -292,8 +278,8 @@ export default function KlaviyoAccountSetupPage() {
             </div>
             <div className="ksp-diagram-img" data-reveal="zoom" style={{ transitionDelay: '120ms' }}>
               <Image
-                src="/images/services/klaviyo-account-setup/integrations-hub.jpg"
-                alt="Klaviyo connected to Shopify, ads, reviews, subscriptions, and support tools"
+                src="/images/real/services/klaviyo-account-setup/integrations-hub.jpg"
+                alt="List of connected tools and the data each one sends"
                 width={1400}
                 height={781}
               />
@@ -305,8 +291,8 @@ export default function KlaviyoAccountSetupPage() {
           <div className="wrap ksp-feature-grid">
             <div className="ksp-diagram-img" data-reveal="zoom">
               <Image
-                src="/images/services/klaviyo-account-setup/deliverability-rampup.jpg"
-                alt="Six-week email sending ramp-up timeline ending in a protected safe send zone"
+                src="/images/real/services/klaviyo-account-setup/deliverability-rampup.jpg"
+                alt="Six week warm-up plan with the number of emails sent each week"
                 width={1400}
                 height={764}
               />
@@ -340,8 +326,8 @@ export default function KlaviyoAccountSetupPage() {
             </div>
             <div className="ksp-diagram-img" data-reveal="zoom" style={{ transitionDelay: '120ms' }}>
               <Image
-                src="/images/services/klaviyo-account-setup/cost-minimization.jpg"
-                alt="Cost minimization: cutting unengaged profiles from 85,000 to 52,000 saves $3,900 annually"
+                src="/images/real/services/klaviyo-account-setup/cost-minimization.jpg"
+                alt="List clean-up summary: 85,000 profiles cut to 52,000, plan cost from $720 to $395 a month"
                 width={1400}
                 height={764}
               />

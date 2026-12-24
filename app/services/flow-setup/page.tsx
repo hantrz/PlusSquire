@@ -15,7 +15,7 @@ export const metadata: Metadata = serviceMetadata({
   slug: 'flow-setup',
   title: "Klaviyo Flow Setup & Optimize",
   description: "Custom Klaviyo flows built and continuously optimized for you: welcome series, browse and cart abandonment, post-purchase and win-back, with conditional logic, on-brand design and full testing before launch.",
-  image: '/images/services/flow-setup/hero-flows-autopilot.jpg',
+  image: '/images/real/services/flow-setup/hero-flows-autopilot.jpg',
 })
 
 const included = [
@@ -50,10 +50,7 @@ export default function FlowSetupPage() {
         <style>{`
           .flw-hero {
             padding: 64px 0 76px;
-            background:
-              radial-gradient(ellipse at top left, rgba(30, 166, 114, 0.14) 0%, transparent 60%),
-              radial-gradient(ellipse at bottom right, rgba(30, 166, 114, 0.14) 0%, transparent 60%),
-              #ffffff;
+            background: var(--tint);
             overflow: hidden; position: relative;
           }
           .flw-hero-grid { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 48px; align-items: center; }
@@ -64,8 +61,8 @@ export default function FlowSetupPage() {
           .flw-proof { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--ink3); }
 
           .flw-hero-visual {
-            position: relative; border-radius: 20px; overflow: hidden;
-            box-shadow: 0 28px 70px rgba(15,22,35,.09);
+            position: relative; border-radius: 10px; overflow: hidden;
+            box-shadow: none;
             max-width: 650px; width: 100%; margin: 0 auto; background: var(--soft);
           }
           .flw-hero-visual img { width: 100%; height: auto; display: block; }
@@ -81,10 +78,7 @@ export default function FlowSetupPage() {
              rules, not stacked inside a container. */
           .flw-whatget {
             padding: 64px 0 72px; position: relative; overflow: hidden;
-            background:
-              radial-gradient(ellipse at top right, rgba(30,166,114,0.14) 0%, transparent 55%),
-              radial-gradient(ellipse at bottom left, rgba(30,166,114,0.10) 0%, transparent 55%),
-              var(--soft);
+            background: var(--tint);
             border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
           }
           .flw-whatget-head { text-align: center; max-width: 720px; margin: 0 auto 48px; }
@@ -111,9 +105,9 @@ export default function FlowSetupPage() {
           }
           .flw-whatget-ico {
             width: 54px; height: 54px; border-radius: 50%;
-            background: linear-gradient(135deg, #1ea672, #17845b); color: #fff;
+            background: var(--g); color: #fff;
             display: flex; align-items: center; justify-content: center;
-            box-shadow: 0 10px 24px rgba(30,166,114,.32);
+            box-shadow: none;
           }
           .flw-whatget-item p { font-size: 14.5px; font-weight: 600; color: var(--ink2); line-height: 1.5; max-width: 200px; }
 
@@ -139,8 +133,8 @@ export default function FlowSetupPage() {
           }
 
           .flw-diagram-img {
-            border-radius: 16px; overflow: hidden; background: var(--soft);
-            box-shadow: 0 20px 50px rgba(15,22,35,.08);
+            border-radius: 10px; overflow: hidden; background: var(--soft);
+            box-shadow: none;
           }
           .flw-diagram-img img { width: 100%; height: auto; display: block; }
 
@@ -174,24 +168,20 @@ export default function FlowSetupPage() {
               <p className="section-sub">Custom Klaviyo flow builds, welcome series, abandoned cart, post-purchase, and win-back sequences engineered to convert on autopilot.</p>
               <p style={{ fontSize: '14px', color: 'var(--ink3)', margin: '-18px 0 28px' }}>Using Mailchimp, Campaign Monitor or another platform? See <Link href="/services/email-automations" style={{ color: 'var(--g)', fontWeight: 700 }}>Email Automations →</Link></p>
               <div className="flw-btns">
-                <Link href={contactHref('flow-setup')} className="btn-primary">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
-                    <polygon points="5 3 19 12 5 21 5 3" />
-                  </svg>
-                  Book a Free Call
+                <Link href={contactHref('flow-setup')} className="btn-primary">Book a Free Call
                 </Link>
                 <Link href="/#cases" className="btn-ghost">See Case Studies →</Link>
               </div>
               <div className="flw-proof">
-                <span style={{ color: '#f5a623', fontSize: '15px', letterSpacing: '1px' }}>⭐⭐⭐⭐⭐</span>
+                <span style={{ color: '#f5a623', fontSize: '15px', letterSpacing: '1px' }}>★★★★★</span>
                 <span>5.0 · 752 reviews on Upwork</span>
               </div>
             </div>
 
             <div className="flw-hero-visual" data-reveal="right" style={{ transitionDelay: '150ms' }}>
               <Image
-                src="/images/services/flow-setup/hero-flows-autopilot.jpg"
-                alt="Klaviyo flow builder with time delay, smart split and dynamic email nodes, showing $38,450 in flow revenue and 100% autopilot"
+                src="/images/real/services/flow-setup/hero-flows-autopilot.jpg"
+                alt="Flow list and welcome email for a demo store"
                 width={1400}
                 height={764}
               />
@@ -201,10 +191,6 @@ export default function FlowSetupPage() {
 
         <section className="flw-whatget">
           <div className="wrap">
-            <div className="flw-whatget-head" data-reveal="up">
-              <div className="flw-whatget-tag">What You Get</div>
-              <h2>Everything included, <em style={{ color: 'var(--g)', fontStyle: 'normal' }}>nothing left to guess.</em></h2>
-            </div>
             <div className="flw-whatget-row">
               {whatYouGet.map((item, i) => (
                 <div key={item.label} className="flw-whatget-item" data-reveal="up" style={{ transitionDelay: `${i * 90}ms` }}>
@@ -232,8 +218,8 @@ export default function FlowSetupPage() {
             </div>
             <div className="flw-diagram-img" data-reveal="zoom" style={{ transitionDelay: '120ms' }}>
               <Image
-                src="/images/services/flow-setup/strategy-mapping.jpg"
-                alt="Customer lifecycle matrix mapping welcome series, browse abandonment, cart recovery and post-purchase VIP retention flows to behavioral triggers"
+                src="/images/real/services/flow-setup/strategy-mapping.jpg"
+                alt="Customer journey board with sticky notes and the flow that answers each moment"
                 width={1400}
                 height={764}
               />
@@ -245,8 +231,8 @@ export default function FlowSetupPage() {
           <div className="wrap flw-feature-grid">
             <div className="flw-diagram-img" data-reveal="zoom" style={{ order: 1 }}>
               <Image
-                src="/images/services/flow-setup/welcome-series.jpg"
-                alt="Three-step welcome flow from instant discount delivery to brand story to best-seller social proof, a 44% signup-to-first-purchase conversion lift"
+                src="/images/real/services/flow-setup/welcome-series.jpg"
+                alt="Three part welcome series for a demo skincare brand, with timing"
                 width={1400}
                 height={764}
               />
@@ -280,8 +266,8 @@ export default function FlowSetupPage() {
             </div>
             <div className="flw-diagram-img" data-reveal="zoom" style={{ transitionDelay: '120ms' }}>
               <Image
-                src="/images/services/flow-setup/abandoned-cart-browse.jpg"
-                alt="Browse abandonment and cart reminder flows with one-click checkout lifting the recovery rate from 8% to 26%"
+                src="/images/real/services/flow-setup/abandoned-cart-browse.jpg"
+                alt="Browse abandonment flow split by first-time and returning buyers, with the email it sends"
                 width={1400}
                 height={764}
               />
@@ -293,8 +279,8 @@ export default function FlowSetupPage() {
           <div className="wrap flw-feature-grid">
             <div className="flw-diagram-img" data-reveal="zoom" style={{ order: 1 }}>
               <Image
-                src="/images/services/flow-setup/post-purchase-win-back.jpg"
-                alt="One-time buyer turned loyal repeat customer through replenishment triggers, cross-sell recommendations and VIP loyalty tiers, lifetime value $240 plus"
+                src="/images/real/services/flow-setup/post-purchase-win-back.jpg"
+                alt="Open parcel with a timeline of follow-up messages and a review request on a phone"
                 width={1400}
                 height={764}
               />

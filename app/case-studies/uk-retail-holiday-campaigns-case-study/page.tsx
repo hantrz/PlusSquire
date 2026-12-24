@@ -19,13 +19,13 @@ export const metadata: Metadata = {
     siteName: SITE_NAME,
     title: `${title} | ${SITE_NAME}`,
     description,
-    images: [{ url: '/images/services/email-design/hero-pixel-perfect.jpg', width: 1400, height: 764 }],
+    images: [{ url: '/images/real/case-studies/uk-retail-holiday.jpg', width: 1400, height: 764 }],
   },
   twitter: {
     card: 'summary_large_image',
     title: `${title} | ${SITE_NAME}`,
     description,
-    images: ['/images/services/email-design/hero-pixel-perfect.jpg'],
+    images: ['/images/real/case-studies/uk-retail-holiday.jpg'],
   },
 }
 
@@ -71,6 +71,10 @@ const html = String.raw`
       </div>
     </div>
   </header>
+  <figure class="case-cover">
+    <img src="/images/real/case-studies/uk-retail-holiday.jpg" alt="Candles on a dinner table with a Christmas tree behind" width="1400" height="764" />
+    <figcaption>Photo for illustration. The client's name is kept private.</figcaption>
+  </figure>
 
   <main class="container">
     <div class="content-container">
@@ -93,7 +97,7 @@ const html = String.raw`
           </div>
         </div>
         <div class="headline-notice">
-          <strong>Merchandising Insight:</strong> During December, shoppers aren’t browsing for themselves—they are shopping by budget and recipient ("Gifts Under £30", "Gifts for Him", "Last-Minute Stocking Fillers"). Structuring emails around 1-tap price-tier gift grids doubled click-to-purchase conversion.
+          <strong>Merchandising Insight:</strong> During December, shoppers aren’t browsing for themselves. They are shopping by budget and recipient ("Gifts Under £30", "Gifts for Him", "Last-Minute Stocking Fillers"). Structuring emails around 1-tap price-tier gift grids doubled click-to-purchase conversion.
         </div>
       </section>
 
