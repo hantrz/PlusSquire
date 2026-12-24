@@ -412,7 +412,7 @@ export default function PricingPage() {
                     </div>
                     <div className="pr-way">
                       <div className="pr-name"><h3>Commission</h3></div>
-                      <div className="pr-price">10 to 15% <span className="pr-unit">of email sales</span></div>
+                      <div className="pr-price">12 to 15% <span className="pr-unit">of email sales</span></div>
                       <dl>
                         <div><dt>When you pay</dt><dd>Nothing upfront. You pay at the end of each month</dd></div>
                         <div><dt>If sales are low</dt><dd>If the emails do not sell, there is nothing to pay</dd></div>

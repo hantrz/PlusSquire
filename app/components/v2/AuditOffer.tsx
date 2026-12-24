@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import Image from 'next/image'
-import { contactHref } from '../../lib/site'
+import { contactHref, SAMPLE_AUDIT_URL } from '../../lib/site'
 
 const steps = [
   ['You give read-only access', 'An analyst seat in Klaviyo. We never need your password.'],
@@ -23,6 +23,9 @@ export default function AuditOffer() {
         .ao li::before { content: counter(s); position: absolute; left: 0; top: 13px; font-weight: 600; color: #9fd9bd; }
         .ao li strong { display: block; color: #fff; font-weight: 600; font-size: 17px; }
         .ao .btn-primary { background: #fff; color: var(--ink); }
+        .ao-btns { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; }
+        .ao-sample { color: #fff; font-size: 16px; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; padding: 8px 0; }
+        .ao-sample:hover { color: #9fd9bd; }
         .ao .btn-primary:hover { background: #e7efea; }
         @media (max-width: 900px) { .ao { padding: 64px 0; } .ao-grid { grid-template-columns: 1fr; gap: 32px; } }
       `}</style>
@@ -38,7 +41,10 @@ export default function AuditOffer() {
               <li key={t}><strong>{t}</strong>{d}</li>
             ))}
           </ol>
-          <Link href={contactHref('account-audit')} className="btn-primary">Get a free Klaviyo audit</Link>
+          <div className="ao-btns">
+            <Link href={contactHref('account-audit')} className="btn-primary">Get a free Klaviyo audit</Link>
+            <a href={SAMPLE_AUDIT_URL} className="ao-sample" target="_blank" rel="noopener">See a full sample report (PDF)</a>
+          </div>
         </div>
       </div>
     </section>

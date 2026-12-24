@@ -84,7 +84,7 @@ const categories: FAQCategory[] = [
       {
         id: 'pc-8',
         q: 'Do I pay upfront, or can I pay on commission?',
-        a: 'There are two ways to pay for full Klaviyo management. On the monthly plan you pay at the start of each month. On commission you pay nothing upfront. At the end of each month we take 10 to 15% of the sales your emails brought in. We look at your account first, and we agree the exact rate in writing before any work starts.',
+        a: 'There are two ways to pay for full Klaviyo management. On the monthly plan you pay at the start of each month. On commission you pay nothing upfront. At the end of each month we take 12 to 15% of the sales your emails brought in. We look at your account first, and we agree the exact rate in writing before any work starts.',
       },
       {
         id: 'pc-9',

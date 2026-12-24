@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { Analytics } from '@vercel/analytics/next'
 import { Schibsted_Grotesk } from 'next/font/google'
 import './globals.css'
 import './redesign.css'
@@ -45,6 +46,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         {children}
         <StickyCta />
+        <Analytics />
       </body>
     </html>
   )

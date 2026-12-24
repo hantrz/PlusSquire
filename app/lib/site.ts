@@ -16,8 +16,8 @@ export const WEB3FORMS_ACCESS_KEY = '39b89a57-6b6e-4a07-9635-e57c17b09458'
 // Set ALLOW_INDEXING=false in environment variables only if you want to block indexing on a staging preview.
 export const ALLOW_INDEXING = process.env.ALLOW_INDEXING !== 'false'
 
-// Sample audit report people can download from the Account Audit page.
-export const SAMPLE_AUDIT_URL = ''
+// Sample audit report (example store, made-up numbers), linked from the home page and the Account Audit page.
+export const SAMPLE_AUDIT_URL = '/downloads/plussquire-sample-klaviyo-audit.pdf'
 
 export type ServiceInfo = { slug: string; label: string; blurb: string }
 
