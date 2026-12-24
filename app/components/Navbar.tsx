@@ -3,6 +3,7 @@ import Link from 'next/link'
 import Image from 'next/image'
 import { useState, useEffect } from 'react'
 import { BOOKING_URL } from '../lib/site'
+import { RESOURCES } from '../lib/resources'
 
 import { Send, Zap, Wrench, Handshake } from 'lucide-react'
 
@@ -253,7 +254,7 @@ export default function Navbar() {
           display: flex; align-items: center;
           padding: 10px 14px; border-radius: 9px;
           color: var(--ink); font-size: 14.5px; font-weight: 500;
-          text-decoration: none; transition: background .14s, color .14s;
+          text-decoration: none; transition: background .14s, color .14s; white-space: nowrap;
         }
         .dropdown a:hover {
           background: var(--gl);
@@ -508,6 +509,11 @@ export default function Navbar() {
           text-decoration: none;
         }
         .mobile-menu a:hover { background: var(--gl); color: var(--gd); }
+        @media(max-width:1140px){
+          .nav-links { gap: 0; }
+          .nav-links > li > a { padding: 8px 9px; font-size: 14px; }
+        }
+        @media(max-width:1080px){ .btn-nav-outline { display: none; } }
         @media(max-width:980px){
           .nav-links,.btn-nav-outline { display: none; }
           .hamburger { display: block; }
@@ -580,6 +586,19 @@ export default function Navbar() {
             <li><Link href="/portfolio">Portfolio</Link></li>
             <li><Link href="/pricing">Pricing</Link></li>
             <li>
+              <Link href="/resources">
+                Resources
+                <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="2.2">
+                  <polyline points="4 6 8 10 12 6" />
+                </svg>
+              </Link>
+              <div className="dropdown">
+                {RESOURCES.map((r) => (
+                  <Link key={r.slug} href={`/resources/${r.slug}`}>{r.menuLabel}</Link>
+                ))}
+              </div>
+            </li>
+            <li>
               <Link href="/about">
                 Company
                 <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="2.2">
@@ -619,6 +638,7 @@ export default function Navbar() {
         <Link href="/case-studies" onClick={() => setMobileOpen(false)}>Case Studies</Link>
         <Link href="/portfolio" onClick={() => setMobileOpen(false)}>Portfolio</Link>
         <Link href="/pricing" onClick={() => setMobileOpen(false)}>Pricing</Link>
+        <Link href="/resources" onClick={() => setMobileOpen(false)}>Resources</Link>
         <Link href="/about" onClick={() => setMobileOpen(false)}>About Us</Link>
         <Link href="/insights" onClick={() => setMobileOpen(false)}>Insights</Link>
         <Link href="/faq" onClick={() => setMobileOpen(false)}>FAQ</Link>

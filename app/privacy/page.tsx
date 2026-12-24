@@ -41,7 +41,7 @@ export default function PrivacyPage() {
             <div className="legal-head" data-reveal="up">
               <div className="legal-tag">Legal</div>
               <h1 style={{ fontSize: 'clamp(32px,4vw,48px)' }}>Privacy Policy</h1>
-              <p className="legal-updated">Last updated: August 2026</p>
+              <p className="legal-updated">Last updated: December 2026</p>
             </div>
           </div>
         </section>
@@ -55,6 +55,7 @@ export default function PrivacyPage() {
               <h2>2. Information We Collect</h2>
               <ul>
                 <li>Contact details you submit through our contact form or booking page (name, email, phone, company, project details).</li>
+                <li>Your email address and, if you add it, your store address when you ask for a free resource.</li>
                 <li>Information you provide when scheduling a call via Calendly.</li>
                 <li>Messages you send us via WhatsApp or email.</li>
                 <li>Basic usage data collected automatically (pages visited, browser type, approximate location) through analytics tools.</li>
@@ -64,6 +65,7 @@ export default function PrivacyPage() {
               <ul>
                 <li>To respond to inquiries and prepare project proposals.</li>
                 <li>To deliver the email marketing and Shopify services you engage us for.</li>
+                <li>To send you the free resource you asked for and related email tips. Every email has an unsubscribe link.</li>
                 <li>To send project updates and, where you&apos;ve opted in, occasional marketing emails.</li>
                 <li>To improve our website and services.</li>
               </ul>
@@ -72,7 +74,7 @@ export default function PrivacyPage() {
               <p>plussquire.com may use cookies and similar technologies (for example, analytics tools) to understand how visitors use the site. You can disable cookies in your browser settings; some site features may not work as intended if you do.</p>
 
               <h2>5. Third-Party Services</h2>
-              <p>We may share information with trusted third-party tools we use to run our business, such as Calendly (call scheduling), Web3Forms (contact form delivery), WhatsApp (direct messaging), Klaviyo (email/SMS delivery, for clients who use our email marketing services), and standard web hosting and analytics providers. We do not sell your personal information to third parties.</p>
+              <p>We may share information with trusted third-party tools we use to run our business, such as Calendly (call scheduling), Web3Forms (form delivery), WhatsApp (direct messaging), Klaviyo (email/SMS delivery, for clients who use our email marketing services and for the free resources you ask for), and standard web hosting and analytics providers. We do not sell your personal information to third parties.</p>
 
               <h2>6. Data Security</h2>
               <p>We take reasonable technical and organizational measures to protect the information you share with us. No method of transmission over the internet is 100% secure, and we cannot guarantee absolute security.</p>

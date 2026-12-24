@@ -19,6 +19,12 @@ export const ALLOW_INDEXING = process.env.ALLOW_INDEXING !== 'false'
 // Sample audit report (example store, made-up numbers), linked from the home page and the Account Audit page.
 export const SAMPLE_AUDIT_URL = '/downloads/plussquire-sample-klaviyo-audit.pdf'
 
+// Klaviyo account that gets the people who ask for a free resource. Both values are public by design.
+// Fill in both only after the "Requested Resource" flow is live in Klaviyo, because that flow sends the download link.
+// While they are empty, the form emails us the lead and shows the download button right away.
+export const KLAVIYO_PUBLIC_KEY = ''
+export const KLAVIYO_LIST_ID = ''
+
 export type ServiceInfo = { slug: string; label: string; blurb: string }
 
 export const SERVICES: ServiceInfo[] = [

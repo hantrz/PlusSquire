@@ -1765,7 +1765,7 @@ export function Footer() {
             <div className="fcol">
               <h4>Company</h4>
               <ul>
-                {[['About Us','/about'],['Case Studies','/case-studies'],['Pricing','/pricing'],['Portfolio','/portfolio'],['Insights','/insights'],['FAQ','/faq']].map(([l,h]) => (
+                {[['About Us','/about'],['Case Studies','/case-studies'],['Pricing','/pricing'],['Portfolio','/portfolio'],['Insights','/insights'],['Resources','/resources'],['FAQ','/faq']].map(([l,h]) => (
                   <li key={l}><Link href={h}>{l}</Link></li>
                 ))}
               </ul>

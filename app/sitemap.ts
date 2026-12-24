@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next'
 import { SERVICES, SITE_URL } from './lib/site'
 import { INSIGHTS } from './lib/insights'
+import { RESOURCES } from './lib/resources'
 
 const staticRoutes = [
   '',
@@ -8,6 +9,7 @@ const staticRoutes = [
   '/services',
   '/portfolio',
   '/insights',
+  '/resources',
   '/pricing',
   '/image-credits',
   '/faq',
@@ -36,6 +38,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: now,
       changeFrequency: 'monthly' as const,
       priority: 0.8,
+    })),
+    ...RESOURCES.map((r) => ({
+      url: `${SITE_URL}/resources/${r.slug}`,
+      lastModified: now,
+      changeFrequency: 'monthly' as const,
+      priority: 0.75,
     })),
     ...INSIGHTS.map((ins) => ({
       url: `${SITE_URL}/insights/${ins.slug}`,
