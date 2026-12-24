@@ -657,6 +657,7 @@ export function About() {
 /* ══════════════ PORTFOLIO ══════════════ */
 type PortfolioItem = {
   img: string
+  alt: string
   title: string
   sub: string
   category: 'Klaviyo Flows' | 'Email Design & HTML' | 'Shopify Builds' | 'Forms & SMS'
@@ -676,7 +677,8 @@ const PORTFOLIO_CATEGORIES = [
 
 const portfolio: PortfolioItem[] = [
   {
-    img: '/images/services/flow-setup/welcome-series.jpg',
+    img: '/images/real/portfolio/welcome-series.jpg',
+    alt: 'Three phones showing the welcome emails for a skincare brand',
     title: 'Multi-Step Welcome Series',
     sub: 'Klaviyo Flow · DTC Skincare',
     category: 'Klaviyo Flows',
@@ -691,7 +693,8 @@ const portfolio: PortfolioItem[] = [
     ],
   },
   {
-    img: '/images/services/flow-setup/abandoned-cart-browse.jpg',
+    img: '/images/real/portfolio/cart-checkout-flow.jpg',
+    alt: 'Checkout flow with a cart value split on a desktop screen, next to the cart email',
     title: 'High-Recovery Cart & Checkout Flow',
     sub: 'Klaviyo Automation · Home & Living',
     category: 'Klaviyo Flows',
@@ -706,7 +709,8 @@ const portfolio: PortfolioItem[] = [
     ],
   },
   {
-    img: '/images/services/email-deliverability/hero-email-deliverability.jpg',
+    img: '/images/real/portfolio/inbox-deliverability.jpg',
+    alt: 'Laptop showing SPF, DKIM and DMARC passed, with the spam rate falling below the limit',
     title: 'Primary Inbox Placement & DNS Recovery',
     sub: 'Deliverability · 8-Figure Supplement Brand',
     category: 'Klaviyo Flows',
@@ -721,7 +725,8 @@ const portfolio: PortfolioItem[] = [
     ],
   },
   {
-    img: '/images/services/sign-up-forms/on-brand-form-design.jpg',
+    img: '/images/real/portfolio/quiz-popup.jpg',
+    alt: 'Laptop showing a granola store with a three step quiz pop-up',
     title: 'Zero-Party Data Capture Pop-Ups',
     sub: 'Klaviyo Forms · Food & Beverage',
     category: 'Forms & SMS',
@@ -736,7 +741,8 @@ const portfolio: PortfolioItem[] = [
     ],
   },
   {
-    img: '/images/services/sms-campaigns/hero-sms-revenue.jpg',
+    img: '/images/real/portfolio/vip-email-sms.jpg',
+    alt: 'Tablet with an early access email and a phone with the matching text message',
     title: 'VIP Email + SMS Flash Launch',
     sub: 'Omnichannel · DTC Fashion',
     category: 'Forms & SMS',
@@ -751,7 +757,8 @@ const portfolio: PortfolioItem[] = [
     ],
   },
   {
-    img: '/images/services/email-design/hero-pixel-perfect.jpg',
+    img: '/images/real/portfolio/campaign-system.jpg',
+    alt: 'Studio desk with three matching email designs and their shared blocks on the screen',
     title: 'Figma-to-HTML Campaign System',
     sub: 'Email Design & Code · Luxury Retail',
     category: 'Email Design & HTML',
@@ -766,7 +773,8 @@ const portfolio: PortfolioItem[] = [
     ],
   },
   {
-    img: '/images/services/email-development/cross-client-compatibility.jpg',
+    img: '/images/real/portfolio/outlook-html.jpg',
+    alt: 'Laptop with Outlook-safe button code next to the finished email',
     title: 'Bulletproof Outlook & Mobile HTML',
     sub: 'Custom HTML/Liquid · B2B & SaaS',
     category: 'Email Design & HTML',
@@ -781,7 +789,8 @@ const portfolio: PortfolioItem[] = [
     ],
   },
   {
-    img: '/images/services/email-design/design-systems-hub.jpg',
+    img: '/images/real/portfolio/dark-mode-library.jpg',
+    alt: 'The same headphone email on two phones, in light and dark mode',
     title: 'Dark-Mode-Proof Master Template Library',
     sub: 'Email Design System · Consumer Tech',
     category: 'Email Design & HTML',
@@ -796,7 +805,8 @@ const portfolio: PortfolioItem[] = [
     ],
   },
   {
-    img: '/images/services/shopify-theme-development/conversion-ux.jpg',
+    img: '/images/real/portfolio/shopify-rebuild.jpg',
+    alt: 'Knitwear storefront with a slide-out cart on a desktop screen',
     title: 'Custom Shopify OS 2.0 Rebuild',
     sub: 'Shopify Theme · Apparel & Lifestyle',
     category: 'Shopify Builds',
@@ -811,7 +821,8 @@ const portfolio: PortfolioItem[] = [
     ],
   },
   {
-    img: '/images/services/shopify-speed-optimization/vitals-before-after.jpg',
+    img: '/images/real/portfolio/speed-overhaul.jpg',
+    alt: 'Laptop with two Lighthouse mobile reports of one test page, before and after speed work',
     title: 'Core Web Vitals & Speed Overhaul',
     sub: 'Shopify Engineering · Beauty Brand',
     category: 'Shopify Builds',
@@ -826,7 +837,8 @@ const portfolio: PortfolioItem[] = [
     ],
   },
   {
-    img: '/images/services/shopify-custom-features/bespoke-features-showcase.jpg',
+    img: '/images/real/portfolio/bundle-builder.jpg',
+    alt: 'Phone with a build your pack page for a pet brand, next to a puppy',
     title: 'Native Bundle Builder & Tiered Cart',
     sub: 'Shopify Custom Liquid · Pet Wellness',
     category: 'Shopify Builds',
@@ -841,7 +853,8 @@ const portfolio: PortfolioItem[] = [
     ],
   },
   {
-    img: '/images/services/shopify-migration/hero-cutover.jpg',
+    img: '/images/real/portfolio/shopify-migration.jpg',
+    alt: 'Desk with the new tea shop storefront on one screen and the redirect list on the other',
     title: 'WooCommerce to Shopify OS 2.0 Migration',
     sub: 'Platform Migration · UK Heritage Retail',
     category: 'Shopify Builds',
@@ -910,6 +923,7 @@ export function Portfolio({ hideHeader = false }: { hideHeader?: boolean }) {
           box-shadow: none;
         }
         .port-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+        .port-note { font-size: 14px; color: var(--ink4); margin-top: 22px; text-align: center; }
         .port-item {
           border-radius: 10px;
           overflow: hidden;
@@ -930,7 +944,7 @@ export function Portfolio({ hideHeader = false }: { hideHeader?: boolean }) {
         }
         .port-img-wrap {
           position: relative;
-          height: 200px;
+          aspect-ratio: 7 / 5;
           width: 100%;
           background: var(--dark);
           overflow: hidden;
@@ -1034,6 +1048,7 @@ export function Portfolio({ hideHeader = false }: { hideHeader?: boolean }) {
           overflow-y: auto;
           display: grid;
           grid-template-columns: 1.1fr 1fr;
+          grid-template-areas: "visual head" "list actions";
           box-shadow: 0 28px 80px rgba(0, 0, 0, 0.45);
           border: 1px solid var(--border);
           position: relative;
@@ -1061,26 +1076,11 @@ export function Portfolio({ hideHeader = false }: { hideHeader?: boolean }) {
         .port-modal-close:hover {
           background: #fff;
           }
-        .port-modal-visual {
-          background: var(--dark);
-          position: relative;
-          min-height: 360px;
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          overflow: hidden;
-        }
-        .port-modal-visual img {
-          width: 100%;
-          height: 100%;
-          object-fit: cover;
-          display: block;
-        }
-        .port-modal-body {
-          padding: 36px 34px;
-          display: flex;
-          flex-direction: column;
-        }
+        .port-modal-visual { grid-area: visual; margin: 0; }
+        .port-modal-visual img { width: 100%; height: auto; display: block; }
+        .port-modal-visual figcaption { font-size: 12.5px; color: var(--ink4); padding: 9px 28px 0; }
+        .port-modal-body { grid-area: head; padding: 34px 32px 0; display: flex; flex-direction: column; }
+        .port-modal-deliv { grid-area: list; padding: 22px 28px 30px; }
         .port-modal-cat {
           display: inline-flex;
           align-self: flex-start;
@@ -1124,7 +1124,7 @@ export function Portfolio({ hideHeader = false }: { hideHeader?: boolean }) {
           font-size: 14.5px;
           color: var(--ink2);
           line-height: 1.7;
-          margin-bottom: 20px;
+          margin-bottom: 0;
         }
         .port-modal-deliv-title {
           font-size: 11.5px;
@@ -1137,7 +1137,7 @@ export function Portfolio({ hideHeader = false }: { hideHeader?: boolean }) {
         .port-modal-list {
           list-style: none;
           padding: 0;
-          margin: 0 0 26px;
+          margin: 0;
           display: flex;
           flex-direction: column;
           gap: 8px;
@@ -1156,16 +1156,20 @@ export function Portfolio({ hideHeader = false }: { hideHeader?: boolean }) {
           flex-shrink: 0;
         }
         .port-modal-actions {
-          margin-top: auto;
+          grid-area: actions;
+          align-self: end;
           display: flex;
+          flex-direction: column;
           gap: 12px;
-          flex-wrap: wrap;
+          padding: 22px 32px 30px;
         }
         @media(max-width:1100px){ .port-grid { grid-template-columns: repeat(2,1fr); } }
         @media(max-width:820px){
-          .port-modal-card { grid-template-columns: 1fr; }
-          .port-modal-visual { min-height: 240px; max-height: 280px; }
-          .port-modal-body { padding: 26px 22px; }
+          .port-modal-card { grid-template-columns: 1fr; grid-template-areas: "visual" "head" "list" "actions"; }
+          .port-modal-visual figcaption { padding: 9px 22px 0; }
+          .port-modal-body { padding: 20px 22px 0; }
+          .port-modal-deliv { padding: 22px 22px 0; }
+          .port-modal-actions { padding: 24px 22px 26px; }
         }
         @media(max-width:600px){ .port-grid { grid-template-columns: 1fr; } }
       `}</style>
@@ -1204,8 +1208,7 @@ export function Portfolio({ hideHeader = false }: { hideHeader?: boolean }) {
                 style={{ transitionDelay: `${i * 50}ms` }}
               >
                 <div className="port-img-wrap">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={p.img} alt={p.title} loading="lazy" />
+                  <Image src={p.img} alt={p.alt} width={1400} height={1000} sizes="(max-width: 600px) 100vw, (max-width: 1100px) 50vw, 300px" />
                   <span className="port-metric-badge">{p.metric}</span>
                   <span className="port-zoom-pill">Quick Preview ↗</span>
                 </div>
@@ -1217,6 +1220,7 @@ export function Portfolio({ hideHeader = false }: { hideHeader?: boolean }) {
               </button>
             ))}
           </div>
+          <p className="port-note">Client names are kept private. Images are for illustration.</p>
         </div>
       </section>
 
@@ -1238,16 +1242,18 @@ export function Portfolio({ hideHeader = false }: { hideHeader?: boolean }) {
             >
               ✕
             </button>
-            <div className="port-modal-visual">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={selectedItem.img} alt={selectedItem.title} />
-            </div>
+            <figure className="port-modal-visual">
+              <Image src={selectedItem.img} alt={selectedItem.alt} width={1400} height={1000} sizes="(max-width: 820px) 100vw, 480px" />
+              <figcaption>Image for illustration. The client&apos;s name is kept private.</figcaption>
+            </figure>
             <div className="port-modal-body">
               <span className="port-modal-cat">{selectedItem.category}</span>
               <h3>{selectedItem.title}</h3>
               <div className="port-modal-sub">{selectedItem.sub}</div>
               <div className="port-modal-metric">{selectedItem.metric}</div>
               <p className="port-modal-desc">{selectedItem.summary}</p>
+            </div>
+            <div className="port-modal-deliv">
               <div className="port-modal-deliv-title">What Was Engineered</div>
               <ul className="port-modal-list">
                 {selectedItem.deliverables.map((d) => (
@@ -1257,22 +1263,14 @@ export function Portfolio({ hideHeader = false }: { hideHeader?: boolean }) {
                   </li>
                 ))}
               </ul>
-              <div className="port-modal-actions">
-                <Link
-                  href="/#contact"
-                  className="btn-primary"
-                  onClick={() => setSelectedItem(null)}
-                >
-                  Request Similar Build →
-                </Link>
-                <Link
-                  href={selectedItem.href}
-                  className="btn-dark-outline"
-                  onClick={() => setSelectedItem(null)}
-                >
-                  Explore Service Page
-                </Link>
-              </div>
+            </div>
+            <div className="port-modal-actions">
+              <Link href="/#contact" className="btn-primary" onClick={() => setSelectedItem(null)}>
+                Request Similar Build →
+              </Link>
+              <Link href={selectedItem.href} className="btn-ghost" onClick={() => setSelectedItem(null)}>
+                Explore Service Page
+              </Link>
             </div>
           </div>
         </div>
