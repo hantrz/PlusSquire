@@ -1743,7 +1743,7 @@ export function Footer() {
           <div className="footer-top" data-reveal="up">
             <div>
               <Link href="/" className="footer-logo">
-                <Image src="/plussquire-logo-dark.svg" alt="PlusSquire" width={141} height={24} unoptimized />
+                <Image src="/plussquire-logo-dark.svg" alt="PlusSquire" width={136} height={24} unoptimized />
               </Link>
               <p className="footer-desc">Klaviyo email and SMS, hand-coded HTML email, and Shopify development. Led by Zahidul Islam · Top Rated Plus on Upwork · 14 years · 800+ projects delivered.</p>
               <div className="social-links">
